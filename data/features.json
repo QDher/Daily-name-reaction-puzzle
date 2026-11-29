@@ -1277,6 +1277,48 @@
    "heavyAtomChange": 8,
    "ringChange": 0,
    "verified": false
+  },
+  {
+   "id": "smn-bischler-napieralski-3-4-dihydroisoquinoline",
+   "date": "2026-11-29",
+   "level": null,
+   "textbookLevel": null,
+   "reaction": "Bischler–Napieralski reaction",
+   "source": "Named Reactions Explorer",
+   "sourceYear": null,
+   "steps": 1,
+   "intermediates": 3,
+   "forms": 6,
+   "stepLevels": [
+    null
+   ],
+   "reagents": 1,
+   "reagentsWithSmiles": 1,
+   "uncommonReagents": 0,
+   "hints": 2,
+   "difficultyScore": 5,
+   "sigmaBondEvents": 4,
+   "substrate": {
+    "heavyAtoms": 11,
+    "rings": 1,
+    "aromaticRings": 1,
+    "heteroatoms": 2,
+    "stereocentres": 0,
+    "fsp3": 0.22,
+    "mw": 149.1
+   },
+   "product": {
+    "heavyAtoms": 10,
+    "rings": 2,
+    "aromaticRings": 1,
+    "heteroatoms": 1,
+    "stereocentres": 0,
+    "fsp3": 0.22,
+    "mw": 131.1
+   },
+   "heavyAtomChange": -1,
+   "ringChange": 1,
+   "verified": false
   }
  ]
 }
