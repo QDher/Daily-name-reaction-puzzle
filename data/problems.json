@@ -3637,6 +3637,133 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "problems": [
+        {
+          "id": "smn-reimer-tiemann-salicylaldehyde",
+          "reaction": "Reimer–Tiemann reaction",
+          "names": [
+            "Reimer–Tiemann reaction",
+            "Reimer-Tiemann reaction",
+            "Reimer–Tiemann",
+            "Reimer-Tiemann",
+            "Reimer Tiemann reaction",
+            "Reimer–Tiemann formylation",
+            "Reimer-Tiemann formylation"
+          ],
+          "repositories": [
+            {
+              "site": "Named Reactions Explorer",
+              "url": "https://say-my-name.net/reaction/reimer-tiemann-reaction/"
+            }
+          ],
+          "source": {
+            "repository": "Named Reactions Explorer",
+            "citation": "Named Reactions Explorer, Reimer−Tiemann Reaction (general equation: phenol + CHCl₃, KOH → salicylaldehyde; no substituent to choose).",
+            "url": "https://say-my-name.net/reaction/reimer-tiemann-reaction/",
+            "context": "General equation of the say-my-name.net page (phenol + chloroform, KOH → 2-hydroxybenzaldehyde); the equation has no R groups, so it is used as drawn. The intermediates follow the page's mechanism image: deprotonation of chloroform and loss of chloride to dichlorocarbene, attack of the phenoxide ortho carbon on the carbene (dienone with a dichloromethyl carbanion), proton transfer to the 2-(dichloromethyl)phenoxide, loss of chloride to the chloro-o-quinone methide, addition of hydroxide (2-(chlorohydroxymethyl)phenoxide), loss of chloride to the hydroxy-o-quinone methide and tautomerization to salicylaldehyde. The page gives no conditions."
+          },
+          "verified": false,
+          "verificationNote": "Viewed: the Named Reactions Explorer page and its two SVG images (general equation and mechanism), downloaded and rendered to PNG. No substitution needed (the equation has no R groups). TCI (index) and the Organic Chemistry Portal (index) refused requests (HTTP 403) during this run, so their pages could not be checked or linked; no reference article was read. PubChem (InChIKey connectivity layer, by name): phenol CID 996, chloroform CID 6212, potassium hydroxide CID 14797 and salicylaldehyde CID 6998 all matched. Structures a chemist should check: the 2-(dichloromethyl)phenoxide (the dienone dichloromethyl carbanion drawn first on the page is the same species for the comparison key and is accepted as a form), the chloro-o-quinone methide (zwitterionic form also accepted) and the 2-(chlorohydroxymethyl)phenoxide. The hydroxy-o-quinone methide drawn last on the page is a tautomer of the product for the comparison key and is not asked; dichlorocarbene is a reagent-derived species and is not asked.",
+          "substrate": {
+            "label": "phenol",
+            "smiles": "Oc1ccccc1"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "reagents": [
+                {
+                  "text": "chloroform (CHCl₃)",
+                  "smiles": "ClC(Cl)Cl"
+                },
+                {
+                  "text": "potassium hydroxide (KOH)",
+                  "smiles": "[OH-].[K+]"
+                }
+              ],
+              "conditions": "",
+              "intermediates": [
+                {
+                  "label": "2-(Dichloromethyl)phenoxide, from attack of the phenoxide ortho carbon on dichlorocarbene (formed from chloroform by deprotonation and loss of chloride) and proton transfer from the ring carbon to the CCl₂ carbanion",
+                  "forms": [
+                    "[O-]c1ccccc1C(Cl)Cl",
+                    "O=C1C=CC=CC1[C-](Cl)Cl",
+                    "Oc1ccccc1C(Cl)Cl"
+                  ]
+                },
+                {
+                  "label": "Chloro-o-quinone methide, after loss of chloride pushed by the phenoxide oxygen",
+                  "forms": [
+                    "O=C1C=CC=CC1=CCl",
+                    "[O-]c1ccccc1[CH+]Cl"
+                  ]
+                },
+                {
+                  "label": "2-(Chlorohydroxymethyl)phenoxide, from addition of hydroxide to the quinone methide carbon; loss of the second chloride and tautomerization then give the aldehyde",
+                  "forms": [
+                    "[O-]c1ccccc1C(O)Cl",
+                    "Oc1ccccc1C(O)Cl"
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "2-hydroxybenzaldehyde (salicylaldehyde)",
+            "smiles": "O=Cc1ccccc1O"
+          },
+          "byproducts": "KCl and water",
+          "mechanismRefs": [
+            "Mechanism: Named Reactions Explorer, Reimer−Tiemann Reaction (mechanism image: dichlorocarbene from chloroform, ortho attack of phenoxide, proton transfer, successive chloride losses via o-quinone methides, hydroxide addition, tautomerization to salicylaldehyde).",
+            "K. Reimer, F. Tiemann. Ueber die Einwirkung von Chloroform auf alkalische Phenolate. Ber. Dtsch. Chem. Ges. 1876, 9, 824–828 (doi:10.1002/cber.187600901247).",
+            "H. Wynberg. The Reimer-Tiemann Reaction. Chem. Rev. 1960, 60, 169–184 (doi:10.1021/cr60204a003)."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 6
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "chloroform (CHCl₃)",
+              "atom": 1
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "chloroform (CHCl₃)",
+              "atom": 3
+            },
+            {
+              "transition": "step 1 int 2",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "chloroform (CHCl₃)",
+              "atom": 2
+            },
+            {
+              "transition": "product",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "chloroform (CHCl₃)",
+              "atom": 0
+            }
+          ],
+          "difficulty": {
+            "steps": 1,
+            "intermediates": 3,
+            "sigmaBondEvents": 5,
+            "score": 5.5
+          }
+        }
+      ]
     }
   ]
 }

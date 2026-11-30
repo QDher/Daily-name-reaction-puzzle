@@ -1319,6 +1319,48 @@
    "heavyAtomChange": -1,
    "ringChange": 1,
    "verified": false
+  },
+  {
+   "id": "smn-reimer-tiemann-salicylaldehyde",
+   "date": "2026-11-30",
+   "level": null,
+   "textbookLevel": null,
+   "reaction": "Reimer–Tiemann reaction",
+   "source": "Named Reactions Explorer",
+   "sourceYear": null,
+   "steps": 1,
+   "intermediates": 3,
+   "forms": 7,
+   "stepLevels": [
+    null
+   ],
+   "reagents": 2,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 0,
+   "hints": 5,
+   "difficultyScore": 5.5,
+   "sigmaBondEvents": 5,
+   "substrate": {
+    "heavyAtoms": 7,
+    "rings": 1,
+    "aromaticRings": 1,
+    "heteroatoms": 1,
+    "stereocentres": 0,
+    "fsp3": 0,
+    "mw": 94
+   },
+   "product": {
+    "heavyAtoms": 9,
+    "rings": 1,
+    "aromaticRings": 1,
+    "heteroatoms": 2,
+    "stereocentres": 0,
+    "fsp3": 0,
+    "mw": 122
+   },
+   "heavyAtomChange": 2,
+   "ringChange": 0,
+   "verified": false
   }
  ]
 }
