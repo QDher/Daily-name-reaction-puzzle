@@ -3764,6 +3764,140 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "problems": [
+        {
+          "id": "smn-biginelli-dihydropyrimidinone",
+          "reaction": "Biginelli reaction",
+          "names": [
+            "Biginelli reaction",
+            "Biginelli",
+            "Biginelli synthesis",
+            "Biginelli pyrimidone synthesis",
+            "Biginelli pyrimidinone synthesis",
+            "Biginelli dihydropyrimidinone synthesis",
+            "Biginelli condensation",
+            "Biginelli dihydropyrimidine synthesis"
+          ],
+          "repositories": [
+            {
+              "site": "Named Reactions Explorer",
+              "url": "https://say-my-name.net/reaction/biginelli-pyrimidone-synthesis/"
+            }
+          ],
+          "source": {
+            "repository": "Named Reactions Explorer",
+            "citation": "Named Reactions Explorer, Biginelli Pyrimidone Synthesis (general equation, R¹ = Me, R² = H).",
+            "url": "https://say-my-name.net/reaction/biginelli-pyrimidone-synthesis/",
+            "context": "General equation of the say-my-name.net page (R¹C(O)CH₂CO₂Et + R²CHO + urea, H⁺, heat → ethyl 6-R¹-4-R²-2-oxo-1,2,3,4-tetrahydropyrimidine-5-carboxylate) with R¹ = Me (R¹ sits on the ketone carbonyl; H would turn the β-keto ester into a formyl ester) and R² = H (the simplest aldehyde the equation allows): ethyl acetoacetate + formaldehyde + urea → ethyl 6-methyl-2-oxo-1,2,3,4-tetrahydropyrimidine-5-carboxylate. The intermediates follow the page's mechanism image (aldol/Knoevenagel route): enolization of the β-keto ester, aldol addition to the aldehyde, acid-catalysed dehydration to the alkylidene (here methylidene) β-keto ester, conjugate addition of urea, attack of the terminal urea NH₂ on the ketone carbonyl to the cyclic hemiaminal and dehydration to the dihydropyrimidinone. The page gives H⁺ and heat as conditions."
+          },
+          "verified": false,
+          "verificationNote": "Viewed: the Named Reactions Explorer page and its two SVG images (general equation and mechanism), downloaded and rendered to PNG. Substitution chosen here: R¹ = Me, R² = H. TCI (index) and the Organic Chemistry Portal (index and pages) refused requests (HTTP 403) during this run, so their pages could not be checked or linked; no reference article was read. PubChem (InChIKey connectivity layer): ethyl acetoacetate CID 8868, formaldehyde CID 712 and urea CID 1176 (by name) and the product, ethyl 6-methyl-2-oxo-3,4-dihydro-1H-pyrimidine-5-carboxylate CID 710693 (by structure), all matched. The enol of ethyl acetoacetate drawn first on the page is a tautomer of the substrate for the comparison key and is not asked; enol forms of the later intermediates are merged with their keto forms by the key. Structures a chemist should check: the aldol adduct (ethyl 2-(hydroxymethyl)-3-oxobutanoate), the methylidene β-keto ester (ethyl 2-methylidene-3-oxobutanoate), the urea adduct (ethyl 2-(carbamoylaminomethyl)-3-oxobutanoate) and the cyclic hemiaminal (ethyl 4-hydroxy-4-methyl-2-oxohexahydropyrimidine-5-carboxylate). The page draws the Knoevenagel (aldol-first) pathway; the N-acyliminium pathway supported by Kappe (1997) is not included. With formaldehyde, side reactions (bis-adducts) are known in practice; the example is the page's general equation, not a reported procedure.",
+          "substrate": {
+            "label": "ethyl acetoacetate (ethyl 3-oxobutanoate)",
+            "smiles": "CC(=O)CC(=O)OCC"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "reagents": [
+                {
+                  "text": "formaldehyde (HCHO)",
+                  "smiles": "C=O"
+                },
+                {
+                  "text": "urea",
+                  "smiles": "NC(N)=O"
+                },
+                {
+                  "text": "acid (H⁺, catalytic)"
+                }
+              ],
+              "conditions": "heat",
+              "intermediates": [
+                {
+                  "label": "Aldol adduct (ethyl 2-(hydroxymethyl)-3-oxobutanoate), from attack of the enol of the β-keto ester (formed under acid) on the aldehyde carbonyl carbon",
+                  "forms": [
+                    "CC(=O)C(CO)C(=O)OCC",
+                    "CC(O)=C(CO)C(=O)OCC"
+                  ]
+                },
+                {
+                  "label": "Methylidene β-keto ester (ethyl 2-methylidene-3-oxobutanoate), after acid-catalysed loss of water via the enol",
+                  "forms": [
+                    "CC(=O)C(=C)C(=O)OCC"
+                  ]
+                },
+                {
+                  "label": "Urea adduct (ethyl 2-(carbamoylaminomethyl)-3-oxobutanoate), from conjugate addition of a urea NH₂ to the C=C (drawn on the page first as the enol)",
+                  "forms": [
+                    "CC(=O)C(CNC(N)=O)C(=O)OCC",
+                    "CC(O)=C(CNC(N)=O)C(=O)OCC"
+                  ]
+                },
+                {
+                  "label": "Cyclic hemiaminal (ethyl 4-hydroxy-4-methyl-2-oxohexahydropyrimidine-5-carboxylate), from attack of the terminal urea NH₂ on the ketone carbonyl (6-membered ring closure); loss of water then gives the C=C",
+                  "forms": [
+                    "CC1(O)NC(=O)NCC1C(=O)OCC"
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "ethyl 6-methyl-2-oxo-1,2,3,4-tetrahydropyrimidine-5-carboxylate",
+            "smiles": "CC1=C(C(=O)OCC)CNC(=O)N1"
+          },
+          "byproducts": "2 H₂O",
+          "mechanismRefs": [
+            "Mechanism: Named Reactions Explorer, Biginelli Pyrimidone Synthesis (mechanism image: enolization of the β-keto ester, aldol addition to the aldehyde, dehydration to the alkylidene β-keto ester, conjugate addition of urea, cyclization of the urea NH₂ onto the ketone and dehydration).",
+            "P. Biginelli. Aldehyde-urea derivatives of aceto- and oxaloacetic acids. Gazz. Chim. Ital. 1893, 23, 360–416.",
+            "F. Sweet, J. D. Fissekis. Synthesis of 3,4-dihydro-2(1H)-pyrimidinones and the mechanism of the Biginelli reaction. J. Am. Chem. Soc. 1973, 95, 8741–8749 (doi:10.1021/ja00807a040).",
+            "C. O. Kappe. A reexamination of the mechanism of the Biginelli dihydropyrimidine synthesis. Support for an N-acyliminium ion intermediate. J. Org. Chem. 1997, 62, 7201–7204 (doi:10.1021/jo971010u)."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 3
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "formaldehyde (HCHO)",
+              "atom": 0
+            },
+            {
+              "transition": "step 1 int 3",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "urea",
+              "atom": 0
+            },
+            {
+              "transition": "step 1 int 4",
+              "mol": "substrate",
+              "atom": 1
+            },
+            {
+              "transition": "step 1 int 4",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "urea",
+              "atom": 2
+            }
+          ],
+          "difficulty": {
+            "steps": 1,
+            "intermediates": 4,
+            "sigmaBondEvents": 5,
+            "score": 6.5
+          }
+        }
+      ]
     }
   ]
 }

@@ -1361,6 +1361,48 @@
    "heavyAtomChange": 2,
    "ringChange": 0,
    "verified": false
+  },
+  {
+   "id": "smn-biginelli-dihydropyrimidinone",
+   "date": "2026-12-01",
+   "level": null,
+   "textbookLevel": null,
+   "reaction": "Biginelli reaction",
+   "source": "Named Reactions Explorer",
+   "sourceYear": null,
+   "steps": 1,
+   "intermediates": 4,
+   "forms": 6,
+   "stepLevels": [
+    null
+   ],
+   "reagents": 3,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 0,
+   "hints": 5,
+   "difficultyScore": 6.5,
+   "sigmaBondEvents": 5,
+   "substrate": {
+    "heavyAtoms": 9,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 3,
+    "stereocentres": 0,
+    "fsp3": 0.67,
+    "mw": 130.1
+   },
+   "product": {
+    "heavyAtoms": 13,
+    "rings": 1,
+    "aromaticRings": 0,
+    "heteroatoms": 5,
+    "stereocentres": 0,
+    "fsp3": 0.5,
+    "mw": 184.1
+   },
+   "heavyAtomChange": 4,
+   "ringChange": 1,
+   "verified": false
   }
  ]
 }
