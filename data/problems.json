@@ -2183,6 +2183,13 @@
               "atom": 3
             },
             {
+              "transition": "step 2 int 1",
+              "mol": "reagent",
+              "step": 2,
+              "reagent": "CH₂N₂ (diazomethane)",
+              "atom": 0
+            },
+            {
               "transition": "step 3 int 2",
               "mol": "substrate",
               "atom": 0

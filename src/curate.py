@@ -109,6 +109,35 @@ def bond_cost(curr, lab, prev_t):
     return cost
 
 
+def map_cost(curr, lab, prev_t, prev_h):
+    """Cost of a mapping, lower is better: (bond changes as in bond_cost, atoms with a bond changed,
+    hydrogens moved). The second and third terms only break ties: in a symmetric ring two mappings can
+    have the same bond changes (e.g. cyclohexene -> ozonide: the C=C may be mapped onto the carbons that
+    gain the O bonds, or onto two other carbons); the mapping that changes fewer atoms and moves fewer
+    hydrogens is the chemical one."""
+    changed = set()
+    for b in curr.GetBonds():
+        x, y = b.GetBeginAtomIdx(), b.GetEndAtomIdx()
+        if x in lab and y in lab:
+            k = frozenset((lab[x], lab[y]))
+            if k not in prev_t or prev_t[k] != b.GetBondTypeAsDouble():
+                changed |= k
+        elif x in lab or y in lab:
+            changed.add(lab[x] if x in lab else lab[y])
+    placed = set(lab.values())
+    seen = {frozenset((lab[b.GetBeginAtomIdx()], lab[b.GetEndAtomIdx()])) for b in curr.GetBonds()
+            if b.GetBeginAtomIdx() in lab and b.GetEndAtomIdx() in lab}
+    for k in prev_t:
+        if k not in seen and k & placed:
+            changed |= k & placed
+    moved_h = sum(abs(curr.GetAtomWithIdx(j).GetTotalNumHs() - prev_h.get(l, 0)) for j, l in lab.items())
+    return bond_cost(curr, lab, prev_t), len(changed), moved_h
+
+
+def h_by_label(m, labels):
+    return {labels[a.GetIdx()]: a.GetTotalNumHs() for a in m.GetAtoms()}
+
+
 FIRST_PASS = [dict(bond_any=True, ring_only=False),
               dict(bond_any=True, ring_only=True),
               dict(bond_any=False, ring_only=False)]
@@ -117,6 +146,7 @@ FIRST_PASS = [dict(bond_any=True, ring_only=False),
 def map_pieces(prev, prev_labels, curr, prev_t, first, min_size=2):
     """Greedy multi-fragment MCS: curr atom index -> label carried over from prev."""
     lab = {}
+    prev_h = h_by_label(prev, prev_labels)
     left_p = set(range(prev.GetNumAtoms()))
     left_c = set(range(curr.GetNumAtoms()))
     opts = first
@@ -129,7 +159,7 @@ def map_pieces(prev, prev_labels, curr, prev_t, first, min_size=2):
                 break
             trial = dict(lab)
             trial.update({back_c[j]: prev_labels[back_p[i]] for i, j in mp.items()})
-            c = bond_cost(curr, trial, prev_t)
+            c = map_cost(curr, trial, prev_t, prev_h)
             if best_cost is None or c < best_cost:
                 best, best_cost = mp, c
         opts = FIRST_PASS[0]
@@ -147,9 +177,10 @@ def map_pieces(prev, prev_labels, curr, prev_t, first, min_size=2):
 def best_pieces(prev, prev_labels, curr, prev_t):
     """Mapping with the fewest bond changes over several first-pass MCS settings."""
     best, best_cost = {}, None
+    prev_h = h_by_label(prev, prev_labels)
     for first in FIRST_PASS:
         lab = map_pieces(prev, prev_labels, curr, prev_t, first)
-        c = bond_cost(curr, lab, prev_t)
+        c = map_cost(curr, lab, prev_t, prev_h)
         if best_cost is None or c < best_cost:
             best, best_cost = lab, c
     return best
