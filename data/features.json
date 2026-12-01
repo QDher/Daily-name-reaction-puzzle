@@ -746,7 +746,7 @@
    "reagents": 4,
    "reagentsWithSmiles": 3,
    "uncommonReagents": 0,
-   "hints": 4,
+   "hints": 5,
    "difficultyScore": 12,
    "sigmaBondEvents": 8,
    "substrate": {
