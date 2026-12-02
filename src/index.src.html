@@ -953,6 +953,11 @@ function renderAbout() {
     `<span><span class="eyebrow">By-products</span> ${esc(P.byproducts)}</span>`;
 }
 
+// Intermediate descriptions (bonds formed or broken, species) point to the next steps: a found intermediate shows its
+// structure only, and the descriptions appear once nothing is left to find (product and all intermediates found, or answer shown).
+const allFound = () => state.solved && P.steps.every((st, si) => st.intermediates.every((_, k) => state.found.includes(si + '.' + k)));
+const lblOf = (it, k) => (state.revealed || allFound()) ? esc(it.label) : `intermediate ${k + 1}`;
+
 function renderSteps() {
   let html = '';
   P.steps.forEach((st, si) => {
@@ -961,7 +966,7 @@ function renderSteps() {
     html += '<div class="slots">';
     st.intermediates.forEach((it, k) => {
       const id = si + '.' + k, got = state.found.includes(id);
-      if (got) html += `<div class="slot found">${svg(it.forms[0], 230, 135)}<span class="lbl">${esc(it.label)}</span></div>`;
+      if (got) html += `<div class="slot found">${svg(it.forms[0], 230, 135)}<span class="lbl">${lblOf(it, k)}</span></div>`;
       else if (state.revealed) html += `<div class="slot given">${svg(it.forms[0], 230, 135)}<span class="lbl">${esc(it.label)}</span></div>`;
       else html += `<div class="slot empty">intermediate ${k + 1}</div>`;
     });
@@ -1019,7 +1024,7 @@ async function check() {
     const where = `step ${st.n} (${reagentTexts(st).join(', ')}), intermediate ${hit.k + 1} of ${st.intermediates.length}`;
     if (state.found.includes(id)) { say('warn', 'Intermediate', `Already found: ${where}.`); return; }
     state.found.push(id); save(); renderSteps(); renderGoals();
-    say('warn', 'Intermediate · step ' + st.n, `Correct intermediate: ${where}. ${it.label}.`);
+    say('warn', 'Intermediate · step ' + st.n, `Correct intermediate: ${where}.`);
     return;
   }
   if (isSub) { say('info', 'Starting material', 'This is the substrate (or a tautomer / protonation state of it).'); return; }
