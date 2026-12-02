@@ -3905,6 +3905,111 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-02",
+      "problems": [
+        {
+          "id": "smn-shapiro-isobutylene",
+          "reaction": "Shapiro reaction",
+          "names": [
+            "Shapiro reaction",
+            "Shapiro",
+            "Shapiro olefination",
+            "Shapiro olefin synthesis",
+            "Shapiro alkene synthesis",
+            "Shapiro tosylhydrazone decomposition"
+          ],
+          "repositories": [
+            {
+              "site": "Named Reactions Explorer",
+              "url": "https://say-my-name.net/reaction/shapiro-reaction/"
+            }
+          ],
+          "source": {
+            "repository": "Named Reactions Explorer",
+            "citation": "Named Reactions Explorer, Shapiro Reaction (general equation, R = Me, R′ = H, RLi = MeLi, E⁺ from MeI).",
+            "url": "https://say-my-name.net/reaction/shapiro-reaction/",
+            "context": "General equation of the say-my-name.net page (ketone tosylhydrazone RC(=NNHTs)CH₂R′, 1) RLi, 2) E⁺ → RC(E)=CHR′) with R = Me (R sits on the C=N carbon; H would make it an aldehyde tosylhydrazone, which alkyllithiums attack at carbon), R′ = H, the organolithium as methyllithium and E⁺ as iodomethane (the simplest electrophile other than H⁺; with H⁺ the vinyllithium and the product would be the same species for the comparison key): acetone tosylhydrazone + MeLi, then MeI → 2-methylpropene. The intermediates follow the page's mechanism image: N-deprotonation of the sulfonylhydrazone, loss of the sulfinate to the diazo compound, α-deprotonation to the vinyldiazenide, loss of N₂ to the vinyl anion (vinyllithium) and its capture by the electrophile. The page gives no conditions."
+          },
+          "verified": false,
+          "verificationNote": "Viewed: the Named Reactions Explorer page and its two SVG images (general equation and mechanism), downloaded and rendered to PNG. Substitution chosen here: R = Me, R′ = H, RLi = MeLi, E⁺ = MeI. The Organic Chemistry Portal and TCI pages refused requests (HTTP 403) during this run, so they could not be checked or linked; no reference article was read. PubChem could not be checked: every PUG-REST request returned 'ServerBusy' during this run. Structures a chemist should check: substrate acetone p-toluenesulfonylhydrazone, 2-diazopropane and the propen-2-yldiazenide anion (one intermediate here: they differ only by a proton, so the comparison key merges them), the propen-2-yl anion (vinyllithium); product 2-methylpropene. The N-anion of the sulfonylhydrazone drawn first on the page differs from the substrate only by a proton and is not asked. The example is the page's general equation, not a reported procedure (2 equiv of alkyllithium are needed; the page gives no solvent or temperature).",
+          "substrate": {
+            "label": "acetone p-toluenesulfonylhydrazone (Me₂C=N–NH–SO₂C₆H₄CH₃)",
+            "smiles": "CC(C)=NNS(=O)(=O)c1ccc(C)cc1"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "reagents": [
+                {
+                  "text": "methyllithium (MeLi, 2 equiv)",
+                  "smiles": "[Li]C"
+                }
+              ],
+              "conditions": "",
+              "intermediates": [
+                {
+                  "label": "2-Diazopropane, after N-deprotonation of the sulfonylhydrazone and loss of p-toluenesulfinate (Ts⁻); deprotonation at the α-carbon by the second equivalent of MeLi then gives the propen-2-yldiazenide anion (same species for the comparison key)",
+                  "forms": [
+                    "CC(C)=[N+]=[N-]",
+                    "C[C-](C)[N+]#N",
+                    "C=C(C)N=[N-]",
+                    "[CH2-]C(C)=[N+]=[N-]"
+                  ]
+                },
+                {
+                  "label": "Propen-2-yl anion (2-propenyllithium), after loss of N₂",
+                  "forms": [
+                    "C=[C-]C",
+                    "C=C([Li])C"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "reagents": [
+                {
+                  "text": "iodomethane (MeI)",
+                  "smiles": "CI"
+                }
+              ],
+              "conditions": "",
+              "intermediates": []
+            }
+          ],
+          "product": {
+            "label": "2-methylpropene (isobutylene)",
+            "smiles": "CC(C)=C"
+          },
+          "byproducts": "lithium p-toluenesulfinate, N₂, 2 CH₄, LiI",
+          "mechanismRefs": [
+            "Mechanism: Named Reactions Explorer, Shapiro Reaction (mechanism image: N-deprotonation of the tosylhydrazone, loss of Ts⁻ to the diazo compound, α-deprotonation to the vinyldiazenide, loss of N₂ to the vinyl anion, capture by E⁺).",
+            "R. H. Shapiro, M. J. Heath. Tosylhydrazones. V. Reaction of tosylhydrazones with alkyllithium reagents. J. Am. Chem. Soc. 1967, 89, 5734–5735. doi:10.1021/ja00998a601",
+            "R. H. Shapiro. Alkenes from tosylhydrazones. Org. React. 1976, 23, 405–507. doi:10.1002/0471264180.or023.03",
+            "A. R. Chamberlin, S. H. Bloom. Lithioalkenes from arenesulfonylhydrazones. Org. React. 1990, 39, 1–83. doi:10.1002/0471264180.or039.01"
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 3
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 4
+            }
+          ],
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 2,
+            "sigmaBondEvents": 3,
+            "score": 5.5
+          }
+        }
+      ]
     }
   ]
 }

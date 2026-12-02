@@ -9,6 +9,16 @@
    },
    "examples": []
   },
+  "smn-biginelli-dihydropyrimidinone": {
+   "rejected": 9,
+   "visitors": 9,
+   "categories": {
+    "other": 3,
+    "fragment_difference": 5,
+    "same_skeleton": 1
+   },
+   "examples": []
+  },
   "smn-demjanov-rearrangement-cyclopentanol": {
    "rejected": 8,
    "visitors": 10,
