@@ -3879,6 +3879,129 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "problems": [
+        {
+          "id": "smn-gewald-methyl-2-aminothiophene-3-carboxylate",
+          "reaction": "Gewald aminothiophene synthesis",
+          "names": [
+            "Gewald reaction",
+            "Gewald aminothiophene synthesis",
+            "Gewald synthesis",
+            "Gewald thiophene synthesis",
+            "Gewald 2-aminothiophene synthesis",
+            "Gewald three-component reaction",
+            "Gewald"
+          ],
+          "repositories": [
+            {
+              "site": "Named Reactions Explorer",
+              "url": "https://say-my-name.net/reaction/gewald-aminothiophene-synthesis/"
+            }
+          ],
+          "source": {
+            "repository": "Named Reactions Explorer",
+            "citation": "Named Reactions Explorer, Gewald Aminothiophene Synthesis (general equation, R¹ = Me, R² = H, R³ = H).",
+            "url": "https://say-my-name.net/reaction/gewald-aminothiophene-synthesis/",
+            "context": "General equation of the say-my-name.net page (alkyl cyanoacetate R¹O₂CCH₂CN + carbonyl compound R²CH₂C(O)R³, S₈, base → 2-amino-4-R³-5-R²-thiophene-3-carboxylate) with R¹ = Me (H would make the free acid), R² = H and R³ = H (the page allows R³ = C or H): methyl cyanoacetate + acetaldehyde + S₈ → methyl 2-aminothiophene-3-carboxylate. The intermediates follow the page's mechanism image: deprotonation of the cyanoacetate, addition to the carbonyl (aldol adduct), dehydration to the alkylidene cyanoacetate, γ-deprotonation to the dienolate, attack on S₈ with loss of S₇ to the thiolate, ring closure on the nitrile to the 2-iminodihydrothiophene and tautomerisation to the 2-aminothiophene. The page gives no conditions and names no particular base."
+          },
+          "verified": false,
+          "verificationNote": "Viewed: the Named Reactions Explorer page and its two SVG images (general equation and mechanism), downloaded and rendered to PNG. Substitution chosen here: R¹ = Me, R² = H, R³ = H. The TCI and Organic Chemistry Portal index pages refused requests (HTTP 403) during this run, so their pages could not be checked or linked; no reference article was read. PubChem (InChIKey connectivity layer) matched: methyl cyanoacetate (CID 7747), acetaldehyde (CID 177), octasulfur S₈ (CID 66348), methyl 2-aminothiophene-3-carboxylate (CID 78381). Structures a chemist should check: the aldol adduct methyl 2-cyano-3-hydroxybutanoate, the alkylidene cyanoacetate methyl 2-cyanobut-2-enoate and its γ-dienolate (one intermediate: they differ only by a proton, so the comparison key merges them) and the 4-thiolate methyl 2-cyano-4-sulfanylbut-2-enoate. The 2-imino-2,5-dihydrothiophene drawn last on the page is a tautomer (C–H to N) of the product for the comparison key and is not asked; the cyanoacetate enolate differs from the substrate only by a proton and is not asked. The example is the page's general equation, not a reported procedure; with acetaldehyde (R³ = H) the sulfur is delivered as drawn on the page through a polysulfide, simplified here to the thiolate.",
+          "substrate": {
+            "label": "methyl cyanoacetate (NC–CH₂–CO₂CH₃)",
+            "smiles": "COC(=O)CC#N"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "reagents": [
+                {
+                  "text": "acetaldehyde (CH₃CHO)",
+                  "smiles": "CC=O"
+                },
+                {
+                  "text": "sulfur (S₈)",
+                  "smiles": "S1SSSSSSS1"
+                },
+                {
+                  "text": "base"
+                }
+              ],
+              "conditions": "",
+              "intermediates": [
+                {
+                  "label": "Methyl 2-cyano-3-hydroxybutanoate (aldol adduct): the cyanoacetate carbanion added to the aldehyde carbonyl; deprotonation and loss of hydroxide come next",
+                  "forms": [
+                    "COC(=O)C(C#N)C(C)O",
+                    "COC(=O)C(C#N)C(C)[O-]"
+                  ]
+                },
+                {
+                  "label": "Methyl 2-cyanobut-2-enoate (alkylidene cyanoacetate), after loss of water; the base then removes a proton from the methyl group (γ-position) to give the dienolate (same species for the comparison key), whose terminal carbon attacks S₈, releasing S₇",
+                  "forms": [
+                    "CC=C(C#N)C(=O)OC",
+                    "C=CC(C#N)=C([O-])OC",
+                    "[CH2-]C=C(C#N)C(=O)OC",
+                    "C=CC(=C=[N-])C(=O)OC"
+                  ]
+                },
+                {
+                  "label": "Methyl 2-cyano-4-sulfanylbut-2-enoate thiolate (new C–S bond); the thiolate then attacks the nitrile carbon (ring closure to the 2-iminodihydrothiophene), and tautomerisation gives the aromatic 2-aminothiophene",
+                  "forms": [
+                    "[S-]CC=C(C#N)C(=O)OC",
+                    "SCC=C(C#N)C(=O)OC"
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "methyl 2-aminothiophene-3-carboxylate",
+            "smiles": "COC(=O)c1ccsc1N"
+          },
+          "byproducts": "H₂O, S₇ (remaining sulfur)",
+          "mechanismRefs": [
+            "Mechanism: Named Reactions Explorer, Gewald Aminothiophene Synthesis (mechanism image: deprotonation of the cyanoacetate, aldol addition, dehydration, γ-deprotonation, attack on S₈ with loss of S₇, cyclisation of the thiolate onto the nitrile, tautomerisation).",
+            "K. Gewald, E. Schinke, H. Böttcher. Heterocyclen aus CH-aciden Nitrilen, VIII. 2-Amino-thiophene aus methylenaktiven Nitrilen, Carbonylverbindungen und Schwefel. Chem. Ber. 1966, 99, 94–100. doi:10.1002/cber.19660990116",
+            "R. W. Sabnis, D. W. Rangnekar, N. D. Sonawane. 2-Aminothiophenes by the Gewald reaction. J. Heterocycl. Chem. 1999, 36, 333–345. doi:10.1002/jhet.5570360203",
+            "J. Sharma, P. A. Champagne. Mechanisms of the Gewald synthesis of 2-aminothiophenes from elemental sulfur. J. Org. Chem. 2024, 89, 9609–9619. doi:10.1021/acs.joc.4c01189"
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 4
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "acetaldehyde (CH₃CHO)",
+              "atom": 1
+            },
+            {
+              "transition": "step 1 int 3",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "acetaldehyde (CH₃CHO)",
+              "atom": 0
+            },
+            {
+              "transition": "product",
+              "mol": "substrate",
+              "atom": 5
+            }
+          ],
+          "difficulty": {
+            "steps": 1,
+            "intermediates": 3,
+            "sigmaBondEvents": 4,
+            "score": 5.0
+          }
+        }
+      ]
     }
   ]
 }
