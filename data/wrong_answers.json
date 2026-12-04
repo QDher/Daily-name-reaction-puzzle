@@ -61,6 +61,14 @@
     }
    ]
   },
+  "smn-gewald-methyl-2-aminothiophene-3-carboxylate": {
+   "rejected": 1,
+   "visitors": 1,
+   "categories": {
+    "same_skeleton": 1
+   },
+   "examples": []
+  },
   "smn-hofmann-elimination-ethene": {
    "rejected": 1,
    "visitors": 1,

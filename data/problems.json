@@ -6,150 +6,6 @@
   },
   "sets": [
     {
-      "date": "2026-10-31",
-      "problems": [
-        {
-          "id": "tci-vilsmeier-haack-dimethoxytoluene",
-          "reaction": "Vilsmeier–Haack reaction",
-          "names": [
-            "Vilsmeier–Haack reaction",
-            "Vilsmeier–Haack formylation",
-            "Vilsmeier reaction",
-            "Vilsmeier formylation",
-            "Vilsmeier–Haack"
-          ],
-          "repositories": [
-            {
-              "site": "TCI name reactions",
-              "url": "https://www.tcichemicals.com/product/name_reaction/Vilsmeier-Haack_reaction"
-            },
-            {
-              "site": "Named Reactions Explorer",
-              "url": "https://say-my-name.net/reaction/vilsmeier-haack-reaction/"
-            },
-            {
-              "site": "Organic Chemistry Portal",
-              "url": "https://www.organic-chemistry.org/namedreactions/vilsmeier-reaction.shtm"
-            }
-          ],
-          "source": {
-            "repository": "TCI name reactions",
-            "citation": "A. Miyawaki, D. Kikuchi, M. Niki, Y. Manabe, M. Kanematsu, H. Yokoe, M. Yoshida, K. Shishido. Total Synthesis of Natural Enantiomers of Heliespirones A and C via the Diastereoselective Intramolecular Hosomi–Sakurai Reaction. J. Org. Chem. 2012, 77, 8231–8243.",
-            "doi": "10.1021/jo3016055",
-            "context": "TCI page, selected example 1 (ref. 1): 2,5-dimethoxytoluene, N-methylformanilide, POCl₃, rt then 70 °C; then H₂O, 0 °C; 86%."
-          },
-          "verified": false,
-          "verificationNote": "Example structures and conditions read from the TCI scheme image (low resolution); regiochemistry (formylation para to CH₃, ortho to one OMe) consistent with the known Vilsmeier route to 2,5-dimethoxy-4-methylbenzaldehyde. The paper itself was not read. α-Chloro amine as in the Organic Chemistry Portal mechanism; arenium ion and hemiaminal follow the standard SEAr / iminium hydrolysis mechanism.",
-          "substrate": {
-            "label": "2,5-dimethoxytoluene",
-            "smiles": "Cc1cc(OC)ccc1OC"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "reagents": [
-                {
-                  "text": "N-methylformanilide",
-                  "smiles": "O=CN(C)c1ccccc1"
-                },
-                {
-                  "text": "POCl₃",
-                  "smiles": "ClP(Cl)(Cl)=O"
-                }
-              ],
-              "conditions": "rt, then 70 °C",
-              "intermediates": [
-                {
-                  "label": "Arenium ion, σ-complex (C–C formed para to CH₃)",
-                  "forms": [
-                    "CC1=CC(=[O+]C)C(C(Cl)N(C)c2ccccc2)C=C1OC",
-                    "CC1=C[C+](OC)C(C(Cl)N(C)c2ccccc2)C=C1OC",
-                    "CC1=C(OC)[CH+]C(C(Cl)N(C)c2ccccc2)C(OC)=C1",
-                    "C[C+]1C(OC)=CC(C(Cl)N(C)c2ccccc2)C(OC)=C1"
-                  ]
-                },
-                {
-                  "label": "α-Chloro amine (rearomatized)",
-                  "forms": [
-                    "Cc1cc(OC)c(C(Cl)N(C)c2ccccc2)cc1OC"
-                  ]
-                },
-                {
-                  "label": "Aryl iminium ion (C–Cl broken)",
-                  "forms": [
-                    "Cc1cc(OC)c(C=[N+](C)c2ccccc2)cc1OC",
-                    "CC1=CC(=[O+]C)C(=CN(C)c2ccccc2)C=C1OC"
-                  ]
-                }
-              ]
-            },
-            {
-              "n": 2,
-              "reagents": [
-                {
-                  "text": "H₂O",
-                  "smiles": "O"
-                }
-              ],
-              "conditions": "0 °C",
-              "intermediates": [
-                {
-                  "label": "Hemiaminal (C–O formed)",
-                  "forms": [
-                    "Cc1cc(OC)c(C(O)N(C)c2ccccc2)cc1OC"
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "2,5-dimethoxy-4-methylbenzaldehyde",
-            "smiles": "Cc1cc(OC)c(C=O)cc1OC"
-          },
-          "byproducts": "N-methylaniline (as HCl salt), HCl, phosphates (from POCl₃)",
-          "mechanismRefs": [
-            "General mechanism: TCI name reactions, Vilsmeier–Haack Reaction (Vilsmeier reagent, aryl iminium, hydrolysis); Organic Chemistry Portal, Vilsmeier Reaction (α-chloro amine); Named Reactions Explorer, Vilsmeier−Haack Reaction.",
-            "A. Vilsmeier, A. Haack. Ber. Dtsch. Chem. Ges. 1927, 60, 119 (doi:10.1002/cber.19270600118).",
-            "O. Meth-Cohn, S. P. Stanforth. The Vilsmeier–Haack Reaction. Comp. Org. Synth. 1991, 2, 777 (doi:10.1016/B978-0-08-052349-1.00049-4)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 6
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "N-methylformanilide",
-              "atom": 0
-            },
-            {
-              "transition": "step 1 int 3",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "N-methylformanilide",
-              "atom": 2
-            },
-            {
-              "transition": "step 2 int 1",
-              "mol": "reagent",
-              "step": 2,
-              "reagent": "H₂O",
-              "atom": 0
-            }
-          ],
-          "difficulty": {
-            "steps": 2,
-            "intermediates": 4,
-            "sigmaBondEvents": 6,
-            "score": 9.0
-          }
-        }
-      ]
-    },
-    {
       "date": "2026-11-01",
       "problems": [
         {
@@ -261,7 +117,7 @@
             "steps": 1,
             "intermediates": 5,
             "sigmaBondEvents": 4,
-            "score": 7.0
+            "score": 7
           }
         }
       ]
@@ -369,7 +225,7 @@
             "steps": 1,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 5.0
+            "score": 5
           }
         }
       ]
@@ -769,7 +625,7 @@
             "steps": 3,
             "intermediates": 3,
             "sigmaBondEvents": 6,
-            "score": 10.0
+            "score": 10
           }
         }
       ]
@@ -896,7 +752,7 @@
             "steps": 2,
             "intermediates": 3,
             "sigmaBondEvents": 6,
-            "score": 8.0
+            "score": 8
           }
         }
       ]
@@ -1026,7 +882,7 @@
             "steps": 2,
             "intermediates": 3,
             "sigmaBondEvents": 6,
-            "score": 8.0
+            "score": 8
           }
         }
       ]
@@ -1607,7 +1463,7 @@
             "steps": 2,
             "intermediates": 2,
             "sigmaBondEvents": 4,
-            "score": 6.0
+            "score": 6
           }
         }
       ]
@@ -1719,7 +1575,7 @@
             "steps": 2,
             "intermediates": 2,
             "sigmaBondEvents": 4,
-            "score": 6.0
+            "score": 6
           }
         }
       ]
@@ -1819,7 +1675,7 @@
             "steps": 1,
             "intermediates": 2,
             "sigmaBondEvents": 2,
-            "score": 3.0
+            "score": 3
           }
         }
       ]
@@ -1921,7 +1777,7 @@
             "steps": 1,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 5.0
+            "score": 5
           }
         }
       ]
@@ -2075,7 +1931,7 @@
             "steps": 3,
             "intermediates": 4,
             "sigmaBondEvents": 8,
-            "score": 12.0
+            "score": 12
           }
         }
       ]
@@ -2177,7 +2033,7 @@
             "steps": 1,
             "intermediates": 2,
             "sigmaBondEvents": 4,
-            "score": 4.0
+            "score": 4
           }
         }
       ]
@@ -2500,7 +2356,7 @@
             "steps": 2,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 7.0
+            "score": 7
           }
         }
       ]
@@ -3056,7 +2912,7 @@
             "steps": 2,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 7.0
+            "score": 7
           }
         }
       ]
@@ -3189,7 +3045,7 @@
             "steps": 1,
             "intermediates": 5,
             "sigmaBondEvents": 8,
-            "score": 9.0
+            "score": 9
           }
         }
       ]
@@ -3409,7 +3265,7 @@
             "steps": 1,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 5.0
+            "score": 5
           }
         }
       ]
@@ -3509,7 +3365,7 @@
             "steps": 1,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 5.0
+            "score": 5
           }
         }
       ]
@@ -3998,7 +3854,114 @@
             "steps": 1,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 5.0
+            "score": 5
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "problems": [
+        {
+          "id": "smn-corey-gilman-ganem-methyl-benzoate",
+          "reaction": "Corey–Gilman–Ganem oxidation",
+          "names": [
+            "Corey–Gilman–Ganem oxidation",
+            "Corey-Gilman-Ganem oxidation",
+            "Corey–Gilman–Ganem reaction",
+            "Corey-Gilman-Ganem reaction",
+            "Corey Gilman Ganem oxidation",
+            "Corey–Gilman–Ganem esterification",
+            "Corey–Gilman–Ganem"
+          ],
+          "repositories": [
+            {
+              "site": "Named Reactions Explorer",
+              "url": "https://say-my-name.net/reaction/corey-gilman-ganem-oxidation/"
+            }
+          ],
+          "source": {
+            "repository": "Named Reactions Explorer",
+            "citation": "Named Reactions Explorer, Corey–Gilman–Ganem Oxidation (general equation as drawn: benzaldehyde, MnO₂, KCN, MeOH → methyl benzoate; no R groups to substitute).",
+            "url": "https://say-my-name.net/reaction/corey-gilman-ganem-oxidation/",
+            "context": "General equation of the say-my-name.net page, drawn with benzaldehyde as the aldehyde and methanol as the alcohol; no substitution needed. The intermediates follow the page's mechanism image: addition of cyanide to the aldehyde (cyanohydrin alkoxide), binding of the alkoxide to MnO₂ (manganese ester), oxidation by loss of the C–H hydrogen to the acyl cyanide (benzoyl cyanide), and methanolysis of the acyl cyanide with release of HCN. The page gives no conditions."
+          },
+          "verified": false,
+          "verificationNote": "Viewed: the Named Reactions Explorer page and its two SVG images (general equation and mechanism), downloaded and rendered to PNG. The equation is used as drawn (benzaldehyde → methyl benzoate). The TCI and Organic Chemistry Portal pages refused requests (HTTP 403) during this run, so they could not be checked or linked. Original paper: bibliographic data checked on Crossref (doi:10.1021/ja01022a059); its text was not read. PubChem (InChIKey connectivity layer) matched: benzaldehyde (CID 240), potassium cyanide (CID 9032), manganese dioxide (CID 14801), methanol (CID 887), methyl benzoate (CID 7150). Structures a chemist should check: the cyanohydrin alkoxide (mandelonitrile alkoxide), the manganese ester drawn as on the page (O=Mn(O⁻)–O–CH(CN)Ph, a formal representation of the MnO₂-bound alkoxide) and benzoyl cyanide. The tetrahedral adduct of methanol to benzoyl cyanide is not drawn on the page and is not asked. The example is the page's equation, not a reported procedure.",
+          "substrate": {
+            "label": "benzaldehyde (C₆H₅CHO)",
+            "smiles": "O=Cc1ccccc1"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "reagents": [
+                {
+                  "text": "potassium cyanide (KCN)",
+                  "smiles": "[C-]#N.[K+]"
+                },
+                {
+                  "text": "manganese dioxide (MnO₂)",
+                  "smiles": "O=[Mn]=O"
+                },
+                {
+                  "text": "methanol (CH₃OH)",
+                  "smiles": "CO"
+                }
+              ],
+              "conditions": "",
+              "intermediates": [
+                {
+                  "label": "Cyanohydrin alkoxide (mandelonitrile anion): cyanide added to the aldehyde carbonyl (new C–C bond); the alkoxide then binds to manganese",
+                  "forms": [
+                    "[O-]C(C#N)c1ccccc1",
+                    "OC(C#N)c1ccccc1"
+                  ]
+                },
+                {
+                  "label": "Manganese ester O=Mn(O⁻)–O–CH(CN)Ph (new O–Mn bond); the C–H hydrogen is removed by an oxo ligand as the O–Mn bond breaks, giving the C=O of the acyl cyanide",
+                  "forms": [
+                    "O=[Mn]([O-])OC(C#N)c1ccccc1",
+                    "O=[Mn](O)OC(C#N)c1ccccc1"
+                  ]
+                },
+                {
+                  "label": "Benzoyl cyanide (acyl cyanide), after loss of the reduced manganese species; methanol then adds to the carbonyl and cyanide leaves (HCN), giving the ester",
+                  "forms": [
+                    "O=C(C#N)c1ccccc1"
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "methyl benzoate (C₆H₅CO₂CH₃)",
+            "smiles": "COC(=O)c1ccccc1"
+          },
+          "byproducts": "HCN, reduced manganese species (HMnO₂ on the page)",
+          "mechanismRefs": [
+            "Mechanism: Named Reactions Explorer, Corey–Gilman–Ganem Oxidation (mechanism image: cyanide addition to the aldehyde, manganese ester of the cyanohydrin, oxidation to the acyl cyanide with loss of HMnO₂, methanolysis with loss of HCN).",
+            "E. J. Corey, N. W. Gilman, B. E. Ganem. New methods for the oxidation of aldehydes to carboxylic acids and esters. J. Am. Chem. Soc. 1968, 90, 5616–5617. doi:10.1021/ja01022a059"
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 1
+            },
+            {
+              "transition": "product",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "methanol (CH₃OH)",
+              "atom": 1
+            }
+          ],
+          "difficulty": {
+            "steps": 1,
+            "intermediates": 3,
+            "sigmaBondEvents": 5,
+            "score": 5.5
           }
         }
       ]

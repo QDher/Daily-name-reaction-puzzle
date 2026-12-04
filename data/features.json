@@ -1488,6 +1488,48 @@
    "heavyAtomChange": 3,
    "ringChange": 1,
    "verified": false
+  },
+  {
+   "id": "smn-corey-gilman-ganem-methyl-benzoate",
+   "date": "2026-12-04",
+   "level": null,
+   "textbookLevel": null,
+   "reaction": "Corey–Gilman–Ganem oxidation",
+   "source": "Named Reactions Explorer",
+   "sourceYear": null,
+   "steps": 1,
+   "intermediates": 3,
+   "forms": 5,
+   "stepLevels": [
+    null
+   ],
+   "reagents": 3,
+   "reagentsWithSmiles": 3,
+   "uncommonReagents": 0,
+   "hints": 2,
+   "difficultyScore": 5.5,
+   "sigmaBondEvents": 5,
+   "substrate": {
+    "heavyAtoms": 8,
+    "rings": 1,
+    "aromaticRings": 1,
+    "heteroatoms": 1,
+    "stereocentres": 0,
+    "fsp3": 0,
+    "mw": 106
+   },
+   "product": {
+    "heavyAtoms": 10,
+    "rings": 1,
+    "aromaticRings": 1,
+    "heteroatoms": 2,
+    "stereocentres": 0,
+    "fsp3": 0.13,
+    "mw": 136.1
+   },
+   "heavyAtomChange": 2,
+   "ringChange": 0,
+   "verified": false
   }
  ]
 }
