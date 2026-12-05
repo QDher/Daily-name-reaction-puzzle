@@ -6,123 +6,6 @@
   },
   "sets": [
     {
-      "date": "2026-11-01",
-      "problems": [
-        {
-          "id": "smn-paal-knorr-pyrrole-trimethylpyrrole",
-          "reaction": "Paal–Knorr pyrrole synthesis",
-          "names": [
-            "Paal–Knorr pyrrole synthesis",
-            "Paal–Knorr synthesis",
-            "Paal–Knorr reaction",
-            "Paal–Knorr pyrrole",
-            "Paal–Knorr"
-          ],
-          "repositories": [
-            {
-              "site": "Named Reactions Explorer",
-              "url": "https://say-my-name.net/reaction/paal-knorr-pyrrole-synthesis/"
-            },
-            {
-              "site": "Organic Chemistry Portal",
-              "url": "https://www.organic-chemistry.org/namedreactions/paal-knorr-pyrrole-synthesis.shtm"
-            }
-          ],
-          "source": {
-            "repository": "Named Reactions Explorer",
-            "citation": "Named Reactions Explorer, Paal–Knorr Pyrrole Synthesis: general equation with R = R′ = Me on the 1,4-diketone and R = Me on the amine.",
-            "url": "https://say-my-name.net/reaction/paal-knorr-pyrrole-synthesis/",
-            "context": "Equation of the say-my-name.net page (1,4-diketone + RNH₂ → N-substituted pyrrole), R groups replaced by methyl. The page gives no conditions."
-          },
-          "verified": false,
-          "verificationNote": "Equation and mechanism images of say-my-name.net viewed in a browser; intermediates follow that mechanism (hemiaminal, 2,5-dihydroxypyrrolidine, cyclic iminium, 2-hydroxy-2,3-dihydropyrrole, 2H-pyrrolium). The Organic Chemistry Portal page describes the same hemiaminal-cyclization pathway (Amarnath 1991).",
-          "substrate": {
-            "label": "hexane-2,5-dione",
-            "smiles": "CC(=O)CCC(C)=O"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "reagents": [
-                {
-                  "text": "MeNH₂",
-                  "smiles": "CN"
-                }
-              ],
-              "conditions": "",
-              "intermediates": [
-                {
-                  "label": "Hemiaminal (C–N formed)",
-                  "forms": [
-                    "CNC(C)(O)CCC(C)=O"
-                  ]
-                },
-                {
-                  "label": "2,5-Dihydroxypyrrolidine (second C–N formed)",
-                  "forms": [
-                    "CN1C(C)(O)CCC1(C)O"
-                  ]
-                },
-                {
-                  "label": "Cyclic iminium ion (C–O broken, −H₂O)",
-                  "forms": [
-                    "C[N+]1=C(C)CCC1(C)O"
-                  ]
-                },
-                {
-                  "label": "2-Hydroxy-2,3-dihydropyrrole (enamine, −H⁺)",
-                  "forms": [
-                    "CN1C(C)=CCC1(C)O"
-                  ]
-                },
-                {
-                  "label": "2H-Pyrrolium ion (C–O broken, −H₂O)",
-                  "forms": [
-                    "C[N+]1=C(C)CC=C1C"
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "1,2,5-trimethylpyrrole",
-            "smiles": "Cc1ccc(C)n1C"
-          },
-          "byproducts": "2 H₂O",
-          "mechanismRefs": [
-            "Mechanism: Named Reactions Explorer, Paal–Knorr Pyrrole Synthesis (say-my-name.net); Organic Chemistry Portal, Paal–Knorr Pyrrole Synthesis.",
-            "V. Amarnath, D. C. Anthony, K. Amarnath, W. M. Valentine, L. A. Wetterau, D. G. Graham. Intermediates in the Paal–Knorr synthesis of pyrroles. J. Org. Chem. 1991, 56, 6924–6931 (doi:10.1021/jo00024a040).",
-            "L. Knorr. Ber. Dtsch. Chem. Ges. 1884, 17, 2863; C. Paal. Ber. Dtsch. Chem. Ges. 1885, 18, 367."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 1
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "MeNH₂",
-              "atom": 1
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "substrate",
-              "atom": 5
-            }
-          ],
-          "difficulty": {
-            "steps": 1,
-            "intermediates": 5,
-            "sigmaBondEvents": 4,
-            "score": 7
-          }
-        }
-      ]
-    },
-    {
       "date": "2026-11-02",
       "problems": [
         {
@@ -3962,6 +3845,144 @@
             "intermediates": 3,
             "sigmaBondEvents": 5,
             "score": 5.5
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "problems": [
+        {
+          "id": "smn-perkin-cinnamic-acid",
+          "reaction": "Perkin reaction",
+          "names": [
+            "Perkin reaction",
+            "Perkin condensation",
+            "Perkin synthesis",
+            "Perkin"
+          ],
+          "repositories": [
+            {
+              "site": "Named Reactions Explorer",
+              "url": "https://say-my-name.net/reaction/perkin-reaction/"
+            }
+          ],
+          "source": {
+            "repository": "Named Reactions Explorer",
+            "citation": "Named Reactions Explorer, Perkin Reaction (general equation: ArCHO, 1) Ac₂O, base; 2) NaOH(aq) → ArCH=CHCO₂H; drawn with Ar = Ph).",
+            "url": "https://say-my-name.net/reaction/perkin-reaction/",
+            "context": "General equation of the say-my-name.net page with Ar = phenyl (benzaldehyde → cinnamic acid). The page names the base only as \"base\" and gives no conditions. The intermediates follow the page's mechanism image: enolate of acetic anhydride (not asked: a tautomer/deprotonated form of the reagent), aldol alkoxide, cyclic tetrahedral intermediate from intramolecular attack of the alkoxide on the acetyl carbonyl, 3-acetoxy-3-phenylpropanoate after acetyl transfer, mixed anhydride with Ac₂O, elimination of acetate to the cinnamic acetic anhydride, and hydrolysis by aqueous NaOH to cinnamate (shown as the acid in the equation)."
+          },
+          "verified": false,
+          "verificationNote": "Viewed: the Named Reactions Explorer page and its two SVG images (general equation and mechanism), downloaded and rendered to PNG. Ar replaced by phenyl. The TCI and Organic Chemistry Portal pages refused requests (HTTP 403) during this run, so they could not be checked or linked. Original paper (W. H. Perkin, J. Chem. Soc. 1868) not read. PubChem (InChIKey connectivity layer) matched: benzaldehyde (CID 240), acetic anhydride (CID 7918), trans-cinnamic acid (CID 444539). Structures a chemist should check: the aldol alkoxide, the cyclic tetrahedral intermediate (2-methyl-1,3-dioxan-4-one alkoxide), 3-acetoxy-3-phenylpropanoate, its mixed anhydride and cinnamic acetic anhydride, all drawn as on the page's mechanism image. The example is the page's equation, not a reported procedure.",
+          "substrate": {
+            "label": "benzaldehyde (C₆H₅CHO)",
+            "smiles": "O=Cc1ccccc1"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "reagents": [
+                {
+                  "text": "acetic anhydride (Ac₂O)",
+                  "smiles": "CC(=O)OC(C)=O"
+                },
+                {
+                  "text": "base"
+                }
+              ],
+              "conditions": "",
+              "intermediates": [
+                {
+                  "label": "Aldol alkoxide: the enolate of acetic anhydride added to the aldehyde carbonyl (new C–C bond); the alkoxide then attacks the acetyl carbonyl of the anhydride",
+                  "forms": [
+                    "CC(=O)OC(=O)CC([O-])c1ccccc1",
+                    "CC(=O)OC(=O)CC(O)c1ccccc1"
+                  ]
+                },
+                {
+                  "label": "Cyclic tetrahedral intermediate (2-methyl-6-phenyl-1,3-dioxan-4-one 2-oxide; new O–C bond); the ring opens by cleavage of the C–O bond to the carboxyl, transferring the acetyl group to the benzylic oxygen",
+                  "forms": [
+                    "CC1([O-])OC(=O)CC(c2ccccc2)O1",
+                    "CC1(O)OC(=O)CC(c2ccccc2)O1"
+                  ]
+                },
+                {
+                  "label": "3-Acetoxy-3-phenylpropanoate (acetyl transferred to the benzylic oxygen); the carboxylate is then acylated by acetic anhydride (loss of acetate)",
+                  "forms": [
+                    "CC(=O)OC(c1ccccc1)CC(=O)[O-]",
+                    "CC(=O)OC(c1ccccc1)CC(=O)O"
+                  ]
+                },
+                {
+                  "label": "Mixed anhydride of 3-acetoxy-3-phenylpropanoic acid and acetic acid; deprotonation at the α-carbon and loss of acetate from the benzylic position (elimination) forms the C=C bond",
+                  "forms": [
+                    "CC(=O)OC(c1ccccc1)CC(=O)OC(C)=O"
+                  ]
+                },
+                {
+                  "label": "Cinnamic acetic anhydride (new C=C bond conjugated with the anhydride carbonyl); aqueous hydroxide then cleaves the anhydride, releasing acetate and cinnamate",
+                  "forms": [
+                    "CC(=O)OC(=O)/C=C/c1ccccc1",
+                    "CC(=O)OC(=O)C=Cc1ccccc1"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "reagents": [
+                {
+                  "text": "aqueous sodium hydroxide (NaOH, H₂O)"
+                }
+              ],
+              "conditions": "",
+              "intermediates": []
+            }
+          ],
+          "product": {
+            "label": "cinnamic acid ((E)-3-phenylprop-2-enoic acid, C₆H₅CH=CHCO₂H; formed as the carboxylate in aqueous NaOH)",
+            "smiles": "OC(=O)/C=C/c1ccccc1"
+          },
+          "byproducts": "acetate / acetic acid",
+          "mechanismRefs": [
+            "Mechanism: Named Reactions Explorer, Perkin Reaction (mechanism image: enolization of acetic anhydride, aldol addition to the aldehyde, intramolecular acetyl transfer via a cyclic tetrahedral intermediate, mixed anhydride formation with Ac₂O, elimination of acetate, hydrolysis with aqueous NaOH).",
+            "W. H. Perkin. On the hydride of aceto-salicyl. J. Chem. Soc. 1868, 21, 181–186. doi:10.1039/JS8682100181",
+            "J. R. Johnson. The Perkin Reaction and Related Reactions. Org. React. 1942, 1, 210–265. doi:10.1002/0471264180.or001.08"
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 0
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "acetic anhydride (Ac₂O)",
+              "atom": 5
+            },
+            {
+              "transition": "step 1 int 2",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "acetic anhydride (Ac₂O)",
+              "atom": 1
+            },
+            {
+              "transition": "step 1 int 3",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "acetic anhydride (Ac₂O)",
+              "atom": 3
+            }
+          ],
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 5,
+            "sigmaBondEvents": 7,
+            "score": 10.5
           }
         }
       ]

@@ -1530,6 +1530,49 @@
    "heavyAtomChange": 2,
    "ringChange": 0,
    "verified": false
+  },
+  {
+   "id": "smn-perkin-cinnamic-acid",
+   "date": "2026-12-05",
+   "level": null,
+   "textbookLevel": null,
+   "reaction": "Perkin reaction",
+   "source": "Named Reactions Explorer",
+   "sourceYear": null,
+   "steps": 2,
+   "intermediates": 5,
+   "forms": 9,
+   "stepLevels": [
+    null,
+    null
+   ],
+   "reagents": 3,
+   "reagentsWithSmiles": 1,
+   "uncommonReagents": 0,
+   "hints": 4,
+   "difficultyScore": 10.5,
+   "sigmaBondEvents": 7,
+   "substrate": {
+    "heavyAtoms": 8,
+    "rings": 1,
+    "aromaticRings": 1,
+    "heteroatoms": 1,
+    "stereocentres": 0,
+    "fsp3": 0,
+    "mw": 106
+   },
+   "product": {
+    "heavyAtoms": 11,
+    "rings": 1,
+    "aromaticRings": 1,
+    "heteroatoms": 2,
+    "stereocentres": 0,
+    "fsp3": 0,
+    "mw": 148.1
+   },
+   "heavyAtomChange": 3,
+   "ringChange": 0,
+   "verified": false
   }
  ]
 }

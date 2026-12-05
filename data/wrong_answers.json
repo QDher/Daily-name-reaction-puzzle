@@ -19,6 +19,14 @@
    },
    "examples": []
   },
+  "smn-corey-gilman-ganem-methyl-benzoate": {
+   "rejected": 1,
+   "visitors": 1,
+   "categories": {
+    "same_skeleton": 1
+   },
+   "examples": []
+  },
   "smn-demjanov-rearrangement-cyclopentanol": {
    "rejected": 8,
    "visitors": 10,
