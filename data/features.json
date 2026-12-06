@@ -1573,6 +1573,48 @@
    "heavyAtomChange": 3,
    "ringChange": 0,
    "verified": false
+  },
+  {
+   "id": "smn-combes-2-4-dimethylquinoline",
+   "date": "2026-12-06",
+   "level": null,
+   "textbookLevel": null,
+   "reaction": "Combes quinoline synthesis",
+   "source": "Named Reactions Explorer",
+   "sourceYear": null,
+   "steps": 1,
+   "intermediates": 3,
+   "forms": 8,
+   "stepLevels": [
+    null
+   ],
+   "reagents": 2,
+   "reagentsWithSmiles": 1,
+   "uncommonReagents": 0,
+   "hints": 4,
+   "difficultyScore": 5,
+   "sigmaBondEvents": 4,
+   "substrate": {
+    "heavyAtoms": 7,
+    "rings": 1,
+    "aromaticRings": 1,
+    "heteroatoms": 1,
+    "stereocentres": 0,
+    "fsp3": 0,
+    "mw": 93.1
+   },
+   "product": {
+    "heavyAtoms": 12,
+    "rings": 2,
+    "aromaticRings": 2,
+    "heteroatoms": 1,
+    "stereocentres": 0,
+    "fsp3": 0.18,
+    "mw": 157.1
+   },
+   "heavyAtomChange": 5,
+   "ringChange": 1,
+   "verified": false
   }
  ]
 }

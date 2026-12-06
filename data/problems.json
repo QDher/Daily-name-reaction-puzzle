@@ -6,114 +6,6 @@
   },
   "sets": [
     {
-      "date": "2026-11-02",
-      "problems": [
-        {
-          "id": "tci-pummerer-ethylthio-phenylthienofuran",
-          "reaction": "Pummerer rearrangement",
-          "names": [
-            "Pummerer rearrangement",
-            "Pummerer reaction",
-            "Pummerer cyclization",
-            "Pummerer-induced cyclization",
-            "Pummerer"
-          ],
-          "repositories": [
-            {
-              "site": "TCI name reactions",
-              "url": "https://www.tcichemicals.com/product/name_reaction/Pummerer_Rearrangement"
-            },
-            {
-              "site": "Named Reactions Explorer",
-              "url": "https://say-my-name.net/reaction/pummerer-rearrangement/"
-            }
-          ],
-          "source": {
-            "repository": "TCI name reactions",
-            "citation": "C. O. Kappe, A. Padwa. A Facile and Efficient Synthesis of Thieno[2,3-c]furans and Furo[3,4-b]indoles via a Pummerer-Induced Cyclization Reaction. J. Org. Chem. 1996, 61, 6166–6174.",
-            "doi": "10.1021/jo9607929",
-            "context": "TCI page, reference 2). The α-thiocarbocation from the Pummerer reaction of an o-aroyl-substituted sulfoxide is trapped by the adjacent keto oxygen; without a dienophile the paper isolates 4-(ethylthio)-6-phenylthieno[2,3-c]furan. Ac₂O/toluene with catalytic p-TsOH are the conditions the abstract gives as best (they suppress the normal acetoxy-sulfide Pummerer product)."
-          },
-          "verified": false,
-          "verificationNote": "The TCI scheme image could not be downloaded (proxy refusal), so the drawn example could not be identified; this is a representative entry taken from the abstract of ref. 2 (PubMed), which names the product 4-(ethylthio)-6-phenylthieno[2,3-c]furan. The sulfoxide precursor, 2-benzoyl-3-[(ethylsulfinyl)methyl]thiophene, was deduced from the product's ring numbering (Ph on C6, next to the thiophene S; SEt on C4) and not read in the paper; the exact conditions for this entry were not read either. Mechanism follows the TCI page (O-acylation of the sulfoxide, elimination to the thionium/α-thiocarbocation, nucleophilic trapping) with the keto oxygen as internal nucleophile, as in the abstract. A chemist should check the substrate regiochemistry and the conditions.",
-          "substrate": {
-            "label": "2-benzoyl-3-[(ethylsulfinyl)methyl]thiophene",
-            "smiles": "CCS(=O)Cc1ccsc1C(=O)c1ccccc1"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "reagents": [
-                {
-                  "text": "Ac₂O",
-                  "smiles": "CC(=O)OC(C)=O"
-                },
-                {
-                  "text": "p-TsOH (cat.)"
-                }
-              ],
-              "conditions": "toluene",
-              "intermediates": [
-                {
-                  "label": "Acetoxysulfonium ion (O–C(acyl) formed)",
-                  "forms": [
-                    "CC[S+](OC(C)=O)Cc1ccsc1C(=O)c1ccccc1"
-                  ]
-                },
-                {
-                  "label": "Thionium ion / α-thiocarbocation (S–O broken, −AcOH)",
-                  "forms": [
-                    "CC[S+]=Cc1ccsc1C(=O)c1ccccc1",
-                    "CCS[CH+]c1ccsc1C(=O)c1ccccc1"
-                  ]
-                },
-                {
-                  "label": "Cyclic oxocarbenium ion (C–O formed by the keto oxygen)",
-                  "forms": [
-                    "CCSC1[O+]=C(c2ccccc2)c2sccc21",
-                    "CCSC1O[C+](c2ccccc2)c2sccc21"
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "4-(ethylthio)-6-phenylthieno[2,3-c]furan",
-            "smiles": "CCSc1oc(-c2ccccc2)c2sccc12"
-          },
-          "byproducts": "AcOH (2 equiv. overall: one from O-acylation/elimination, one from the deprotonation step as AcO⁻ + H⁺)",
-          "mechanismRefs": [
-            "General mechanism: TCI name reactions, Pummerer Rearrangement (acylation of the sulfoxide oxygen, elimination to the thionium intermediate, trapping by a nucleophile); Named Reactions Explorer, Pummerer Rearrangement (say-my-name.net).",
-            "R. Pummerer. Ber. Dtsch. Chem. Ges. 1909, 42, 2282 (doi:10.1002/cber.19090420262).",
-            "C. O. Kappe, A. Padwa. J. Org. Chem. 1996, 61, 6166 (doi:10.1021/jo9607929); A. Padwa, D. E. Gunn, M. H. Osterhout. Application of the Pummerer Reaction toward the Synthesis of Complex Carbocycles and Heterocycles. Synthesis 1997, 1353 (doi:10.1055/s-1997-1384)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 2
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "substrate",
-              "atom": 4
-            },
-            {
-              "transition": "step 1 int 3",
-              "mol": "substrate",
-              "atom": 11
-            }
-          ],
-          "difficulty": {
-            "steps": 1,
-            "intermediates": 3,
-            "sigmaBondEvents": 4,
-            "score": 5
-          }
-        }
-      ]
-    },
-    {
       "date": "2026-11-03",
       "problems": [
         {
@@ -508,7 +400,7 @@
             "steps": 3,
             "intermediates": 3,
             "sigmaBondEvents": 6,
-            "score": 10
+            "score": 10.0
           }
         }
       ]
@@ -635,7 +527,7 @@
             "steps": 2,
             "intermediates": 3,
             "sigmaBondEvents": 6,
-            "score": 8
+            "score": 8.0
           }
         }
       ]
@@ -765,7 +657,7 @@
             "steps": 2,
             "intermediates": 3,
             "sigmaBondEvents": 6,
-            "score": 8
+            "score": 8.0
           }
         }
       ]
@@ -1346,7 +1238,7 @@
             "steps": 2,
             "intermediates": 2,
             "sigmaBondEvents": 4,
-            "score": 6
+            "score": 6.0
           }
         }
       ]
@@ -1458,7 +1350,7 @@
             "steps": 2,
             "intermediates": 2,
             "sigmaBondEvents": 4,
-            "score": 6
+            "score": 6.0
           }
         }
       ]
@@ -1558,7 +1450,7 @@
             "steps": 1,
             "intermediates": 2,
             "sigmaBondEvents": 2,
-            "score": 3
+            "score": 3.0
           }
         }
       ]
@@ -1660,7 +1552,7 @@
             "steps": 1,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 5
+            "score": 5.0
           }
         }
       ]
@@ -1814,7 +1706,7 @@
             "steps": 3,
             "intermediates": 4,
             "sigmaBondEvents": 8,
-            "score": 12
+            "score": 12.0
           }
         }
       ]
@@ -1916,7 +1808,7 @@
             "steps": 1,
             "intermediates": 2,
             "sigmaBondEvents": 4,
-            "score": 4
+            "score": 4.0
           }
         }
       ]
@@ -2239,7 +2131,7 @@
             "steps": 2,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 7
+            "score": 7.0
           }
         }
       ]
@@ -2795,7 +2687,7 @@
             "steps": 2,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 7
+            "score": 7.0
           }
         }
       ]
@@ -2928,7 +2820,7 @@
             "steps": 1,
             "intermediates": 5,
             "sigmaBondEvents": 8,
-            "score": 9
+            "score": 9.0
           }
         }
       ]
@@ -3148,7 +3040,7 @@
             "steps": 1,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 5
+            "score": 5.0
           }
         }
       ]
@@ -3248,7 +3140,7 @@
             "steps": 1,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 5
+            "score": 5.0
           }
         }
       ]
@@ -3737,7 +3629,7 @@
             "steps": 1,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 5
+            "score": 5.0
           }
         }
       ]
@@ -3983,6 +3875,122 @@
             "intermediates": 5,
             "sigmaBondEvents": 7,
             "score": 10.5
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "problems": [
+        {
+          "id": "smn-combes-2-4-dimethylquinoline",
+          "reaction": "Combes quinoline synthesis",
+          "names": [
+            "Combes reaction",
+            "Combes quinoline synthesis",
+            "Combes synthesis",
+            "Combes quinoline reaction",
+            "Combes"
+          ],
+          "repositories": [
+            {
+              "site": "Named Reactions Explorer",
+              "url": "https://say-my-name.net/reaction/combes-quinoline-synthesis/"
+            }
+          ],
+          "source": {
+            "repository": "Named Reactions Explorer",
+            "citation": "Named Reactions Explorer, Combes Quinoline Synthesis (general equation, R = R′ = Me).",
+            "url": "https://say-my-name.net/reaction/combes-quinoline-synthesis/",
+            "context": "General equation of the say-my-name.net page (aniline + 1,3-diketone RC(O)CH₂C(O)R′, H⁺, heat → 2-R-4-R′-quinoline) with R = R′ = Me (the page draws both carbonyls as ketones, so Me is the simplest group; H would make malondialdehyde): aniline + pentane-2,4-dione → 2,4-dimethylquinoline. The intermediates follow the page's mechanism image: addition of the amine to a carbonyl (hemiaminal), loss of water to the imine, tautomerisation to the enamine, ring closure of the arene onto the second (protonated) carbonyl giving the cyclohexadienyl/iminium cation, rearomatisation to the 4-hydroxy-1,4-dihydroquinoline and loss of water to the quinoline. The page gives H⁺ and heat and names no particular acid."
+          },
+          "verified": false,
+          "verificationNote": "Viewed: the Named Reactions Explorer page and its two SVG images (general equation and mechanism), downloaded and rendered to PNG. Substitution chosen here: R = R′ = Me. The TCI and Organic Chemistry Portal pages refused requests (HTTP 403) during this run, so their pages could not be checked or linked; no reference article was read (the Sloop 2009 mechanistic study was identified through Crossref metadata only). PubChem (InChIKey connectivity layer) matched: aniline (CID 6115), pentane-2,4-dione (CID 31261), 2,4-dimethylquinoline (CID 14536). Structures a chemist should check: the hemiaminal 4-hydroxy-4-(phenylamino)pentan-2-one (the page's drawing shows the aryl ring as a cyclohexadiene, taken here as a drawing slip and drawn as phenyl), the imine 4-(phenylimino)pentan-2-one with its enamine tautomer 4-(phenylamino)pent-3-en-2-one (one species for the comparison key), the cyclised cation after attack of the arene ortho carbon on the second carbonyl (iminium and three cyclohexadienyl resonance forms accepted) and 2,4-dimethyl-1,4-dihydroquinolin-4-ol, which differs from the cation only by a proton (one species for the comparison key, also accepted). The example is the page's general equation, not a reported procedure; in practice concentrated H₂SO₄ is the usual acid.",
+          "substrate": {
+            "label": "aniline (C₆H₅NH₂)",
+            "smiles": "Nc1ccccc1"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "reagents": [
+                {
+                  "text": "pentane-2,4-dione (CH₃COCH₂COCH₃)",
+                  "smiles": "CC(=O)CC(C)=O"
+                },
+                {
+                  "text": "acid (H⁺)"
+                }
+              ],
+              "conditions": "heat",
+              "intermediates": [
+                {
+                  "label": "4-Hydroxy-4-(phenylamino)pentan-2-one (hemiaminal): the amine nitrogen added to one carbonyl carbon (new C–N bond); loss of water comes next",
+                  "forms": [
+                    "CC(O)(Nc1ccccc1)CC(C)=O"
+                  ]
+                },
+                {
+                  "label": "4-(Phenylimino)pentan-2-one (imine, C=N), after loss of water; it tautomerises to the enamine 4-(phenylamino)pent-3-en-2-one (same species for the comparison key), whose arene ortho carbon then attacks the second, protonated carbonyl carbon",
+                  "forms": [
+                    "CC(=Nc1ccccc1)CC(C)=O",
+                    "CC(Nc1ccccc1)=CC(C)=O"
+                  ]
+                },
+                {
+                  "label": "Cyclised cation (new C–C bond between the arene ortho carbon and the former second carbonyl carbon, now C4 bearing OH; iminium / cyclohexadienyl cation); loss of the ring-fusion proton restores the aromatic ring to give 2,4-dimethyl-1,4-dihydroquinolin-4-ol (same species for the comparison key), whose OH is then protonated and lost as water (C4–O bond broken) to give the aromatic quinoline",
+                  "forms": [
+                    "CC1=CC(C)(O)C2C=CC=CC2=[NH+]1",
+                    "CC1=CC(C)(O)C2C=CC=C[C+]2N1",
+                    "CC1=CC(C)(O)C2C=C[CH+]C=C2N1",
+                    "CC1=CC(C)(O)C2[CH+]C=CC=C2N1",
+                    "CC1=CC(C)(O)c2ccccc2N1"
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "2,4-dimethylquinoline",
+            "smiles": "Cc1cc(C)c2ccccc2n1"
+          },
+          "byproducts": "2 H₂O",
+          "mechanismRefs": [
+            "Mechanism: Named Reactions Explorer, Combes Quinoline Synthesis (mechanism image: addition of the amine to a carbonyl, dehydration to the imine, tautomerisation to the enamine, cyclisation of the arene onto the second carbonyl, rearomatisation, dehydration).",
+            "A. Combes. Sur les synthèses dans la série quinoléique au moyen de l'acétylacétone et de ses dérivés. Bull. Soc. Chim. Fr. 1888, 49, 89–92.",
+            "J. C. Sloop. Quinoline formation via a modified Combes reaction: examination of kinetics, substituent effects, and mechanistic pathways. J. Phys. Org. Chem. 2009, 22, 110–117. doi:10.1002/poc.1433"
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 0
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "pentane-2,4-dione (CH₃COCH₂COCH₃)",
+              "atom": 1
+            },
+            {
+              "transition": "step 1 int 3",
+              "mol": "substrate",
+              "atom": 6
+            },
+            {
+              "transition": "step 1 int 3",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "pentane-2,4-dione (CH₃COCH₂COCH₃)",
+              "atom": 4
+            }
+          ],
+          "difficulty": {
+            "steps": 1,
+            "intermediates": 3,
+            "sigmaBondEvents": 4,
+            "score": 5.0
           }
         }
       ]
