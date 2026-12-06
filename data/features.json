@@ -598,7 +598,7 @@
    },
    "heavyAtomChange": 0,
    "ringChange": 0,
-   "verified": false
+   "verified": true
   },
   {
    "id": "smn-stobbe-condensation-ethoxycarbonyl-methylpentenoic-acid",
@@ -769,7 +769,7 @@
    },
    "heavyAtomChange": 1,
    "ringChange": 0,
-   "verified": false
+   "verified": true
   },
   {
    "id": "smn-knorr-pyrazole-3-5-dimethylpyrazole",

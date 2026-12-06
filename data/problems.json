@@ -6,160 +6,6 @@
   },
   "sets": [
     {
-      "date": "2026-11-03",
-      "problems": [
-        {
-          "id": "tci-corey-fuchs-citronellal-alkyne",
-          "reaction": "Corey–Fuchs reaction",
-          "names": [
-            "Corey–Fuchs reaction",
-            "Corey-Fuchs reaction",
-            "Corey–Fuchs",
-            "Corey-Fuchs",
-            "Corey–Fuchs alkyne synthesis",
-            "Corey–Fuchs olefination",
-            "Ramirez–Corey–Fuchs reaction"
-          ],
-          "repositories": [
-            {
-              "site": "TCI name reactions",
-              "url": "https://www.tcichemicals.com/product/name_reaction/Corey-Fuchs_reaction"
-            },
-            {
-              "site": "Named Reactions Explorer",
-              "url": "https://say-my-name.net/reaction/corey-fuchs-reaction/"
-            }
-          ],
-          "source": {
-            "repository": "TCI name reactions",
-            "citation": "K. C. Nicolaou, A. A. Shah, H. Korman, T. Khan, L. Shi, W. Worawalai, E. A. Theodorakis. Total Synthesis and Structural Revision of Antibiotic CJ-16,264. Angew. Chem. Int. Ed. 2015, 54, 9203–9208.",
-            "doi": "10.1002/anie.201504337",
-            "context": "TCI page, reference 1) (the page prints the volume as 45). First steps of the synthesis: citronellal treated with the ylide from Ph₃P and CBr₄ gives the 1,1-dibromoolefin (98%), and exposure to n-BuLi gives the terminal acetylene (95%). Solvents and temperatures are in the SI and were not read."
-          },
-          "verified": false,
-          "verificationNote": "The TCI scheme image could not be downloaded (proxy refusal), so the drawn example 1) was not seen; the structures come from the PMC full text of ref. 1 (citronellal → 1,1-dibromoolefin → terminal alkyne), stereochemistry omitted. The say-my-name.net equation and mechanism images could not be downloaded either. Mechanism is the established one (TCI text gives only the two-step summary): Wittig-type addition of Ph₃P=CBr₂ via betaine/oxaphosphetane, then Br/Li exchange, α-elimination to the vinylidene carbene and Fritsch–Buttenberg–Wiechell 1,2-H shift, deprotonation by the second equivalent of BuLi and aqueous workup. A chemist should check the betaine/oxaphosphetane drawings and the carbene (drawn as [C]=C) in step 2; the alternative pathway (HBr elimination to the bromoalkyne, then Br/Li exchange) is also found in textbooks.",
-          "substrate": {
-            "label": "Citronellal",
-            "smiles": "CC(C)=CCCC(C)CC=O"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "reagents": [
-                {
-                  "text": "CBr₄",
-                  "smiles": "BrC(Br)(Br)Br"
-                },
-                {
-                  "text": "PPh₃",
-                  "smiles": "P(c1ccccc1)(c1ccccc1)c1ccccc1"
-                }
-              ],
-              "conditions": "",
-              "intermediates": [
-                {
-                  "label": "Betaine (C–C formed by the dibromomethylene ylide Ph₃P=CBr₂)",
-                  "forms": [
-                    "[O-]C(CC(C)CCC=C(C)C)C(Br)(Br)[P+](c1ccccc1)(c1ccccc1)c1ccccc1"
-                  ]
-                },
-                {
-                  "label": "Oxaphosphetane (O–P formed)",
-                  "forms": [
-                    "CC(C)=CCCC(C)CC1OP(c2ccccc2)(c2ccccc2)(c2ccccc2)C1(Br)Br"
-                  ]
-                },
-                {
-                  "label": "1,1-Dibromoolefin (isolable; −Ph₃PO)",
-                  "forms": [
-                    "CC(C)=CCCC(C)CC=C(Br)Br"
-                  ]
-                }
-              ]
-            },
-            {
-              "n": 2,
-              "reagents": [
-                {
-                  "text": "n-BuLi (2 equiv.)"
-                },
-                {
-                  "text": "H₂O (workup)"
-                }
-              ],
-              "conditions": "",
-              "intermediates": [
-                {
-                  "label": "1-Bromo-1-lithioalkene (Br/Li exchange)",
-                  "forms": [
-                    "CC(C)=CCCC(C)CC=[C-]Br",
-                    "CC(C)=CCCC(C)CC=C([Li])Br"
-                  ]
-                },
-                {
-                  "label": "Vinylidene carbene (α-elimination of LiBr), then 1,2-H shift",
-                  "forms": [
-                    "CC(C)=CCCC(C)CC=[C]"
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "4,8-Dimethylnon-7-en-1-yne",
-            "smiles": "CC(C)=CCCC(C)CC#C"
-          },
-          "byproducts": "Ph₃PO, Ph₃PBr₂ (from the second PPh₃ in ylide formation); LiBr, n-BuBr, butane",
-          "mechanismRefs": [
-            "TCI name reactions, Corey-Fuchs Reaction (aldehyde → isolable 1,1-dibromoalkene with PPh₃/CBr₄, then strong base such as BuLi → terminal alkyne); Named Reactions Explorer, Corey−Fuchs Reaction (say-my-name.net).",
-            "E. J. Corey, P. L. Fuchs. Tetrahedron Lett. 1972, 13, 3769 (doi:10.1016/S0040-4039(01)94157-7).",
-            "F. Ramirez, N. B. Desai, N. McKelvie. J. Am. Chem. Soc. 1962, 84, 1745 (doi:10.1021/ja00868a057) (dibromomethylenation with Ph₃P/CBr₄)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 10
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "CBr₄",
-              "atom": 1
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "CBr₄",
-              "atom": 3
-            },
-            {
-              "transition": "step 2 int 1",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "CBr₄",
-              "atom": 2
-            },
-            {
-              "transition": "step 2 int 2",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "CBr₄",
-              "atom": 0
-            }
-          ],
-          "difficulty": {
-            "steps": 2,
-            "intermediates": 5,
-            "sigmaBondEvents": 9,
-            "score": 11.5
-          }
-        }
-      ]
-    },
-    {
       "date": "2026-11-04",
       "problems": [
         {
@@ -400,7 +246,7 @@
             "steps": 3,
             "intermediates": 3,
             "sigmaBondEvents": 6,
-            "score": 10.0
+            "score": 10
           }
         }
       ]
@@ -527,7 +373,7 @@
             "steps": 2,
             "intermediates": 3,
             "sigmaBondEvents": 6,
-            "score": 8.0
+            "score": 8
           }
         }
       ]
@@ -657,7 +503,7 @@
             "steps": 2,
             "intermediates": 3,
             "sigmaBondEvents": 6,
-            "score": 8.0
+            "score": 8
           }
         }
       ]
@@ -1155,7 +1001,12 @@
             "url": "https://say-my-name.net/reaction/favorskii-rearrangement/",
             "context": "General equation of the say-my-name.net page (2-halocycloheptanone + Nuc⁻ (OH, OR, NR₂) → cyclohexanecarbonyl–Nuc, ring contraction) with X = Br (halide) and Nuc⁻ = HO⁻ (the simplest nucleophile listed): 2-bromocycloheptanone → cyclohexanecarboxylic acid. The intermediates follow the page's mechanism image: enol, intramolecular displacement of X⁻ to the bicyclic cyclopropanone, addition of Nuc⁻ to its carbonyl (tetrahedral alkoxide), ring opening to the ring-contracted carbanion and protonation (H⁺). The page gives no conditions; aqueous NaOH and an acidic work-up (to obtain the free acid from its carboxylate) are chosen here."
           },
-          "verified": false,
+          "verified": true,
+          "verifiedBy": {
+            "rule": "visitors",
+            "visitors": 3,
+            "date": "2026-12-06"
+          },
           "verificationNote": "Viewed: the Named Reactions Explorer page and its two SVG images (general equation and mechanism), downloaded and rendered to PNG. Substitution chosen here: X = Br, Nuc⁻ = HO⁻ (aqueous NaOH), with an acidic work-up added to give the free acid; the page gives no conditions. TCI and Organic Chemistry Portal pages refused requests (HTTP 403) during this run, so they could not be checked or linked; no reference article was read. PubChem (connectivity layer of the InChIKey): 2-bromocycloheptanone CID 544279, cyclohexanecarboxylic acid CID 7413 and sodium hydroxide CID 14798 matched; the intermediate bicyclo[4.1.0]heptan-7-one is CID 73446562; the tetrahedral adduct has no PubChem entry. Structures a chemist should check: the bicyclic cyclopropanone and the tetrahedral adduct (alkoxide as drawn on the page; the neutral hydrate is accepted). The enol drawn first on the page is a tautomer of the substrate and the ring-opened carbanion is the product in another protonation state for the comparison key, so neither is asked.",
           "substrate": {
             "label": "2-bromocycloheptanone",
@@ -1238,7 +1089,7 @@
             "steps": 2,
             "intermediates": 2,
             "sigmaBondEvents": 4,
-            "score": 6.0
+            "score": 6
           }
         }
       ]
@@ -1350,7 +1201,7 @@
             "steps": 2,
             "intermediates": 2,
             "sigmaBondEvents": 4,
-            "score": 6.0
+            "score": 6
           }
         }
       ]
@@ -1450,7 +1301,7 @@
             "steps": 1,
             "intermediates": 2,
             "sigmaBondEvents": 2,
-            "score": 3.0
+            "score": 3
           }
         }
       ]
@@ -1552,7 +1403,7 @@
             "steps": 1,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 5.0
+            "score": 5
           }
         }
       ]
@@ -1589,7 +1440,12 @@
             "url": "https://say-my-name.net/reaction/arndt-eistert-synthesis/",
             "context": "General equation of the say-my-name.net page (RCO₂H; 1) SOCl₂; 2) CH₂N₂; 3) Ag(I), H₂O, Δ or hν → RCH₂CO₂H) with R = Me: acetic acid → propanoic acid. R = H was not used because it would require formyl chloride, which is not a stable compound; Me is the next simplest group. The intermediates follow the page's mechanism image: acid chloride from SOCl₂ (− SO₂, − HCl); acylation of diazomethane to the acyldiazonium ion, deprotonated by base to the α-diazoketone (drawn on the page as two resonance forms); loss of N₂ to the α-ketocarbene; Ag(I)-promoted (or thermal/photochemical) 1,2-shift (Wolff rearrangement) to the ketene; addition of water to the ketene (ene-diol, a tautomer of the acid and therefore not asked as an intermediate) and tautomerisation to the homologated acid. The page gives no conditions beyond the reagents and Δ or hν."
           },
-          "verified": false,
+          "verified": true,
+          "verifiedBy": {
+            "rule": "visitors",
+            "visitors": 3,
+            "date": "2026-12-06"
+          },
           "verificationNote": "Viewed: the Named Reactions Explorer page and its two SVG images (general equation and mechanism), downloaded and rendered to PNG. Substitution R = Me chosen here (R = H would need formyl chloride, see source.context); the page gives no amounts, solvents or times, only the reagents and Δ or hν for step 3. The TCI and Organic Chemistry Portal sites refused all requests (HTTP 403) during this run, so whether they have a page for this reaction could not be checked or linked. References checked by Crossref metadata only (titles, volumes, pages); not read in full. PubChem (connectivity layer of the InChIKey): acetic acid CID 176, thionyl chloride CID 24386, diazomethane CID 9550, water CID 962 and propanoic acid CID 1032 matched. Structures a chemist should check: acetyl chloride, 1-diazopropan-2-one (the acyldiazonium ion before deprotonation is matched by the comparison key as the same species), acetylcarbene (drawn as the free singlet carbene of the page) and methylketene; the ene-diol (1,1-dihydroxypropene) drawn on the page is a tautomer of the product and is not asked as an intermediate.",
           "substrate": {
             "label": "acetic acid",
@@ -1706,7 +1562,7 @@
             "steps": 3,
             "intermediates": 4,
             "sigmaBondEvents": 8,
-            "score": 12.0
+            "score": 12
           }
         }
       ]
@@ -1808,7 +1664,7 @@
             "steps": 1,
             "intermediates": 2,
             "sigmaBondEvents": 4,
-            "score": 4.0
+            "score": 4
           }
         }
       ]
@@ -2131,7 +1987,7 @@
             "steps": 2,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 7.0
+            "score": 7
           }
         }
       ]
@@ -2687,7 +2543,7 @@
             "steps": 2,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 7.0
+            "score": 7
           }
         }
       ]
@@ -2820,7 +2676,7 @@
             "steps": 1,
             "intermediates": 5,
             "sigmaBondEvents": 8,
-            "score": 9.0
+            "score": 9
           }
         }
       ]
@@ -3040,7 +2896,7 @@
             "steps": 1,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 5.0
+            "score": 5
           }
         }
       ]
@@ -3140,7 +2996,7 @@
             "steps": 1,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 5.0
+            "score": 5
           }
         }
       ]
@@ -3629,7 +3485,7 @@
             "steps": 1,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 5.0
+            "score": 5
           }
         }
       ]
@@ -3990,7 +3846,7 @@
             "steps": 1,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 5.0
+            "score": 5
           }
         }
       ]

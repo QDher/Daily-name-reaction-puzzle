@@ -67,6 +67,13 @@ init().then(R => {
     if (day.problems.length !== 1) err(day.date, `exactly one problem per day (found ${day.problems.length})`);
     for (const P of day.problems) {
       const w = `${day.date} ${P.id}`;
+      // "verifiedBy" is written by src/verified.py only (rule of 2026-12-06: verified by visitors)
+      if (P.verifiedBy !== undefined) {
+        const v = P.verifiedBy;
+        if (P.verified !== true) err(w, '"verifiedBy" without "verified": true');
+        if (!v || v.rule !== 'visitors' || !Number.isInteger(v.visitors) || v.visitors < 3 || !/^\d{4}-\d\d-\d\d$/.test(v.date || '')) err(w, '"verifiedBy" must be {"rule": "visitors", "visitors": at least 3, "date"}: it is written by src/verified.py, never by hand');
+        else if (v.date < day.date) err(w, '"verifiedBy" is dated before the problem appears: a new entry has "verified": false and no "verifiedBy"');
+      }
       if (ids.has(P.id)) err(w, `id already used on ${ids.get(P.id)}`); else ids.set(P.id, day.date);
       const stepKey = exampleKey(P);
       if (steps.has(stepKey)) err(w, `same example and reaction already used on ${steps.get(stepKey)}`); else steps.set(stepKey, day.date);

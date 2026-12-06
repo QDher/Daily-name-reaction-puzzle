@@ -1,0 +1,16 @@
+{
+  "note": "Judgements of visitors' remarks for the rule \"verified by visitors\" (src/verified.py). wrong: problems a remark says are wrong (problem, part concerned, date of the judgement); read: time of the newest remark judged per problem. Never the text of a remark.",
+  "wrong": [
+    {
+      "problem": "smn-knorr-pyrazole-3-5-dimethylpyrazole",
+      "part": "intermediates",
+      "date": "2026-12-06"
+    }
+  ],
+  "read": {
+    "smn-baylis-hillman-methyl-3-hydroxy-2-methylenebutanoate": "2026-11-09T17:42:33.559Z",
+    "smn-gewald-methyl-2-aminothiophene-3-carboxylate": "2026-12-03T16:34:04.412Z",
+    "smn-hofmann-rearrangement-methylamine": "2026-11-05T19:57:30.165Z",
+    "smn-knorr-pyrazole-3-5-dimethylpyrazole": "2026-11-18T03:30:04.359Z"
+  }
+}

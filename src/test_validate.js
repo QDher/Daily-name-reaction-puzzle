@@ -57,6 +57,13 @@ check('reaction repeated after 3 sets fails with a window of 4', [p0, p1, p2, re
 check('same article and reaction twice fails', [article(p0, { doi: '10.1000/same' }), article(renamed(p3, p0), { doi: '10.1000/same' })], { env: { REPEAT_WINDOW: '1' }, ok: false, msg: 'same example and reaction already used' });
 check('same article, different entry passes', [article(p0, { doi: '10.1000/same', entry: '1' }), article(renamed(p3, p0), { doi: '10.1000/same', entry: '2' })], { env: { REPEAT_WINDOW: '1' }, ok: true });
 
+// "verifiedBy" (src/verified.py, rule of 2026-12-06): accepted as the script writes it, refused when written by hand in another way
+const by = (p, verified, v) => { const q = clone(p); q.verified = verified; q.verifiedBy = v; return q; };
+check('verified by visitors, as written by src/verified.py, passes', [by(p0, true, { rule: 'visitors', visitors: 3, date: '2030-01-01' })], { ok: true });
+check('"verifiedBy" with "verified": false fails', [by(p0, false, { rule: 'visitors', visitors: 3, date: '2030-01-01' })], { ok: false, msg: 'without "verified": true' });
+check('"verifiedBy" copied into an entry dated later fails', [by(p0, true, { rule: 'visitors', visitors: 3, date: '2000-01-01' })], { ok: false, msg: 'dated before the problem appears' });
+check('"verifiedBy" with fewer than 3 visitors fails', [by(p0, true, { rule: 'visitors', visitors: 2, date: '2030-01-01' })], { ok: false, msg: 'written by src/verified.py' });
+
 fs.rmSync(dir, { recursive: true, force: true });
 console.log(`${ok}/${n} as expected`);
 process.exit(ok === n ? 0 : 1);
