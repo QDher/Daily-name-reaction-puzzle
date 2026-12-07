@@ -431,6 +431,26 @@
         "applied": [],
         "skipped": 0
       }
+    },
+    {
+      "date": "2026-12-06",
+      "targetDate": "2026-12-07",
+      "store": "ok",
+      "results": 33,
+      "ratings": 16,
+      "remarks": 4,
+      "newObservations": [],
+      "updated": [],
+      "newProposals": [],
+      "tierA": {
+        "applied": [],
+        "skipped": 0
+      },
+      "verified": {
+        "added": [],
+        "removed": [],
+        "judged": 0
+      }
     }
   ]
 }

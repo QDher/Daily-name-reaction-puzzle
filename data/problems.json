@@ -246,7 +246,7 @@
             "steps": 3,
             "intermediates": 3,
             "sigmaBondEvents": 6,
-            "score": 10
+            "score": 10.0
           }
         }
       ]
@@ -373,7 +373,7 @@
             "steps": 2,
             "intermediates": 3,
             "sigmaBondEvents": 6,
-            "score": 8
+            "score": 8.0
           }
         }
       ]
@@ -503,7 +503,7 @@
             "steps": 2,
             "intermediates": 3,
             "sigmaBondEvents": 6,
-            "score": 8
+            "score": 8.0
           }
         }
       ]
@@ -1089,7 +1089,7 @@
             "steps": 2,
             "intermediates": 2,
             "sigmaBondEvents": 4,
-            "score": 6
+            "score": 6.0
           }
         }
       ]
@@ -1201,7 +1201,7 @@
             "steps": 2,
             "intermediates": 2,
             "sigmaBondEvents": 4,
-            "score": 6
+            "score": 6.0
           }
         }
       ]
@@ -1301,7 +1301,7 @@
             "steps": 1,
             "intermediates": 2,
             "sigmaBondEvents": 2,
-            "score": 3
+            "score": 3.0
           }
         }
       ]
@@ -1403,7 +1403,7 @@
             "steps": 1,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 5
+            "score": 5.0
           }
         }
       ]
@@ -1562,7 +1562,7 @@
             "steps": 3,
             "intermediates": 4,
             "sigmaBondEvents": 8,
-            "score": 12
+            "score": 12.0
           }
         }
       ]
@@ -1664,7 +1664,7 @@
             "steps": 1,
             "intermediates": 2,
             "sigmaBondEvents": 4,
-            "score": 4
+            "score": 4.0
           }
         }
       ]
@@ -1987,7 +1987,7 @@
             "steps": 2,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 7
+            "score": 7.0
           }
         }
       ]
@@ -2543,7 +2543,7 @@
             "steps": 2,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 7
+            "score": 7.0
           }
         }
       ]
@@ -2676,7 +2676,7 @@
             "steps": 1,
             "intermediates": 5,
             "sigmaBondEvents": 8,
-            "score": 9
+            "score": 9.0
           }
         }
       ]
@@ -2896,7 +2896,7 @@
             "steps": 1,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 5
+            "score": 5.0
           }
         }
       ]
@@ -2996,7 +2996,7 @@
             "steps": 1,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 5
+            "score": 5.0
           }
         }
       ]
@@ -3485,7 +3485,7 @@
             "steps": 1,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 5
+            "score": 5.0
           }
         }
       ]
@@ -3846,7 +3846,105 @@
             "steps": 1,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 5
+            "score": 5.0
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "problems": [
+        {
+          "id": "smn-meerwein-ponndorf-verley-ethanol",
+          "reaction": "Meerwein–Ponndorf–Verley reduction",
+          "names": [
+            "Meerwein–Ponndorf–Verley reduction",
+            "Meerwein-Ponndorf-Verley reduction",
+            "Meerwein Ponndorf Verley reduction",
+            "Meerwein–Ponndorf–Verley reaction",
+            "Meerwein-Ponndorf-Verley reaction",
+            "MPV reduction",
+            "MPV reaction",
+            "Meerwein–Ponndorf–Verley"
+          ],
+          "repositories": [
+            {
+              "site": "Named Reactions Explorer",
+              "url": "https://say-my-name.net/reaction/meerwein-ponndorf-verley-reduction/"
+            }
+          ],
+          "source": {
+            "repository": "Named Reactions Explorer",
+            "citation": "Named Reactions Explorer, Meerwein−Ponndorf−Verley Reduction (general equation, R = Me, R′ = H; reagents Al(OⁱPr)₃ and ⁱPrOH as drawn).",
+            "url": "https://say-my-name.net/reaction/meerwein-ponndorf-verley-reduction/",
+            "context": "General equation of the say-my-name.net page with R = Me and R′ = H (the page allows R′ = C or H), i.e. acetaldehyde → ethanol with aluminium isopropoxide in isopropanol. The page gives no conditions. The intermediates follow the page's mechanism image: coordination of the carbonyl oxygen to aluminium (O⁺–Al⁻ complex), hydride transfer from an isopropoxide ligand through a six-membered cyclic transition state with release of acetone, giving the aluminium alkoxide of the product, and exchange with isopropanol releasing the alcohol."
+          },
+          "verified": false,
+          "verificationNote": "Viewed: the Named Reactions Explorer page and its two SVG images (general equation and mechanism), downloaded and rendered to PNG. R = Me, R′ = H. The TCI and Organic Chemistry Portal sites refused requests (HTTP 403) during this run, so their pages could not be checked or linked. Original paper (Meerwein and Schmidt, Liebigs Ann. Chem. 1925) and the 1994 Synthesis review: bibliographic data checked on Crossref; their text was not read. PubChem (InChIKey connectivity layer) matched: acetaldehyde (CID 177), aluminium isopropoxide (CID 11143), isopropanol (CID 3776), ethanol (CID 702); acetone (CID 180, by-product). Structures a chemist should check: the carbonyl–aluminium complex drawn as on the page (O⁺–Al⁻) and the aluminium alkoxide EtO–Al(OⁱPr)₂ (drawn as the monomer; aluminium isopropoxide is oligomeric in reality). The six-membered transition state is not an intermediate and is not asked. The example is the page's equation, not a reported procedure.",
+          "substrate": {
+            "label": "acetaldehyde (CH₃CHO)",
+            "smiles": "CC=O"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "reagents": [
+                {
+                  "text": "aluminium isopropoxide (Al(OCH(CH₃)₂)₃)",
+                  "smiles": "CC(C)O[Al](OC(C)C)OC(C)C"
+                },
+                {
+                  "text": "isopropanol ((CH₃)₂CHOH)",
+                  "smiles": "CC(C)O"
+                }
+              ],
+              "conditions": "",
+              "intermediates": [
+                {
+                  "label": "Carbonyl–aluminium complex: the aldehyde oxygen coordinated to Al(OⁱPr)₃ (new O–Al bond, O⁺/Al⁻); a hydride is then transferred from the C–H of an isopropoxide ligand to the carbonyl carbon through a six-membered cyclic transition state, releasing acetone",
+                  "forms": [
+                    "CC=[O+][Al-](OC(C)C)(OC(C)C)OC(C)C"
+                  ]
+                },
+                {
+                  "label": "Aluminium ethoxide EtO–Al(OⁱPr)₂ (new C–H bond on the former carbonyl carbon; acetone released); exchange with isopropanol releases ethanol and regenerates Al(OⁱPr)₃",
+                  "forms": [
+                    "CCO[Al](OC(C)C)OC(C)C"
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "ethanol (CH₃CH₂OH)",
+            "smiles": "CCO"
+          },
+          "byproducts": "acetone (regenerated Al(OⁱPr)₃)",
+          "mechanismRefs": [
+            "Mechanism: Named Reactions Explorer, Meerwein−Ponndorf−Verley Reduction (mechanism image: coordination of the carbonyl to aluminium, hydride transfer from an isopropoxide ligand via a six-membered cyclic transition state with release of acetone, aluminium alkoxide of the product, alcoholysis by isopropanol).",
+            "H. Meerwein, R. Schmidt. Ein neues Verfahren zur Reduktion von Aldehyden und Ketonen. Justus Liebigs Ann. Chem. 1925, 444, 221–238. doi:10.1002/jlac.19254440112",
+            "W. Ponndorf. Angew. Chem. 1926, 39, 138–143; A. Verley. Bull. Soc. Chim. Fr. 1925, 37, 537.",
+            "C. F. de Graauw, J. A. Peters, H. van Bekkum, J. Huskens. Meerwein–Ponndorf–Verley Reductions and Oppenauer Oxidations: An Integrated Approach. Synthesis 1994, 1007–1017. doi:10.1055/s-1994-25625"
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 2
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "aluminium isopropoxide (Al(OCH(CH₃)₂)₃)",
+              "atom": 4
+            }
+          ],
+          "difficulty": {
+            "steps": 1,
+            "intermediates": 2,
+            "sigmaBondEvents": 3,
+            "score": 3.5
           }
         }
       ]
