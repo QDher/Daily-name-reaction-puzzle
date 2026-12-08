@@ -6,128 +6,6 @@
   },
   "sets": [
     {
-      "date": "2026-11-04",
-      "problems": [
-        {
-          "id": "ocp-robinson-annulation-wieland-miescher-ketone",
-          "reaction": "Robinson annulation",
-          "names": [
-            "Robinson annulation",
-            "Robinson annulation reaction",
-            "Robinson annelation",
-            "Robinson ring annulation",
-            "Robinson reaction",
-            "Robinson"
-          ],
-          "repositories": [
-            {
-              "site": "Organic Chemistry Portal",
-              "url": "https://www.organic-chemistry.org/namedreactions/robinson-annulation.shtm"
-            },
-            {
-              "site": "Named Reactions Explorer",
-              "url": "https://say-my-name.net/reaction/robinson-annulation/"
-            }
-          ],
-          "source": {
-            "repository": "Organic Chemistry Portal",
-            "citation": "P. Zhou, L. Zhang, S. Luo, J.-P. Cheng. Asymmetric Synthesis of Wieland–Miescher and Hajos–Parrish Ketones Catalyzed by an Amino-Acid-Derived Chiral Primary Amine. J. Org. Chem. 2012, 77, 2526–2530.",
-            "doi": "10.1021/jo202433v",
-            "context": "\"Recent Literature\" entry of the Organic Chemistry Portal Robinson annulation page (abstract page lit3/560): Wieland–Miescher ketone from 2-methylcyclohexane-1,3-dione and methyl vinyl ketone, chiral primary amine catalyst, 1 mol% catalyst loading, gram scale, up to 96% ee and 98% yield (abstract). Stereochemistry not required here."
-          },
-          "verified": false,
-          "verificationNote": "Read: Organic Chemistry Portal Robinson annulation page (mechanism text: Michael addition, enolate tautomerization, intramolecular aldol addition, condensation to the cyclohexenone) and its abstract page for the cited paper; PubMed record (abstract) of doi:10.1021/jo202433v. The full text and SI were not read, so the exact conditions (catalyst structure, acid additive, solvent, temperature) and whether the triketone was isolated before cyclization were not checked. The Named Reactions Explorer page was opened (HTTP 200) but its equation/mechanism SVG images could not be downloaded (proxy refusal). Structures to check: Michael adduct 2-methyl-2-(3-oxobutyl)cyclohexane-1,3-dione, the bicyclic ketol (aldol on a ring C=O by the side-chain CH3), product Wieland–Miescher ketone. Under primary-amine catalysis the aldol step proceeds via enamine/iminium species of the catalyst, which are not drawn here.",
-          "substrate": {
-            "label": "2-methylcyclohexane-1,3-dione",
-            "smiles": "CC1C(=O)CCCC1=O"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "reagents": [
-                {
-                  "text": "methyl vinyl ketone",
-                  "smiles": "C=CC(C)=O"
-                }
-              ],
-              "conditions": "",
-              "intermediates": [
-                {
-                  "label": "Michael adduct: 2-methyl-2-(3-oxobutyl)cyclohexane-1,3-dione (after tautomerization of the enolate)",
-                  "forms": [
-                    "CC(=O)CCC1(C)C(=O)CCCC1=O",
-                    "CC([O-])=CCC1(C)C(=O)CCCC1=O",
-                    "CC(=O)[CH-]CC1(C)C(=O)CCCC1=O"
-                  ]
-                }
-              ]
-            },
-            {
-              "n": 2,
-              "reagents": [
-                {
-                  "text": "chiral primary amine catalyst (amino-acid-derived, 1 mol%)"
-                }
-              ],
-              "conditions": "",
-              "intermediates": [
-                {
-                  "label": "Aldol adduct (bicyclic ketol / alkoxide, C–C formed)",
-                  "forms": [
-                    "CC12CCC(=O)CC1(O)CCCC2=O",
-                    "CC12CCC(=O)CC1([O-])CCCC2=O"
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "Wieland–Miescher ketone",
-            "smiles": "CC12CCC(=O)C=C1CCCC2=O"
-          },
-          "byproducts": "H₂O",
-          "mechanismRefs": [
-            "Mechanism: Organic Chemistry Portal, Robinson Annulation (Michael addition, tautomerization, aldol addition, condensation); Named Reactions Explorer, Robinson Annulation.",
-            "W. S. Rapson, R. Robinson. Experiments on the synthesis of substances related to the sterols. Part II. J. Chem. Soc. 1935, 1285–1288 (doi:10.1039/JR9350001285).",
-            "C. H. Heathcock, J. E. Ellis, J. E. McMurry, A. Coppolino. Tetrahedron Lett. 1971, 12, 4995.",
-            "P. Zhou, L. Zhang, S. Luo, J.-P. Cheng. J. Org. Chem. 2012, 77, 2526–2530 (doi:10.1021/jo202433v)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 1
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "methyl vinyl ketone",
-              "atom": 0
-            },
-            {
-              "transition": "step 2 int 1",
-              "mol": "substrate",
-              "atom": 2
-            },
-            {
-              "transition": "step 2 int 1",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "methyl vinyl ketone",
-              "atom": 3
-            }
-          ],
-          "difficulty": {
-            "steps": 2,
-            "intermediates": 2,
-            "sigmaBondEvents": 3,
-            "score": 5.5
-          }
-        }
-      ]
-    },
-    {
       "date": "2026-11-05",
       "problems": [
         {
@@ -246,7 +124,7 @@
             "steps": 3,
             "intermediates": 3,
             "sigmaBondEvents": 6,
-            "score": 10.0
+            "score": 10
           }
         }
       ]
@@ -373,7 +251,7 @@
             "steps": 2,
             "intermediates": 3,
             "sigmaBondEvents": 6,
-            "score": 8.0
+            "score": 8
           }
         }
       ]
@@ -503,7 +381,7 @@
             "steps": 2,
             "intermediates": 3,
             "sigmaBondEvents": 6,
-            "score": 8.0
+            "score": 8
           }
         }
       ]
@@ -1089,7 +967,7 @@
             "steps": 2,
             "intermediates": 2,
             "sigmaBondEvents": 4,
-            "score": 6.0
+            "score": 6
           }
         }
       ]
@@ -1201,7 +1079,7 @@
             "steps": 2,
             "intermediates": 2,
             "sigmaBondEvents": 4,
-            "score": 6.0
+            "score": 6
           }
         }
       ]
@@ -1301,7 +1179,7 @@
             "steps": 1,
             "intermediates": 2,
             "sigmaBondEvents": 2,
-            "score": 3.0
+            "score": 3
           }
         }
       ]
@@ -1403,7 +1281,7 @@
             "steps": 1,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 5.0
+            "score": 5
           }
         }
       ]
@@ -1562,7 +1440,7 @@
             "steps": 3,
             "intermediates": 4,
             "sigmaBondEvents": 8,
-            "score": 12.0
+            "score": 12
           }
         }
       ]
@@ -1664,7 +1542,7 @@
             "steps": 1,
             "intermediates": 2,
             "sigmaBondEvents": 4,
-            "score": 4.0
+            "score": 4
           }
         }
       ]
@@ -1987,7 +1865,7 @@
             "steps": 2,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 7.0
+            "score": 7
           }
         }
       ]
@@ -2543,7 +2421,7 @@
             "steps": 2,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 7.0
+            "score": 7
           }
         }
       ]
@@ -2676,7 +2554,7 @@
             "steps": 1,
             "intermediates": 5,
             "sigmaBondEvents": 8,
-            "score": 9.0
+            "score": 9
           }
         }
       ]
@@ -2896,7 +2774,7 @@
             "steps": 1,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 5.0
+            "score": 5
           }
         }
       ]
@@ -2996,7 +2874,7 @@
             "steps": 1,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 5.0
+            "score": 5
           }
         }
       ]
@@ -3485,7 +3363,7 @@
             "steps": 1,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 5.0
+            "score": 5
           }
         }
       ]
@@ -3846,7 +3724,7 @@
             "steps": 1,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 5.0
+            "score": 5
           }
         }
       ]
@@ -3945,6 +3823,111 @@
             "intermediates": 2,
             "sigmaBondEvents": 3,
             "score": 3.5
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "problems": [
+        {
+          "id": "smn-hock-rearrangement-acetone",
+          "reaction": "Hock rearrangement",
+          "names": [
+            "Hock rearrangement",
+            "Hock reaction",
+            "Hock cleavage",
+            "Hock process",
+            "Hock–Lang rearrangement",
+            "Hock"
+          ],
+          "repositories": [
+            {
+              "site": "Named Reactions Explorer",
+              "url": "https://say-my-name.net/reaction/hock-rearrangement/"
+            }
+          ],
+          "source": {
+            "repository": "Named Reactions Explorer",
+            "citation": "Named Reactions Explorer, Hock Rearrangement (general equation, R¹ = R⁴ = H, R² = R³ = Me; acid as drawn, water as in the mechanism image).",
+            "url": "https://say-my-name.net/reaction/hock-rearrangement/",
+            "context": "General equation of the say-my-name.net page with R¹ = R⁴ = H and R² = R³ = Me (Me kept on R² and R³ so that both carbonyl products are ketones, as drawn), i.e. 3-hydroperoxy-2,3-dimethylbut-1-ene → 2 acetone with aqueous acid. The page gives no conditions. With these groups both fragments are acetone. The intermediates follow the page's mechanism image: protonation of the terminal hydroperoxide oxygen, migration of the alkenyl group from carbon to oxygen with loss of water (alkenyloxy carbocation / oxocarbenium ion), addition of water (hemiketal of the enol ether) and fragmentation into the ketone and the enol of the other ketone."
+          },
+          "verified": false,
+          "verificationNote": "Viewed: the Named Reactions Explorer page and its two SVG images (general equation and mechanism), downloaded and rendered to PNG. R¹ = R⁴ = H, R² = R³ = Me. The TCI and Organic Chemistry Portal sites refused requests (HTTP 403) during this run, so their pages could not be checked or linked. Hock and Lang (Ber. Dtsch. Chem. Ges. B 1944) and the Hock/Kropf review: bibliographic data only, their text was not read. PubChem (InChIKey connectivity layer) matched: 3-hydroperoxy-2,3-dimethylbut-1-ene (CID 10080380), water (CID 962), acetone (CID 180). Structures a chemist should check: the alkenyloxy carbocation (drawn as on the page, with its oxocarbenium form) and the hemiketal CH2=C(CH3)–O–C(CH3)2OH. The protonated hydroperoxide is not asked (same species as the substrate for the comparison key); the enol released on fragmentation is not asked (tautomer of the product). The example is the page's equation, not a reported procedure; the substrate is an allylic (alkenyl) hydroperoxide, not cumene hydroperoxide.",
+          "substrate": {
+            "label": "3-hydroperoxy-2,3-dimethylbut-1-ene",
+            "smiles": "C=C(C)C(C)(C)OO"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "reagents": [
+                {
+                  "text": "H⁺ (acid)"
+                },
+                {
+                  "text": "H₂O",
+                  "smiles": "O"
+                }
+              ],
+              "conditions": "",
+              "intermediates": [
+                {
+                  "label": "Alkenyloxy carbocation / oxocarbenium ion: after protonation of the terminal O–OH oxygen, the alkenyl group migrates from carbon to oxygen as water leaves (C–C and O–O broken, C–O formed)",
+                  "forms": [
+                    "C=C(C)O[C+](C)C",
+                    "C=C(C)[O+]=C(C)C"
+                  ]
+                },
+                {
+                  "label": "Hemiketal (water adds to the carbocation, new C–O bond); it fragments into acetone and the enol of acetone (prop-1-en-2-ol), which tautomerizes to a second acetone",
+                  "forms": [
+                    "C=C(C)OC(C)(C)O"
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "acetone (2 equiv)",
+            "smiles": "CC(C)=O"
+          },
+          "byproducts": "H₂O (the acid is regenerated); both fragments are acetone",
+          "mechanismRefs": [
+            "Mechanism: Named Reactions Explorer, Hock Rearrangement (mechanism image: protonation of the hydroperoxide, migration of the alkenyl group to oxygen with loss of water, addition of water, fragmentation into two carbonyl compounds).",
+            "H. Hock, S. Lang. Autoxydation von Kohlenwasserstoffen, IX. Mitteil.: Über Peroxyde von Benzol-Derivaten. Ber. Dtsch. Chem. Ges. B 1944, 77, 257–264. doi:10.1002/cber.19440770321",
+            "H. Hock, H. Kropf. Autoxydation von Kohlenwasserstoffen und die Cumol-Phenol-Synthese. Angew. Chem. 1957, 69, 313–321. doi:10.1002/ange.19570691002"
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 1
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 3
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 6
+            },
+            {
+              "transition": "step 1 int 2",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "H₂O",
+              "atom": 0
+            }
+          ],
+          "difficulty": {
+            "steps": 1,
+            "intermediates": 2,
+            "sigmaBondEvents": 5,
+            "score": 4.5
           }
         }
       ]
