@@ -189,6 +189,10 @@ button, input { font: inherit; }
 .slot.prod.found { border-color: var(--ok); }
 .slot.given { background: var(--paper); color: var(--paper-ink); border: 1.5px dashed var(--paper-muted); }
 .slot .lbl { line-height: 1.3; }
+.pen { display: inline-grid; place-items: center; width: 24px; height: 24px; margin-left: 5px; padding: 0; vertical-align: middle;
+  border: 1px solid currentColor; border-radius: 5px; background: transparent; color: inherit; opacity: .65; cursor: pointer; }
+.pen:hover, .pen:focus-visible { opacity: 1; }
+.pen svg { width: 14px; height: 14px; }
 .slot svg { max-width: 100%; height: auto; }
 .confirm { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 13px; background: var(--warn-soft); border: 1px solid var(--warn); border-radius: 8px; padding: 8px 10px; }
 .about { font-size: 13px; color: var(--muted); display: grid; gap: 8px; border-top: 1px solid var(--line); padding-top: 10px; }
@@ -402,6 +406,7 @@ function makeEditor(k) {
     getMolfile: () => k.getMolfile('v2000'),
     clearAll: () => k.setMolecule(''),
     setSmiles: smi => k.setMolecule(smi),
+    addSmiles: smi => k.addFragment(smi),
   };
 }
 
@@ -848,6 +853,24 @@ function renderAll() {
 // identical reagent texts in one step (e.g. a reagent listed once per equivalent consumed) are shown once
 const reagentTexts = st => [...new Set(st.reagents.map(r => r.text))];
 function shownHints() { return P.hints.slice(0, state.hints || 0).map((h, k) => ({ ...h, n: k + 1 })); }
+// pen buttons load a structure of the problem into the drawing box: the substrate and found intermediates replace the
+// drawing (the problem's own structure, forms[0]); reagents with more than 2 carbons are added next to it. Not a check.
+const PEN_PATH = '<path d="M11.3 1.9l2.8 2.8-8.3 8.3-3.6.8.8-3.6z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>';
+const PEN = `<svg viewBox="0 0 16 16" aria-hidden="true">${PEN_PATH}</svg>`;
+const PEN_ADD = `<svg viewBox="0 0 16 16" aria-hidden="true">${PEN_PATH}<path d="M1 3.5h5M3.5 1v5" stroke="currentColor" stroke-width="1.4"/></svg>`;
+const penBtn = (load, ref, title) => `<button class="pen" type="button" data-load="${load}" data-ref="${ref}" title="${title}" aria-label="${title}">${load === 'rgt' ? PEN_ADD : PEN}</button>`;
+// carbons in a SMILES: bracket atoms C or c (not Cl, Ca, Co, Cu, ...), and C (not Cl) or c outside brackets
+const carbonCount = smi => (smi.replace(/\[([^\]]*)\]/g, (_, a) => /^\d*(C|c)(?![a-z])/.test(a) ? 'C' : 'X').match(/C(?!l)|c/g) || []).length;
+function loadInto(load, ref) {
+  const [a, b] = String(ref).split('.').map(Number);
+  const smi = load === 'sub' ? P.substrate.smiles
+    : load === 'int' ? P.steps[a]?.intermediates[b]?.forms[0]
+    : load === 'rgt' ? P.steps[a]?.reagents[b]?.smiles : null;
+  if (!smi || !editor) return;
+  if (load === 'rgt' && !editor.isEmpty()) editor.addSmiles(smi); else editor.setSmiles(smi);
+  const box = document.querySelector('.editor-box'), r = box.getBoundingClientRect();
+  if (r.top < 0 || r.bottom > innerHeight) box.scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
 const marksFor = pred => shownHints().filter(pred).map(h => ({ atom: h.atom, n: h.n }));
 
 function renderScheme() {
@@ -855,18 +878,18 @@ function renderScheme() {
   const below = P.steps.filter(st => st.conditions && st.conditions !== 'see SI').map(st => (P.steps.length > 1 ? st.n + '. ' : '') + esc(st.conditions)).join('<br>');
   const show = state.solved || state.revealed;
   $('scheme').innerHTML =
-    `<div class="mol">${svg(P.substrate.smiles, 300, 170, marksFor(h => h.mol === 'substrate'))}<div class="mol-label">${esc(P.substrate.label)}</div></div>` +
+    `<div class="mol">${svg(P.substrate.smiles, 300, 170, marksFor(h => h.mol === 'substrate'))}<div class="mol-label">${esc(P.substrate.label)}${penBtn('sub', '0', 'Load the substrate into the drawing box')}</div></div>` +
     `<div class="arrow"><div class="above">${above}</div><div class="line"></div><div class="below">${below}</div></div>` +
     (show ? `<div class="mol">${svg(P.product.smiles, 300, 170)}<div class="mol-label">${esc(P.product.label)}</div></div>`
           : `<div class="unknown" aria-label="Unknown product">?</div>`);
 }
 
 function renderReagents() {
-  const items = P.steps.flatMap(st => st.reagents.filter((r, i, a) => r.smiles && a.findIndex(x => x.text === r.text) === i).map(r => ({ ...r, step: st.n })));
+  const items = P.steps.flatMap((st, si) => st.reagents.map((r, i) => ({ ...r, step: st.n, si, i })).filter((r, i, a) => r.smiles && a.findIndex(x => x.text === r.text) === i));
   $('reagents').innerHTML = items.map(r => {
     const big = r.smiles.length > 40;
     const marks = marksFor(h => h.mol === 'reagent' && h.step === r.step && h.reagent === r.text);
-    return `<div class="reagent">${svg(r.smiles, big ? 240 : 160, big ? 130 : 90, marks, 24)}<span>${esc(r.text)}</span></div>`;
+    return `<div class="reagent">${svg(r.smiles, big ? 240 : 160, big ? 130 : 90, marks, 24)}<span>${esc(r.text)}${carbonCount(r.smiles) > 2 ? penBtn('rgt', r.si + '.' + r.i, 'Add this reagent to the drawing box') : ''}</span></div>`;
   }).join('');
 }
 
@@ -966,7 +989,7 @@ function renderSteps() {
     html += '<div class="slots">';
     st.intermediates.forEach((it, k) => {
       const id = si + '.' + k, got = state.found.includes(id);
-      if (got) html += `<div class="slot found">${svg(it.forms[0], 230, 135)}<span class="lbl">${lblOf(it, k)}</span></div>`;
+      if (got) html += `<div class="slot found">${svg(it.forms[0], 230, 135)}<span class="lbl">${lblOf(it, k)}${penBtn('int', id, 'Load this intermediate into the drawing box')}</span></div>`;
       else if (state.revealed) html += `<div class="slot given">${svg(it.forms[0], 230, 135)}<span class="lbl">${esc(it.label)}</span></div>`;
       else html += `<div class="slot empty">intermediate ${k + 1}</div>`;
     });
@@ -1055,6 +1078,7 @@ async function main() {
   $('nameToggle').onclick = () => { state.nameOpen = !state.nameOpen; save(); renderName(); if (state.nameOpen && !nameShown()) $('nameInput').focus(); };
   $('clearBtn').onclick = () => editor.clearAll();
   $('loadSubBtn').onclick = () => editor.setSmiles(P.substrate.smiles);
+  document.addEventListener('click', e => { const b = e.target.closest('button.pen'); if (b) loadInto(b.dataset.load, b.dataset.ref); });
   $('revealBtn').onclick = () => { $('confirmBox').hidden = false; };
   $('confirmNo').onclick = () => { $('confirmBox').hidden = true; };
   $('confirmYes').onclick = () => { $('confirmBox').hidden = true; state.revealed = true; if (!state.solved) finishProblem(true); save(); renderAll(); updateAttempts(); };
