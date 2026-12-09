@@ -609,10 +609,20 @@ const ketcherReady = new Promise(resolve => {
   const poll = () => { const w = document.getElementById('editor').contentWindow; if (w && w.ketcher) resolve(w.ketcher); else setTimeout(poll, 200); };
   poll();
 });
+// 2D layouts written by curate.py ("layouts" of a problem) for structures whose default RDKit layout has crossing bonds
+// or overlapping atoms; passed to RDKit as CXSMILES coordinates
+let LAYOUTS = null;
+function cxCoords(smi) {
+  LAYOUTS = LAYOUTS || Object.assign({}, ...window.PUZZLES.sets.flatMap(st => st.problems.map(q => q.layouts || {})));
+  const xy = LAYOUTS[smi];
+  return xy ? '(' + xy.map(([x, y]) => `${x},${y},`).join(';') + ')' : '';
+}
 function molblockOf(smi) {
-  const m = R && R.get_mol(smi);
+  const cx = R ? cxCoords(smi) : '', m = R && R.get_mol(cx ? smi + ' |' + cx + '|' : smi);
   if (!m) return smi;
-  try { return m.get_molblock(); } finally { m.delete(); }
+  // a double bond with unknown geometry (bond stereo 3) is drawn crossed by Ketcher and marks the structure "AND
+  // Enantiomer"; E/Z is not needed here, so the mark is dropped
+  try { return m.get_molblock().replace(/^([ \d]{6}  2)  3/gm, '$1  0'); } finally { m.delete(); }
 }
 function makeEditor(k) {
   const atomCount = () => { try { return k.editor.struct().atoms.size; } catch (e) { return -1; } };
@@ -934,7 +944,8 @@ function nameMatches(guess, names) {
 
 /* ---- drawing ---- */
 function svg(smiles, w, h, marks = [], bond = 28) {
-  const src = marks.length ? smiles + ' |atomProp:' + marks.map(m => `${m.atom}.atomNote.${m.n}`).join(':') + '|' : smiles;
+  const cx = [cxCoords(smiles), marks.length ? 'atomProp:' + marks.map(m => `${m.atom}.atomNote.${m.n}`).join(':') : ''].filter(Boolean).join(',');
+  const src = cx ? smiles + ' |' + cx + '|' : smiles;
   const m = R.get_mol(src);
   if (!m) return '';
   // fixed bond length, so small molecules stay small; the canvas fits the molecule, within w x h

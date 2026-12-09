@@ -83,6 +83,10 @@ init().then(R => {
       // example source: a DOI, or (for an example drawn on a Named Reactions Explorer page) that page's URL
       const src = P.source || {};
       if (src.doi && !/^10\.\d{4,9}\//.test(src.doi)) err(w, 'source.doi malformed');
+      for (const [smi, xy] of Object.entries(P.layouts || {})) {   // 2D layouts written by curate.py
+        const m = R.get_mol(smi), n = m ? m.get_num_atoms() : -1; if (m) m.delete();
+        if (!Array.isArray(xy) || xy.length !== n || xy.some(q => !Array.isArray(q) || q.length !== 2 || !q.every(Number.isFinite))) err(w, 'layout does not match its SMILES: ' + smi);
+      }
       if (!src.doi) {
         if (src.repository !== 'Named Reactions Explorer') err(w, 'source.doi is required unless the example is the equation of a Named Reactions Explorer page');
         else if (!/^https:\/\/say-my-name\.net\/reaction\/[a-z0-9-]+\/$/.test(src.url || '')) err(w, 'source.url must be the say-my-name.net reaction page (https://say-my-name.net/reaction/<slug>/)');

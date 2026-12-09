@@ -26,6 +26,12 @@ atom indices of the intermediate's first form with a sigma bond made or broken i
 intermediate or the product); pi changes only when there is none; atoms with most changes first, never both atoms of
 a double or triple bond, at most 3. No "hint" when the next transition changes no heavy-atom bond of the intermediate.
 
+Layouts ("layouts" of a problem: {SMILES: [[x, y], ...]}, used by the page to draw the structure): written only for a
+structure (substrate, product, first form of an intermediate, reagent) whose default RDKit 2D layout has crossing bonds
+or two non-bonded atoms closer than 0.4 bond length; among CoordGen and the default and CoordGen layouts of 80 renumberings
+of the atoms, the layout without atoms closer than 0.3 bond length if any, then with the fewest crossings, then the
+largest gap (gaps above 0.6 bond length count as equal), in the atom order of the SMILES.
+
 Difficulty score = 2 x (steps - 1) + intermediates + 0.5 x sigma bond events.
 
 Usage: python3 curate.py [problems.json] [--write]
@@ -34,6 +40,10 @@ import json
 import sys
 from rdkit import Chem, RDLogger
 from rdkit.Chem import rdFMCS
+from rdkit.Chem import rdDepictor
+import itertools
+import math
+import random
 
 RDLogger.DisableLog("rdApp.*")
 
@@ -351,6 +361,92 @@ def next_atoms(path, labels, trans, n_max=MAX_NEXT_ATOMS):
     return out
 
 
+
+LAYOUT_TRIES = 80
+MIN_GAP = 0.4      # a default layout with non-bonded atoms closer than this (in bond lengths) is replaced
+MIN_ACCEPT = 0.3   # a replacement may not have atoms closer than this, unless no layout avoids it
+
+
+def _crossings(m):
+    c = m.GetConformer()
+    pos = [(c.GetAtomPosition(i).x, c.GetAtomPosition(i).y) for i in range(m.GetNumAtoms())]
+    bonds = [(b.GetBeginAtomIdx(), b.GetEndAtomIdx()) for b in m.GetBonds()]
+    ccw = lambda A, B, C: (C[1] - A[1]) * (B[0] - A[0]) - (B[1] - A[1]) * (C[0] - A[0])
+    n = 0
+    for (a, b), (c2, d) in itertools.combinations(bonds, 2):
+        if len({a, b, c2, d}) < 4:
+            continue
+        A, B, C, D = pos[a], pos[b], pos[c2], pos[d]
+        if (ccw(A, C, D) > 0) != (ccw(B, C, D) > 0) and (ccw(A, B, C) > 0) != (ccw(A, B, D) > 0):
+            n += 1
+    return n
+
+
+def _gap(m):
+    if m.GetNumBonds() == 0:
+        return 9.0
+    c = m.GetConformer()
+    pos = [(c.GetAtomPosition(i).x, c.GetAtomPosition(i).y) for i in range(m.GetNumAtoms())]
+    bonded = {frozenset((b.GetBeginAtomIdx(), b.GetEndAtomIdx())) for b in m.GetBonds()}
+    bl = sum(math.dist(pos[b.GetBeginAtomIdx()], pos[b.GetEndAtomIdx()]) for b in m.GetBonds()) / m.GetNumBonds()
+    return min((math.dist(pos[i], pos[j]) / bl for i, j in itertools.combinations(range(m.GetNumAtoms()), 2)
+                if frozenset((i, j)) not in bonded), default=9.0)
+
+
+def _quality(m):
+    g = _gap(m)
+    return (g < MIN_ACCEPT, _crossings(m), -min(g, 0.6))
+
+
+def best_layout(smi):
+    """2D coordinates [[x, y], ...] in the atom order of smi when the default RDKit layout is poor (crossing bonds or
+    overlapping atoms) and a better one is found; otherwise None."""
+    m = Chem.MolFromSmiles(smi)
+    if m is None or m.GetNumAtoms() < 4:
+        return None
+    try:
+        rdDepictor.SetPreferCoordGen(False)
+        rdDepictor.Compute2DCoords(m)
+        base = _quality(m)
+        if base[1] == 0 and _gap(m) >= MIN_GAP:
+            return None
+        best, best_q = None, base
+        orders = [list(range(m.GetNumAtoms()))]
+        for seed in range(LAYOUT_TRIES):
+            o = list(range(m.GetNumAtoms()))
+            random.Random(seed).shuffle(o)
+            orders.append(o)
+        for o in orders:
+            mm = Chem.RenumberAtoms(m, o)   # atom i of mm is atom o[i] of m
+            for cg in (False, True):
+                rdDepictor.SetPreferCoordGen(cg)
+                rdDepictor.Compute2DCoords(mm)
+                q = _quality(mm)
+                if q < best_q:
+                    c = mm.GetConformer()
+                    xy = [None] * m.GetNumAtoms()
+                    for i, old in enumerate(o):
+                        xy[old] = [round(c.GetAtomPosition(i).x, 3), round(c.GetAtomPosition(i).y, 3)]
+                    best, best_q = xy, q
+                if best_q == (False, 0, -0.6):
+                    return best
+        return best
+    finally:
+        rdDepictor.SetPreferCoordGen(False)
+
+
+def problem_layouts(problem):
+    smis = [problem["substrate"]["smiles"], problem["product"]["smiles"]]
+    for st in problem["steps"]:
+        smis += [it["forms"][0] for it in st["intermediates"]] + [r["smiles"] for r in st["reagents"] if r.get("smiles")]
+    out = {}
+    for s in dict.fromkeys(smis):
+        xy = best_layout(s)
+        if xy:
+            out[s] = xy
+    return out
+
+
 def describe(l, sub, reagents):
     if l[0] == "S":
         return f"substrate atom {l[1]} ({sub.GetAtomWithIdx(l[1]).GetSymbol()})"
@@ -395,6 +491,11 @@ def main():
         for p in day["problems"]:
             hints, rep = curate(p)
             p["hints"] = hints
+            lay = problem_layouts(p)
+            if lay:
+                p["layouts"] = lay
+            else:
+                p.pop("layouts", None)
             nxt = iter(rep["next"])
             for st in p["steps"]:
                 for it in st["intermediates"]:
