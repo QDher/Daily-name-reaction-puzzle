@@ -137,6 +137,10 @@ init().then(R => {
       for (const st of P.steps) for (const [k, it] of st.intermediates.entries()) {
         const infos = it.forms.map(f => speciesInfo(R, f, fp));
         if (!it.forms.length || infos.some(x => !x.key)) err(w, `step ${st.n} intermediate ${k + 1}: unreadable or missing form`);
+        if (it.hint !== undefined) {   // intermediate hint (curate.py): atom indices of forms[0]
+          const m = it.forms.length && R.get_mol(it.forms[0]), n = m ? m.get_num_atoms() : 0; if (m) m.delete();
+          if (!Array.isArray(it.hint) || !it.hint.length || it.hint.some(a => !(Number.isInteger(a) && a >= 0 && a < n))) err(w, `step ${st.n} intermediate ${k + 1}: hint atom does not exist`);
+        }
         const clash = seen.filter(o => o.infos.some(a => infos.some(b => matches(a, b)))).map(o => o.label);
         if (clash.length) err(w, `step ${st.n} intermediate ${k + 1} is the same species as ${clash.join(', ')} (tautomer with a proton moved to or from N/O/S, protonation state or resonance form); merge or remove it`);
         else distinct++;

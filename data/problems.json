@@ -53,6 +53,9 @@
                   "forms": [
                     "NC(C)=CC(=O)OCC",
                     "N=C(C)CC(=O)OCC"
+                  ],
+                  "hint": [
+                    3
                   ]
                 }
               ]
@@ -72,12 +75,21 @@
                   "forms": [
                     "N=C(C)C(C(=O)OCC)C(O)CCl",
                     "NC(C)=C(C(=O)OCC)C(O)CCl"
+                  ],
+                  "hint": [
+                    9,
+                    10
                   ]
                 },
                 {
                   "label": "Unsaturated chloro imine, after loss of H₂O (the N then displaces Cl⁻ to close the 2H-pyrrolium ring, which loses H⁺ to the pyrrole)",
                   "forms": [
                     "N=C(C)C(C(=O)OCC)=CCCl"
+                  ],
+                  "hint": [
+                    0,
+                    10,
+                    11
                   ]
                 }
               ]
@@ -130,7 +142,7 @@
             "steps": 2,
             "intermediates": 3,
             "sigmaBondEvents": 6,
-            "score": 8
+            "score": 8.0
           }
         }
       ]
@@ -184,6 +196,11 @@
                     "CN1N=NP1(C)(C)C",
                     "CN=NN=P(C)(C)C",
                     "CN=N[N-][P+](C)(C)C"
+                  ],
+                  "hint": [
+                    1,
+                    2,
+                    4
                   ]
                 },
                 {
@@ -191,6 +208,9 @@
                   "forms": [
                     "CN=P(C)(C)C",
                     "C[N-][P+](C)(C)C"
+                  ],
+                  "hint": [
+                    1
                   ]
                 }
               ]
@@ -292,6 +312,9 @@
                   "forms": [
                     "C[N+](C)(C)CC=C([O-])OC",
                     "C[N+](C)(C)C[CH-]C(=O)OC"
+                  ],
+                  "hint": [
+                    5
                   ]
                 },
                 {
@@ -300,6 +323,10 @@
                     "C[N+](C)(C)CC(C(=O)OC)C(C)[O-]",
                     "C[N+](C)(C)CC(=C([O-])OC)C(C)O",
                     "C[N+](C)(C)C[C-](C(=O)OC)C(C)O"
+                  ],
+                  "hint": [
+                    1,
+                    4
                   ]
                 }
               ]
@@ -393,12 +420,21 @@
                   "forms": [
                     "Oc1ccc(cc1)C([O-])OO",
                     "Oc1ccc(cc1)C(O)OO"
+                  ],
+                  "hint": [
+                    4,
+                    7,
+                    9
                   ]
                 },
                 {
                   "label": "4-Hydroxyphenyl formate: the aryl group has migrated from C to the proximal peroxide O with loss of HO⁻ (the ester is then hydrolysed by HO⁻ to the phenoxide)",
                   "forms": [
                     "O=COc1ccc(O)cc1"
+                  ],
+                  "hint": [
+                    1,
+                    2
                   ]
                 }
               ]
@@ -519,6 +555,9 @@
                   "label": "O-Acetyl dibromophosphite: the carboxylic acid O has substituted one Br of PBr₃ (− Br⁻, − H⁺), activating the carbonyl",
                   "forms": [
                     "CC(=O)OP(Br)Br"
+                  ],
+                  "hint": [
+                    1
                   ]
                 },
                 {
@@ -526,6 +565,10 @@
                   "forms": [
                     "CC([O-])(Br)OP(Br)Br",
                     "CC(O)(Br)OP(Br)Br"
+                  ],
+                  "hint": [
+                    1,
+                    4
                   ]
                 },
                 {
@@ -533,12 +576,19 @@
                   "forms": [
                     "CC(=O)Br",
                     "C=C(O)Br"
+                  ],
+                  "hint": [
+                    0
                   ]
                 },
                 {
                   "label": "Bromoacetyl bromide: the enol of the acyl bromide has attacked Br₂ at its α-carbon (− Br⁻, − H⁺)",
                   "forms": [
                     "BrCC(=O)Br"
+                  ],
+                  "hint": [
+                    2,
+                    4
                   ]
                 }
               ]
@@ -657,6 +707,9 @@
                   "label": "Bicyclo[4.1.0]heptan-7-one (cyclopropanone): the enol(ate) α′-carbon has displaced Br⁻ intramolecularly at the α-carbon, closing a three-membered ring",
                   "forms": [
                     "O=C1C2CCCCC12"
+                  ],
+                  "hint": [
+                    1
                   ]
                 },
                 {
@@ -664,6 +717,10 @@
                   "forms": [
                     "[O-]C1(O)C2CCCCC12",
                     "OC1(O)C2CCCCC12"
+                  ],
+                  "hint": [
+                    1,
+                    8
                   ]
                 }
               ]
@@ -716,7 +773,7 @@
             "steps": 2,
             "intermediates": 2,
             "sigmaBondEvents": 4,
-            "score": 6
+            "score": 6.0
           }
         }
       ]
@@ -769,12 +826,21 @@
                   "label": "Alkoxide adduct: the ester enolate of diethyl succinate (formed by the base) has added through its α-carbon to the acetone C=O",
                   "forms": [
                     "CCOC(=O)C(CC(=O)OCC)C(C)(C)[O-]"
+                  ],
+                  "hint": [
+                    7,
+                    9,
+                    15
                   ]
                 },
                 {
                   "label": "γ-Lactone (ethyl 2,2-dimethyl-5-oxooxolane-3-carboxylate): the alkoxide has attacked the distal ester C=O with loss of EtO⁻; the base then removes the H next to the ester and opens the ring to the carboxylate",
                   "forms": [
                     "CCOC(=O)C1CC(=O)OC1(C)C"
+                  ],
+                  "hint": [
+                    9,
+                    10
                   ]
                 }
               ]
@@ -828,7 +894,7 @@
             "steps": 2,
             "intermediates": 2,
             "sigmaBondEvents": 4,
-            "score": 6
+            "score": 6.0
           }
         }
       ]
@@ -889,6 +955,10 @@
                   "forms": [
                     "COc1cccc(CC[NH+]=C)c1",
                     "COc1cccc(CCN=C)c1"
+                  ],
+                  "hint": [
+                    5,
+                    10
                   ]
                 },
                 {
@@ -897,6 +967,11 @@
                     "COC1=C[C+]2CCNCC2C=C1",
                     "COC1=C[CH+]C2CNCCC2=C1",
                     "C[O+]=C1C=CC2CNCCC2=C1"
+                  ],
+                  "hint": [
+                    2,
+                    4,
+                    9
                   ]
                 }
               ]
@@ -928,7 +1003,7 @@
             "steps": 1,
             "intermediates": 2,
             "sigmaBondEvents": 2,
-            "score": 3
+            "score": 3.0
           }
         }
       ]
@@ -987,18 +1062,29 @@
                   "label": "Propanoyl hypobromite (acyl hypobromite), formed by attack of the carboxylate oxygen on Br₂ with precipitation of AgBr",
                   "forms": [
                     "CCC(=O)OBr"
+                  ],
+                  "hint": [
+                    4,
+                    5
                   ]
                 },
                 {
                   "label": "Propanoyloxyl radical (carboxyl radical), formed by homolysis of the O–Br bond of the acyl hypobromite",
                   "forms": [
                     "CCC(=O)[O]"
+                  ],
+                  "hint": [
+                    1,
+                    2
                   ]
                 },
                 {
                   "label": "Ethyl radical, formed by loss of CO₂ from the carboxyl radical; it abstracts Br from another acyl hypobromite to give the product and a new carboxyl radical (chain)",
                   "forms": [
                     "[CH2]C"
+                  ],
+                  "hint": [
+                    0
                   ]
                 }
               ]
@@ -1030,7 +1116,7 @@
             "steps": 1,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 5
+            "score": 5.0
           }
         }
       ]
@@ -1093,6 +1179,10 @@
                   "label": "Acetyl chloride (acid chloride), formed from the acid and SOCl₂ with loss of SO₂ and HCl",
                   "forms": [
                     "CC(=O)Cl"
+                  ],
+                  "hint": [
+                    1,
+                    3
                   ]
                 }
               ]
@@ -1112,6 +1202,9 @@
                   "forms": [
                     "CC(=O)C=[N+]=[N-]",
                     "CC(=O)[CH-][N+]#N"
+                  ],
+                  "hint": [
+                    3
                   ]
                 }
               ]
@@ -1133,12 +1226,20 @@
                   "label": "Acetylcarbene (α-ketocarbene), formed by loss of N₂ from the diazoketone",
                   "forms": [
                     "CC(=O)[CH]"
+                  ],
+                  "hint": [
+                    0,
+                    1,
+                    3
                   ]
                 },
                 {
                   "label": "Methylketene, formed by 1,2-shift of the methyl group from the carbonyl carbon to the carbene carbon (Wolff rearrangement); water then adds to the C=O of the ketene (ene-diol) and tautomerisation gives the acid",
                   "forms": [
                     "O=C=CC"
+                  ],
+                  "hint": [
+                    1
                   ]
                 }
               ]
@@ -1189,7 +1290,7 @@
             "steps": 3,
             "intermediates": 4,
             "sigmaBondEvents": 8,
-            "score": 12
+            "score": 12.0
           }
         }
       ]
@@ -1240,12 +1341,20 @@
                   "label": "3,5-Dimethylpyrazolidine-3,5-diol, formed by addition of each hydrazine nitrogen to one of the two carbonyl carbons (two C–N bonds, ring closure)",
                   "forms": [
                     "CC1(O)CC(C)(O)NN1"
+                  ],
+                  "hint": [
+                    1,
+                    2
                   ]
                 },
                 {
                   "label": "5-Hydroxy-3,5-dimethyl-2-pyrazoline (3,5-dimethyl-4,5-dihydro-1H-pyrazol-5-ol), formed by loss of H₂O (N–H and C–OH) to the C=N bond",
                   "forms": [
                     "CC1=NNC(C)(O)C1"
+                  ],
+                  "hint": [
+                    4,
+                    6
                   ]
                 }
               ]
@@ -1291,7 +1400,7 @@
             "steps": 1,
             "intermediates": 2,
             "sigmaBondEvents": 4,
-            "score": 4
+            "score": 4.0
           }
         }
       ]
@@ -1351,6 +1460,9 @@
                     "O[C-](C#N)c1ccccc1",
                     "OC(=C=[N-])c1ccccc1",
                     "OC(C#N)c1ccccc1"
+                  ],
+                  "hint": [
+                    1
                   ]
                 },
                 {
@@ -1359,6 +1471,10 @@
                     "N#CC(O)(c1ccccc1)C([O-])c1ccccc1",
                     "N#CC([O-])(c1ccccc1)C(O)c1ccccc1",
                     "N#CC(O)(c1ccccc1)C(O)c1ccccc1"
+                  ],
+                  "hint": [
+                    1,
+                    2
                   ]
                 }
               ]
@@ -1449,6 +1565,9 @@
                   "label": "tert-Butyl cation: the alcohol O was protonated by the acid and the oxonium ion lost water",
                   "forms": [
                     "C[C+](C)C"
+                  ],
+                  "hint": [
+                    1
                   ]
                 },
                 {
@@ -1456,6 +1575,9 @@
                   "forms": [
                     "CC#[N+]C(C)(C)C",
                     "C[C+]=NC(C)(C)C"
+                  ],
+                  "hint": [
+                    1
                   ]
                 }
               ]
@@ -1560,6 +1682,9 @@
                   "forms": [
                     "[CH2]CCC[NH2+]C",
                     "[CH2]CCCNC"
+                  ],
+                  "hint": [
+                    0
                   ]
                 },
                 {
@@ -1567,6 +1692,11 @@
                   "forms": [
                     "ClCCCC[NH2+]C",
                     "ClCCCCNC"
+                  ],
+                  "hint": [
+                    0,
+                    1,
+                    5
                   ]
                 }
               ]
@@ -1614,7 +1744,7 @@
             "steps": 2,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 7
+            "score": 7.0
           }
         }
       ]
@@ -1674,12 +1804,21 @@
                   "label": "Iodonium (iodiranium) ion: iodine has added to both carbons of the C=C bond (iodide released)",
                   "forms": [
                     "C1C[I+]1"
+                  ],
+                  "hint": [
+                    1,
+                    2
                   ]
                 },
                 {
                   "label": "2-Iodoethyl acetate: acetate has opened the iodonium ion from the face opposite to iodine (anti addition; AgI precipitates later)",
                   "forms": [
                     "ICCOC(C)=O"
+                  ],
+                  "hint": [
+                    0,
+                    1,
+                    6
                   ]
                 },
                 {
@@ -1687,6 +1826,9 @@
                   "forms": [
                     "CC1=[O+]CCO1",
                     "C[C+]1OCCO1"
+                  ],
+                  "hint": [
+                    1
                   ]
                 }
               ]
@@ -1705,12 +1847,20 @@
                   "label": "2-Hydroxy-2-methyl-1,3-dioxolane (hemi-orthoester): water has added to the cationic carbon of the dioxolanylium ion",
                   "forms": [
                     "CC1(O)OCCO1"
+                  ],
+                  "hint": [
+                    1,
+                    3
                   ]
                 },
                 {
                   "label": "2-Hydroxyethyl acetate: the hemi-orthoester ring has opened to the monoacetate of the cis-diol (both C–O bonds of the ring kept)",
                   "forms": [
                     "OCCOC(C)=O"
+                  ],
+                  "hint": [
+                    3,
+                    4
                   ]
                 }
               ]
@@ -1811,6 +1961,10 @@
                   "label": "Hemiaminal (dimethylaminomethanol), from addition of the amine N to the C=O",
                   "forms": [
                     "OCN(C)C"
+                  ],
+                  "hint": [
+                    0,
+                    1
                   ]
                 },
                 {
@@ -1818,6 +1972,9 @@
                   "forms": [
                     "C=[N+](C)C",
                     "[CH2+]N(C)C"
+                  ],
+                  "hint": [
+                    0
                   ]
                 }
               ]
@@ -1921,6 +2078,10 @@
                   "label": "Hemiaminal (2-hydrazinylpropan-2-ol), from addition of a hydrazine N to the C=O",
                   "forms": [
                     "CC(C)(O)NN"
+                  ],
+                  "hint": [
+                    1,
+                    3
                   ]
                 },
                 {
@@ -1928,6 +2089,9 @@
                   "forms": [
                     "CC(C)=NN",
                     "CC(C)N=N"
+                  ],
+                  "hint": [
+                    1
                   ]
                 }
               ]
@@ -2016,12 +2180,21 @@
                   "label": "Tertiary carbocation (3-hydroxy-2,3-dimethylbutan-2-yl cation), from protonation of one OH and loss of water",
                   "forms": [
                     "CC(C)(O)[C+](C)C"
+                  ],
+                  "hint": [
+                    1,
+                    2,
+                    4
                   ]
                 },
                 {
                   "label": "Oxocarbenium ion (protonated pinacolone), after a 1,2-shift of a methyl group to the cationic carbon; loss of H⁺ from O gives the ketone",
                   "forms": [
                     "C[C+](O)C(C)(C)C"
+                  ],
+                  "hint": [
+                    1,
+                    2
                   ]
                 }
               ]
@@ -2114,18 +2287,28 @@
                   "label": "N-Methylethylamine, from SN2 attack of the amine N on CH₃I (loss of I⁻) and loss of H⁺ from the ammonium ion",
                   "forms": [
                     "CCNC"
+                  ],
+                  "hint": [
+                    2
                   ]
                 },
                 {
                   "label": "N,N-Dimethylethylamine, from a second N-methylation by CH₃I and loss of H⁺",
                   "forms": [
                     "CCN(C)C"
+                  ],
+                  "hint": [
+                    2
                   ]
                 },
                 {
                   "label": "Ethyltrimethylammonium ion (as its iodide), from a third N-methylation; the quaternary ammonium salt has no N–H left",
                   "forms": [
                     "CC[N+](C)(C)C"
+                  ],
+                  "hint": [
+                    1,
+                    2
                   ]
                 }
               ]
@@ -2170,7 +2353,7 @@
             "steps": 2,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 7
+            "score": 7.0
           }
         }
       ]
@@ -2230,6 +2413,9 @@
                   "forms": [
                     "CC(C)=N",
                     "CC(C)=[NH2+]"
+                  ],
+                  "hint": [
+                    1
                   ]
                 },
                 {
@@ -2237,6 +2423,9 @@
                   "forms": [
                     "CC(C)(N)C#N",
                     "CC(C)([NH3+])C#N"
+                  ],
+                  "hint": [
+                    3
                   ]
                 },
                 {
@@ -2244,18 +2433,30 @@
                   "forms": [
                     "CC(C)(NC(=O)O)C#N",
                     "CC(C)(NC(=O)[O-])C#N"
+                  ],
+                  "hint": [
+                    6,
+                    7
                   ]
                 },
                 {
                   "label": "4,4-Dimethyl-5-imino-oxazolidin-2-one, from intramolecular attack of the carbamic acid O on the nitrile carbon",
                   "forms": [
                     "CC1(C)NC(=O)OC1=N"
+                  ],
+                  "hint": [
+                    4,
+                    6
                   ]
                 },
                 {
                   "label": "Isocyanate amide (2-isocyanato-2-methylpropanamide), from ring opening of the oxazolidinone (the ring C–O bond to the former carbamic acid carbon breaks; the ring N–C(=O) becomes an isocyanate and the C=NH an amide)",
                   "forms": [
                     "CC(C)(N=C=O)C(N)=O"
+                  ],
+                  "hint": [
+                    4,
+                    7
                   ]
                 }
               ]
@@ -2303,7 +2504,7 @@
             "steps": 1,
             "intermediates": 5,
             "sigmaBondEvents": 8,
-            "score": 9
+            "score": 9.0
           }
         }
       ]
@@ -2361,18 +2562,29 @@
                   "forms": [
                     "O=NNCC1CCC1",
                     "ON=NCC1CCC1"
+                  ],
+                  "hint": [
+                    0
                   ]
                 },
                 {
                   "label": "Cyclobutylmethyldiazonium ion, from loss of water from the protonated diazohydroxide",
                   "forms": [
                     "N#[N+]CC1CCC1"
+                  ],
+                  "hint": [
+                    1,
+                    2,
+                    6
                   ]
                 },
                 {
                   "label": "Cyclopentyl cation, from migration of a ring C–C bond to the CH₂ with loss of N₂ (ring expansion)",
                   "forms": [
                     "[CH+]1CCCC1"
+                  ],
+                  "hint": [
+                    0
                   ]
                 }
               ]
@@ -2476,6 +2688,10 @@
                   "label": "Hemiaminal (1-(dimethylamino)ethanol), from addition of the amine N to the C=O (not drawn on the page; established mechanism)",
                   "forms": [
                     "CC(O)N(C)C"
+                  ],
+                  "hint": [
+                    1,
+                    2
                   ]
                 },
                 {
@@ -2483,6 +2699,9 @@
                   "forms": [
                     "CC=[N+](C)C",
                     "C[CH+]N(C)C"
+                  ],
+                  "hint": [
+                    1
                   ]
                 },
                 {
@@ -2490,6 +2709,10 @@
                   "forms": [
                     "CC([NH+](C)C)C(C(=O)OC)C(=O)OC",
                     "CC(N(C)C)C(C(=O)OC)C(=O)OC"
+                  ],
+                  "hint": [
+                    1,
+                    2
                   ]
                 }
               ]
@@ -2523,7 +2746,7 @@
             "steps": 1,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 5
+            "score": 5.0
           }
         }
       ]
@@ -2578,6 +2801,10 @@
                   "forms": [
                     "O=P(Cl)(Cl)OC=[NH+]CCc1ccccc1",
                     "O=P(Cl)(Cl)OC=NCCc1ccccc1"
+                  ],
+                  "hint": [
+                    5,
+                    14
                   ]
                 },
                 {
@@ -2586,12 +2813,21 @@
                     "O=P(Cl)(Cl)OC1NCC[C+]2C=CC=CC21",
                     "O=P(Cl)(Cl)OC1NCCC2=CC=C[CH+]C21",
                     "O=P(Cl)(Cl)OC1NCCC2=C[CH+]C=CC21"
+                  ],
+                  "hint": [
+                    9,
+                    10,
+                    12
                   ]
                 },
                 {
                   "label": "1-(Dichlorophosphoryloxy)-1,2,3,4-tetrahydroisoquinoline, after loss of the ring proton (rearomatization); the N lone pair then expels dichlorophosphate to form the C=N bond",
                   "forms": [
                     "O=P(Cl)(Cl)OC1NCCc2ccccc21"
+                  ],
+                  "hint": [
+                    4,
+                    5
                   ]
                 }
               ]
@@ -2623,7 +2859,7 @@
             "steps": 1,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 5
+            "score": 5.0
           }
         }
       ]
@@ -2682,6 +2918,10 @@
                     "[O-]c1ccccc1C(Cl)Cl",
                     "O=C1C=CC=CC1[C-](Cl)Cl",
                     "Oc1ccccc1C(Cl)Cl"
+                  ],
+                  "hint": [
+                    7,
+                    9
                   ]
                 },
                 {
@@ -2689,6 +2929,9 @@
                   "forms": [
                     "O=C1C=CC=CC1=CCl",
                     "[O-]c1ccccc1[CH+]Cl"
+                  ],
+                  "hint": [
+                    7
                   ]
                 },
                 {
@@ -2696,6 +2939,10 @@
                   "forms": [
                     "[O-]c1ccccc1C(O)Cl",
                     "Oc1ccccc1C(O)Cl"
+                  ],
+                  "hint": [
+                    7,
+                    9
                   ]
                 }
               ]
@@ -2812,12 +3059,19 @@
                   "forms": [
                     "CC(=O)C(CO)C(=O)OCC",
                     "CC(O)=C(CO)C(=O)OCC"
+                  ],
+                  "hint": [
+                    4,
+                    5
                   ]
                 },
                 {
                   "label": "Methylidene β-keto ester (ethyl 2-methylidene-3-oxobutanoate), after acid-catalysed loss of water via the enol",
                   "forms": [
                     "CC(=O)C(=C)C(=O)OCC"
+                  ],
+                  "hint": [
+                    4
                   ]
                 },
                 {
@@ -2825,12 +3079,20 @@
                   "forms": [
                     "CC(=O)C(CNC(N)=O)C(=O)OCC",
                     "CC(O)=C(CNC(N)=O)C(=O)OCC"
+                  ],
+                  "hint": [
+                    1,
+                    7
                   ]
                 },
                 {
                   "label": "Cyclic hemiaminal (ethyl 4-hydroxy-4-methyl-2-oxohexahydropyrimidine-5-carboxylate), from attack of the terminal urea NH₂ on the ketone carbonyl (6-membered ring closure); loss of water then gives the C=C",
                   "forms": [
                     "CC1(O)NC(=O)NCC1C(=O)OCC"
+                  ],
+                  "hint": [
+                    1,
+                    2
                   ]
                 }
               ]
@@ -2939,6 +3201,9 @@
                     "C[C-](C)[N+]#N",
                     "C=C(C)N=[N-]",
                     "[CH2-]C(C)=[N+]=[N-]"
+                  ],
+                  "hint": [
+                    1
                   ]
                 },
                 {
@@ -2946,6 +3211,9 @@
                   "forms": [
                     "C=[C-]C",
                     "C=C([Li])C"
+                  ],
+                  "hint": [
+                    1
                   ]
                 }
               ]
@@ -3050,6 +3318,10 @@
                   "forms": [
                     "COC(=O)C(C#N)C(C)O",
                     "COC(=O)C(C#N)C(C)[O-]"
+                  ],
+                  "hint": [
+                    7,
+                    9
                   ]
                 },
                 {
@@ -3059,6 +3331,9 @@
                     "C=CC(C#N)=C([O-])OC",
                     "[CH2-]C=C(C#N)C(=O)OC",
                     "C=CC(=C=[N-])C(=O)OC"
+                  ],
+                  "hint": [
+                    0
                   ]
                 },
                 {
@@ -3066,6 +3341,10 @@
                   "forms": [
                     "[S-]CC=C(C#N)C(=O)OC",
                     "SCC=C(C#N)C(=O)OC"
+                  ],
+                  "hint": [
+                    0,
+                    4
                   ]
                 }
               ]
@@ -3112,7 +3391,7 @@
             "steps": 1,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 5
+            "score": 5.0
           }
         }
       ]
@@ -3174,6 +3453,9 @@
                   "forms": [
                     "[O-]C(C#N)c1ccccc1",
                     "OC(C#N)c1ccccc1"
+                  ],
+                  "hint": [
+                    0
                   ]
                 },
                 {
@@ -3181,12 +3463,20 @@
                   "forms": [
                     "O=[Mn]([O-])OC(C#N)c1ccccc1",
                     "O=[Mn](O)OC(C#N)c1ccccc1"
+                  ],
+                  "hint": [
+                    1,
+                    3
                   ]
                 },
                 {
                   "label": "Benzoyl cyanide (acyl cyanide), after loss of the reduced manganese species; methanol then adds to the carbonyl and cyanide leaves (HCN), giving the ester",
                   "forms": [
                     "O=C(C#N)c1ccccc1"
+                  ],
+                  "hint": [
+                    1,
+                    2
                   ]
                 }
               ]
@@ -3273,6 +3563,10 @@
                   "forms": [
                     "CC(=O)OC(=O)CC([O-])c1ccccc1",
                     "CC(=O)OC(=O)CC(O)c1ccccc1"
+                  ],
+                  "hint": [
+                    1,
+                    8
                   ]
                 },
                 {
@@ -3280,6 +3574,10 @@
                   "forms": [
                     "CC1([O-])OC(=O)CC(c2ccccc2)O1",
                     "CC1(O)OC(=O)CC(c2ccccc2)O1"
+                  ],
+                  "hint": [
+                    1,
+                    3
                   ]
                 },
                 {
@@ -3287,12 +3585,21 @@
                   "forms": [
                     "CC(=O)OC(c1ccccc1)CC(=O)[O-]",
                     "CC(=O)OC(c1ccccc1)CC(=O)O"
+                  ],
+                  "hint": [
+                    1,
+                    14
                   ]
                 },
                 {
                   "label": "Mixed anhydride of 3-acetoxy-3-phenylpropanoic acid and acetic acid; deprotonation at the α-carbon and loss of acetate from the benzylic position (elimination) forms the C=C bond",
                   "forms": [
                     "CC(=O)OC(c1ccccc1)CC(=O)OC(C)=O"
+                  ],
+                  "hint": [
+                    3,
+                    4,
+                    15
                   ]
                 },
                 {
@@ -3300,6 +3607,10 @@
                   "forms": [
                     "CC(=O)OC(=O)/C=C/c1ccccc1",
                     "CC(=O)OC(=O)C=Cc1ccccc1"
+                  ],
+                  "hint": [
+                    1,
+                    3
                   ]
                 }
               ]
@@ -3411,6 +3722,10 @@
                   "label": "4-Hydroxy-4-(phenylamino)pentan-2-one (hemiaminal): the amine nitrogen added to one carbonyl carbon (new C–N bond); loss of water comes next",
                   "forms": [
                     "CC(O)(Nc1ccccc1)CC(C)=O"
+                  ],
+                  "hint": [
+                    1,
+                    2
                   ]
                 },
                 {
@@ -3418,6 +3733,10 @@
                   "forms": [
                     "CC(=Nc1ccccc1)CC(C)=O",
                     "CC(Nc1ccccc1)=CC(C)=O"
+                  ],
+                  "hint": [
+                    8,
+                    10
                   ]
                 },
                 {
@@ -3428,6 +3747,10 @@
                     "CC1=CC(C)(O)C2C=C[CH+]C=C2N1",
                     "CC1=CC(C)(O)C2[CH+]C=CC=C2N1",
                     "CC1=CC(C)(O)c2ccccc2N1"
+                  ],
+                  "hint": [
+                    3,
+                    5
                   ]
                 }
               ]
@@ -3473,7 +3796,7 @@
             "steps": 1,
             "intermediates": 3,
             "sigmaBondEvents": 4,
-            "score": 5
+            "score": 5.0
           }
         }
       ]
@@ -3531,12 +3854,20 @@
                   "label": "Carbonyl–aluminium complex: the aldehyde oxygen coordinated to Al(OⁱPr)₃ (new O–Al bond, O⁺/Al⁻); a hydride is then transferred from the C–H of an isopropoxide ligand to the carbonyl carbon through a six-membered cyclic transition state, releasing acetone",
                   "forms": [
                     "CC=[O+][Al-](OC(C)C)(OC(C)C)OC(C)C"
+                  ],
+                  "hint": [
+                    3,
+                    12
                   ]
                 },
                 {
                   "label": "Aluminium ethoxide EtO–Al(OⁱPr)₂ (new C–H bond on the former carbonyl carbon; acetone released); exchange with isopropanol releases ethanol and regenerates Al(OⁱPr)₃",
                   "forms": [
                     "CCO[Al](OC(C)C)OC(C)C"
+                  ],
+                  "hint": [
+                    2,
+                    3
                   ]
                 }
               ]
@@ -3627,12 +3958,19 @@
                   "forms": [
                     "C=C(C)O[C+](C)C",
                     "C=C(C)[O+]=C(C)C"
+                  ],
+                  "hint": [
+                    4
                   ]
                 },
                 {
                   "label": "Hemiketal (water adds to the carbocation, new C–O bond); it fragments into acetone and the enol of acetone (prop-1-en-2-ol), which tautomerizes to a second acetone",
                   "forms": [
                     "C=C(C)OC(C)(C)O"
+                  ],
+                  "hint": [
+                    3,
+                    4
                   ]
                 }
               ]
@@ -3723,12 +4061,21 @@
                   "label": "Vinyl nitrene: the azide loses N₂ (C–N bond kept, N–N bond broken); the nitrene nitrogen then bonds to the alkene carbon bearing the phenyl group",
                   "forms": [
                     "COC(=O)C(=Cc1ccccc1)[N]"
+                  ],
+                  "hint": [
+                    5,
+                    12
                   ]
                 },
                 {
                   "label": "2H-Azirine (new C–N bond closing the three-membered ring); the ring C–C bond breaks and the nitrogen bonds to an ortho carbon of the phenyl ring, giving the 7aH-indole, which becomes the aromatic indole by a hydrogen shift from C7a to N",
                   "forms": [
                     "COC(=O)C1=NC1c1ccccc1"
+                  ],
+                  "hint": [
+                    5,
+                    6,
+                    12
                   ]
                 }
               ]
@@ -3760,7 +4107,7 @@
             "steps": 1,
             "intermediates": 2,
             "sigmaBondEvents": 4,
-            "score": 4
+            "score": 4.0
           }
         }
       ]

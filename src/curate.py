@@ -21,6 +21,11 @@ first; an evenly spread subset when there are more. Two atoms joined by a double
 never both hinted (only the C or the O of a carbonyl, one C of an alkene or alkyne). Only when
 fewer than the minimum (2) exist are atoms changed in single mechanistic steps added.
 
+Intermediate hints ("hint" of each intermediate, shown on the page for a found intermediate, +1 to the score each):
+atom indices of the intermediate's first form with a sigma bond made or broken in the next transition (to the next
+intermediate or the product); pi changes only when there is none; atoms with most changes first, never both atoms of
+a double or triple bond, at most 3. No "hint" when the next transition changes no heavy-atom bond of the intermediate.
+
 Difficulty score = 2 x (steps - 1) + intermediates + 0.5 x sigma bond events.
 
 Usage: python3 curate.py [problems.json] [--write]
@@ -324,6 +329,28 @@ def pick_hints(trans, n_hints, overall, sub, reagents, n_min=MIN_HINTS):
     return [(min(first.get(l, 0), len(trans) - 1), l) for l in cands]
 
 
+MAX_NEXT_ATOMS = 3
+
+
+def next_atoms(path, labels, trans, n_max=MAX_NEXT_ATOMS):
+    """For each intermediate (path order), the atoms of its first form (RDKit index) that change in the next
+    transition: sigma changes, or pi changes when there is none; most changes first, never both atoms of a double
+    or triple bond, at most n_max, returned in index order."""
+    out = []
+    for t in range(1, len(path) - 1):
+        m, tr = path[t][1], trans[t]
+        idx = {l: j for j, l in enumerate(labels[t])}
+        key = "sigma" if any(l in idx for l in tr["sigma"]) else "pi"
+        cands = sorted((j for l, j in idx.items() if l in tr[key]), key=lambda j: (-tr[key][labels[t][j]], j))
+        chosen = []
+        for j in cands:
+            multiple = any((b := m.GetBondBetweenAtoms(j, c)) is not None and b.GetBondTypeAsDouble() >= 2 for c in chosen)
+            if len(chosen) < n_max and not multiple:
+                chosen.append(j)
+        out.append(sorted(chosen))
+    return out
+
+
 def describe(l, sub, reagents):
     if l[0] == "S":
         return f"substrate atom {l[1]} ({sub.GetAtomWithIdx(l[1]).GetSymbol()})"
@@ -357,6 +384,7 @@ def curate(problem):
         "difficulty": {"steps": len(problem["steps"]), "intermediates": n_int,
                        "sigmaBondEvents": sigma_events, "score": score},
     }
+    report["next"] = next_atoms(path, labels, trans)
     return hint_json, report
 
 
@@ -367,6 +395,14 @@ def main():
         for p in day["problems"]:
             hints, rep = curate(p)
             p["hints"] = hints
+            nxt = iter(rep["next"])
+            for st in p["steps"]:
+                for it in st["intermediates"]:
+                    a = next(nxt)
+                    if a:
+                        it["hint"] = a
+                    else:
+                        it.pop("hint", None)
             p["difficulty"] = rep["difficulty"]
             print(f"\n== {day['date']} {p['id']}  score {rep['difficulty']['score']}")
             for name, made, broken, order in rep["transitions"]:
