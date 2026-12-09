@@ -219,19 +219,24 @@ def label_structures(problem):
         prev, curr, step_n = path[t - 1][1], path[t][1], path[t][2]
         prev_t = bond_table(prev, labels[t - 1])
         lab = best_pieces(prev, labels[t - 1], curr, prev_t)
-        # atoms new in this structure: reagents of steps up to this one, largest overlap first
+        # atoms new in this structure: reagents of steps up to this one, largest overlap first;
+        # on a tie, a reagent with no atom in this structure, then one not seen earlier in the
+        # path (a second equivalent, or a reagent that resembles one already incorporated)
         pool = [r for r in reagents if r[1] <= step_n]
+        seen_r = {l[1] for labs in labels for l in labs if l[0] == "R"}
         while True:
             free = [j for j in range(curr.GetNumAtoms()) if j not in lab]
             if not free:
                 break
             frag, back = fragment(curr, free)
-            best = None
+            present_r = {l[1] for l in lab.values() if l[0] == "R"}
+            best, best_key = None, None
             for ri, _, _, rm in pool:
                 for m2 in mcs_maps(rm, frag)[:1]:
                     ok = len(m2) >= 2 or rm.GetNumAtoms() == 1
-                    if ok and (best is None or len(m2) > len(best[1])):
-                        best = (ri, m2)
+                    key = (len(m2), ri not in present_r, ri not in seen_r)
+                    if ok and (best is None or key > best_key):
+                        best, best_key = (ri, m2), key
             if not best:
                 break
             ri, m2 = best
