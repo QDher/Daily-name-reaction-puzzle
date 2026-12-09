@@ -77,6 +77,17 @@
    },
    "examples": []
   },
+  "smn-hock-rearrangement-acetone": {
+   "rejected": 8,
+   "visitors": 8,
+   "categories": {
+    "fragment_difference": 3,
+    "other": 1,
+    "same_skeleton": 1,
+    "isomer": 3
+   },
+   "examples": []
+  },
   "smn-hofmann-elimination-ethene": {
    "rejected": 1,
    "visitors": 1,

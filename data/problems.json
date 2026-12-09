@@ -6,130 +6,6 @@
   },
   "sets": [
     {
-      "date": "2026-11-05",
-      "problems": [
-        {
-          "id": "smn-hofmann-rearrangement-methylamine",
-          "reaction": "Hofmann rearrangement",
-          "names": [
-            "Hofmann rearrangement",
-            "Hofmann rearrangement reaction",
-            "Hofmann reaction",
-            "Hofmann degradation",
-            "Hofmann degradation of amides",
-            "Hofmann hypobromite reaction",
-            "Hofmann bromamide reaction"
-          ],
-          "repositories": [
-            {
-              "site": "Named Reactions Explorer",
-              "url": "https://say-my-name.net/reaction/hofmann-rearrangement/"
-            }
-          ],
-          "source": {
-            "repository": "Named Reactions Explorer",
-            "citation": "Named Reactions Explorer, Hofmann Rearrangement (general equation, R = Me)",
-            "url": "https://say-my-name.net/reaction/hofmann-rearrangement/",
-            "context": "General equation of the page (RC(=O)NH2 + Br2, NaOH -> [RN=C=O] -> RNH2) with R = Me (acetamide -> methylamine). The intermediates follow the page's mechanism image: N-bromoamide, isocyanate, carbamic acid (then loss of CO2)."
-          },
-          "verified": false,
-          "verificationNote": "Viewed: Named Reactions Explorer Hofmann Rearrangement page; its equation and mechanism SVG images were downloaded, rendered to PNG and viewed. The Organic Chemistry Portal page for this reaction returned HTTP 404 and TCI pages were blocked (HTTP 403), so only the Named Reactions Explorer page is linked; no reference article was read. The substitution R = Me is our reading of the general scheme. The amidate and N-bromoamidate anions of the page are not listed separately (the comparison key treats them as the same species as the amide / N-bromoamide). Structures to check: N-bromoacetamide, methyl isocyanate, N-methylcarbamic acid, product methylamine.",
-          "substrate": {
-            "label": "acetamide",
-            "smiles": "CC(N)=O"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "reagents": [
-                {
-                  "text": "base (NaOH)"
-                },
-                {
-                  "text": "Br2",
-                  "smiles": "BrBr"
-                }
-              ],
-              "conditions": "",
-              "intermediates": [
-                {
-                  "label": "N-bromoamide (deprotonation, N attacks Br2, −Br−)",
-                  "forms": [
-                    "CC(=O)NBr",
-                    "CC([O-])=NBr"
-                  ]
-                }
-              ]
-            },
-            {
-              "n": 2,
-              "reagents": [
-                {
-                  "text": "base (NaOH)"
-                }
-              ],
-              "conditions": "",
-              "intermediates": [
-                {
-                  "label": "Isocyanate (methyl group migrates from C to N, −Br−)",
-                  "forms": [
-                    "CN=C=O"
-                  ]
-                }
-              ]
-            },
-            {
-              "n": 3,
-              "reagents": [
-                {
-                  "text": "hydroxide / water",
-                  "smiles": "O"
-                }
-              ],
-              "conditions": "",
-              "intermediates": [
-                {
-                  "label": "Carbamic acid (OH− adds to C=O of the isocyanate)",
-                  "forms": [
-                    "CNC(=O)O",
-                    "CNC(=O)[O-]"
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "methylamine",
-            "smiles": "CN"
-          },
-          "byproducts": "CO2, NaBr, H2O",
-          "mechanismRefs": [
-            "Mechanism: Named Reactions Explorer, Hofmann Rearrangement (mechanism image: N-bromoamide, isocyanate, carbamic acid, loss of CO2).",
-            "A. W. Hofmann. Ueber die Einwirkung des Broms in alkalischer Loesung auf Amide. Ber. Dtsch. Chem. Ges. 1881, 14, 2725-2736 (doi:10.1002/cber.188101402242).",
-            "E. S. Wallis, J. F. Lane. The Hofmann Reaction. Org. React. 1946, 3, 267-306 (doi:10.1002/0471264180.or003.07)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 2
-            },
-            {
-              "transition": "step 2 int 1",
-              "mol": "substrate",
-              "atom": 1
-            }
-          ],
-          "difficulty": {
-            "steps": 3,
-            "intermediates": 3,
-            "sigmaBondEvents": 6,
-            "score": 10
-          }
-        }
-      ]
-    },
-    {
       "date": "2026-11-06",
       "problems": [
         {
@@ -3928,6 +3804,90 @@
             "intermediates": 2,
             "sigmaBondEvents": 5,
             "score": 4.5
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "problems": [
+        {
+          "id": "smn-hemetsberger-methyl-indole-2-carboxylate",
+          "reaction": "Hemetsberger indole synthesis",
+          "names": [
+            "Hemetsberger indole synthesis",
+            "Hemetsberger synthesis",
+            "Hemetsberger reaction",
+            "Hemetsberger–Knittel synthesis",
+            "Hemetsberger–Knittel indole synthesis",
+            "Hemetsberger"
+          ],
+          "repositories": [
+            {
+              "site": "Named Reactions Explorer",
+              "url": "https://say-my-name.net/reaction/hemetsberger-indole-synthesis/"
+            }
+          ],
+          "source": {
+            "repository": "Named Reactions Explorer",
+            "citation": "Named Reactions Explorer, Hemetsberger Indole Synthesis (general equation, R = Me; heat as drawn).",
+            "url": "https://say-my-name.net/reaction/hemetsberger-indole-synthesis/",
+            "context": "General equation of the say-my-name.net page with R = Me (the ester group CO₂R kept as an ester, methyl being the simplest alkyl), i.e. methyl 2-azido-3-phenylacrylate → methyl 1H-indole-2-carboxylate on heating (Δ; the page gives no solvent or temperature). The intermediates follow the page's mechanism image: loss of N₂ from the vinyl azide to the vinyl nitrene, ring closure to the 2H-azirine, ring opening and C–N bond formation to the ortho carbon of the phenyl ring (7aH-indole), and a 1,5-hydrogen shift to the aromatic indole."
+          },
+          "verified": false,
+          "verificationNote": "Viewed: the Named Reactions Explorer page and its two SVG images (general equation and mechanism), downloaded and rendered to PNG. R = Me. The TCI and Organic Chemistry Portal sites refused requests (HTTP 403) during this run, so their pages could not be checked or linked. Hemetsberger, Knittel, Weidmann (Monatsh. Chem. 1970) and Hemetsberger, Knittel (Monatsh. Chem. 1972): bibliographic data checked on Crossref only, their text was not read. PubChem check not done: PUG-REST answered 'server busy' to every request during this run; the SMILES were checked with RDKit only (formulas C10H9N3O2 for the azide, C10H9NO2 for the nitrene, the azirine and the indole). Structures a chemist should check: the vinyl nitrene (drawn as a neutral nitrene with two non-bonding electrons on N) and the 2H-azirine (methyl 3-phenyl-2H-azirine-2-carboxylate numbering: CO2Me on the C=N carbon, phenyl on the sp3 carbon). The 7aH-indole of the mechanism image is not asked (it differs from the product only by moving the C7a hydrogen to N, a shift the comparison key treats as a tautomer); the azide resonance forms of the image are both the substrate. The example is the page's equation, not a reported procedure; the page gives no solvent or temperature (heat only).",
+          "substrate": {
+            "label": "methyl 2-azido-3-phenylacrylate",
+            "smiles": "COC(=O)C(=Cc1ccccc1)N=[N+]=[N-]"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "reagents": [],
+              "conditions": "heat (Δ)",
+              "intermediates": [
+                {
+                  "label": "Vinyl nitrene: the azide loses N₂ (C–N bond kept, N–N bond broken); the nitrene nitrogen then bonds to the alkene carbon bearing the phenyl group",
+                  "forms": [
+                    "COC(=O)C(=Cc1ccccc1)[N]"
+                  ]
+                },
+                {
+                  "label": "2H-Azirine (new C–N bond closing the three-membered ring); the ring C–C bond breaks and the nitrogen bonds to an ortho carbon of the phenyl ring, giving the 7aH-indole, which becomes the aromatic indole by a hydrogen shift from C7a to N",
+                  "forms": [
+                    "COC(=O)C1=NC1c1ccccc1"
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "methyl 1H-indole-2-carboxylate",
+            "smiles": "COC(=O)c1cc2ccccc2[nH]1"
+          },
+          "byproducts": "N₂",
+          "mechanismRefs": [
+            "Mechanism: Named Reactions Explorer, Hemetsberger Indole Synthesis (mechanism image: vinyl azide (two resonance forms), loss of N₂ to the vinyl nitrene, 2H-azirine, 7aH-indole, 1,5-hydrogen shift to the indole).",
+            "H. Hemetsberger, D. Knittel, H. Weidmann. Enazide, 3. Mitt.: Thermolyse von α-Azidozimtestern; Synthese von Indolderivaten. Monatsh. Chem. 1970, 101, 161–165. doi:10.1007/BF00907536",
+            "H. Hemetsberger, D. Knittel. Synthese und Thermolyse von α-Azidoacrylestern (Enazide, 4. Mitt.). Monatsh. Chem. 1972, 103, 194–204. doi:10.1007/BF00912944"
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 12
+            },
+            {
+              "transition": "product",
+              "mol": "substrate",
+              "atom": 11
+            }
+          ],
+          "difficulty": {
+            "steps": 1,
+            "intermediates": 2,
+            "sigmaBondEvents": 4,
+            "score": 4
           }
         }
       ]
