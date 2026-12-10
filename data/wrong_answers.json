@@ -78,15 +78,37 @@
    "examples": []
   },
   "smn-hock-rearrangement-acetone": {
-   "rejected": 8,
-   "visitors": 8,
+   "rejected": 15,
+   "visitors": 18,
    "categories": {
-    "fragment_difference": 3,
-    "other": 1,
-    "same_skeleton": 1,
-    "isomer": 3
+    "fragment_difference": 6,
+    "other": 4,
+    "same_skeleton": 4,
+    "isomer": 4
    },
-   "examples": []
+   "examples": [
+    {
+     "smiles": "C=C(C)C(C)(C)O",
+     "visitors": 2,
+     "category": "fragment_difference (+H)",
+     "nearest": "step 1 intermediate 1",
+     "similarity": 0.44
+    },
+    {
+     "smiles": "C=C(C)[C+](C)C",
+     "visitors": 2,
+     "category": "other",
+     "nearest": "step 1 intermediate 1",
+     "similarity": 0.41
+    },
+    {
+     "smiles": "C[C+](C)C(C)(C)OO",
+     "visitors": 2,
+     "category": "same_skeleton",
+     "nearest": "substrate",
+     "similarity": 0.32
+    }
+   ]
   },
   "smn-hofmann-elimination-ethene": {
    "rejected": 1,

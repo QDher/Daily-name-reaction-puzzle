@@ -4111,6 +4111,140 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "problems": [
+        {
+          "id": "smn-oxymercuration-2-propanol",
+          "reaction": "Oxymercuration reaction",
+          "names": [
+            "Oxymercuration reaction",
+            "Oxymercuration",
+            "Oxymercuration–demercuration",
+            "Oxymercuration-demercuration",
+            "Oxymercuration demercuration",
+            "Oxymercuration-reduction",
+            "Oxymercuration–reduction"
+          ],
+          "repositories": [
+            {
+              "site": "Named Reactions Explorer",
+              "url": "https://say-my-name.net/reaction/oxymercuration-reaction/"
+            }
+          ],
+          "source": {
+            "repository": "Named Reactions Explorer",
+            "citation": "Named Reactions Explorer, Oxymercuration Reaction (general equation, R¹ = Me, R² = H, R³ = H).",
+            "url": "https://say-my-name.net/reaction/oxymercuration-reaction/",
+            "context": "General equation of the say-my-name.net page (alkene R¹R²C=CHR³, 1) Hg(OAc)₂, H₂O, 2) NaBH₄ → Markovnikov alcohol R¹R²C(OH)–CH₂R³) with R¹ = Me (one alkyl group is needed for the Markovnikov regiochemistry), R² = H and R³ = H: propene → propan-2-ol. The intermediates follow the page's mechanism image: the cyclic mercurinium ion formed with loss of acetate, attack of water on the more substituted carbon giving the β-hydroxyalkylmercury acetate, exchange of acetate for hydride by NaBH₄ (alkylmercury hydride), homolysis of the C–Hg bond to the carbon radical and hydrogen-atom transfer from Hg–H with loss of Hg(0). The page gives no conditions."
+          },
+          "verified": false,
+          "verificationNote": "Viewed: the Named Reactions Explorer page and its two SVG images (general equation and mechanism), downloaded and rendered to PNG. Substitution chosen here: R¹ = Me, R² = H, R³ = H. The TCI index page and the Organic Chemistry Portal (index and oxymercuration page) refused requests (HTTP 403) during this run, so their pages could not be checked or linked; no reference article was read. PubChem (InChIKey connectivity layer) matched: propene (CID 8252), mercury(II) acetate (CID 15337), water (CID 962), sodium borohydride (CID 4311764), propan-2-ol (CID 3776). Structures a chemist should check: the mercurinium ion (bridged form and open secondary carbocation accepted as one intermediate), (2-hydroxypropyl)mercury acetate, (2-hydroxypropyl)mercury hydride and the 2-hydroxypropyl radical. The protonated alcohol (oxonium) after water attack differs from the β-hydroxyalkylmercury acetate only by a proton and is merged with it by the comparison key. The example is the page's general equation, not a reported procedure.",
+          "substrate": {
+            "label": "propene (CH₂=CH–CH₃)",
+            "smiles": "C=CC"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "reagents": [
+                {
+                  "text": "mercury(II) acetate (Hg(OAc)₂)",
+                  "smiles": "CC(=O)O[Hg]OC(C)=O"
+                },
+                {
+                  "text": "water (H₂O)",
+                  "smiles": "O"
+                }
+              ],
+              "conditions": "",
+              "intermediates": [
+                {
+                  "label": "Cyclic mercurinium ion (three-membered C–Hg–C ring, AcOHg⁺ bonded to both alkene carbons), formed with loss of acetate; the positive charge is better carried by the secondary carbon, which water attacks next",
+                  "forms": [
+                    "CC1C[Hg+]1OC(C)=O",
+                    "C[CH+]C[Hg]OC(C)=O"
+                  ],
+                  "hint": [
+                    1,
+                    3
+                  ]
+                },
+                {
+                  "label": "(2-Hydroxypropyl)mercury acetate: water added to the secondary carbon (Markovnikov) and lost a proton; the C–Hg bond is kept until NaBH₄ replaces acetate by hydride on mercury",
+                  "forms": [
+                    "CC(O)C[Hg]OC(C)=O",
+                    "CC([OH2+])C[Hg]OC(C)=O"
+                  ],
+                  "hint": [
+                    4,
+                    5
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "reagents": [
+                {
+                  "text": "sodium borohydride (NaBH₄)",
+                  "smiles": "[Na+].[BH4-]"
+                }
+              ],
+              "conditions": "",
+              "intermediates": [
+                {
+                  "label": "(2-Hydroxypropyl)mercury hydride (Hg–OAc exchanged for Hg–H); the C–Hg bond then breaks homolytically",
+                  "forms": [
+                    "CC(O)C[HgH]"
+                  ],
+                  "hint": [
+                    3,
+                    4
+                  ]
+                },
+                {
+                  "label": "2-Hydroxypropyl radical (primary carbon radical) after homolysis of the C–Hg bond; it abstracts the hydrogen atom from H–Hg•, releasing Hg(0)",
+                  "forms": [
+                    "CC(O)[CH2]"
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "propan-2-ol",
+            "smiles": "CC(C)O"
+          },
+          "byproducts": "AcOH, Hg(0), boron species",
+          "mechanismRefs": [
+            "Mechanism: Named Reactions Explorer, Oxymercuration Reaction (mechanism image: mercurinium ion, Markovnikov attack of water, β-hydroxyalkylmercury acetate, alkylmercury hydride from NaBH₄, C–Hg homolysis to the carbon radical, hydrogen-atom transfer with loss of Hg).",
+            "H. C. Brown, P. Geoghegan Jr. The oxymercuration–demercuration of representative olefins. A convenient, mild procedure for the Markovnikov hydration of the carbon–carbon double bond. J. Am. Chem. Soc. 1967, 89, 1522–1524. doi:10.1021/ja00982a043",
+            "G. M. Whitesides, J. San Filippo Jr. Mechanism of reduction of alkylmercuric halides by metal hydrides. J. Am. Chem. Soc. 1970, 92, 6611–6624. doi:10.1021/ja00725a039"
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 1
+            },
+            {
+              "transition": "step 1 int 2",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "water (H₂O)",
+              "atom": 0
+            }
+          ],
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 4,
+            "sigmaBondEvents": 7,
+            "score": 9.5
+          }
+        }
+      ]
     }
   ]
 }
