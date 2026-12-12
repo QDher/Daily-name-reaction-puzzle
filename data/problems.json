@@ -6,117 +6,6 @@
   },
   "sets": [
     {
-      "date": "2026-11-08",
-      "problems": [
-        {
-          "id": "smn-staudinger-reduction-methylamine",
-          "reaction": "Staudinger reduction",
-          "names": [
-            "Staudinger reduction",
-            "Staudinger reaction",
-            "Staudinger azide reduction",
-            "Staudinger reduction reaction",
-            "Staudinger azide reaction",
-            "Staudinger"
-          ],
-          "repositories": [
-            {
-              "site": "Named Reactions Explorer",
-              "url": "https://say-my-name.net/reaction/staudinger-reduction/"
-            }
-          ],
-          "source": {
-            "repository": "Named Reactions Explorer",
-            "citation": "Named Reactions Explorer, Staudinger Reduction (general equation, R = Me, R′ = Me).",
-            "url": "https://say-my-name.net/reaction/staudinger-reduction/",
-            "context": "General equation of the say-my-name.net page (R–N₃ + PR′₃, H₂O → R–NH₂) with R = Me (methyl azide; R = H would be hydrazoic acid giving ammonia) and R′ = Me (trimethylphosphine): methyl azide → methylamine. The intermediates follow the page's mechanism image: addition of the phosphine to the terminal azide N, drawn as a four-membered N–N=N–P ring; loss of N₂ to the iminophosphorane R–N=PR′₃; hydrolysis by water to the amine and R′₃P=O. The page gives no conditions."
-          },
-          "verified": false,
-          "verificationNote": "Viewed: the Named Reactions Explorer page and its two SVG images (general equation and mechanism), downloaded and rendered to PNG. Substitution R = Me, R′ = Me chosen here. The Organic Chemistry Portal and TCI sites refused all requests (HTTP 403) during this run, so their pages could not be checked or linked; no reference article was read. PubChem (connectivity layer of the InChIKey): methyl azide CID 79079, trimethylphosphine CID 68983, water CID 962 and methylamine CID 6329 matched. Structures a chemist should check: the four-membered phosphatriazene ring as drawn on the page (the open phosphazide Me–N=N–N=PMe₃ / its zwitterion are accepted as forms of the same stage) and the iminophosphorane (N-methyl trimethylphosphine imide). The hydrolysis of the iminophosphorane is not drawn step by step on the page and is not asked.",
-          "substrate": {
-            "label": "methyl azide",
-            "smiles": "CN=[N+]=[N-]"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "reagents": [
-                {
-                  "text": "PMe₃ (trimethylphosphine)",
-                  "smiles": "CP(C)C"
-                }
-              ],
-              "conditions": "",
-              "intermediates": [
-                {
-                  "label": "Phosphazide adduct: the phosphine has added to the terminal azide N; drawn as the four-membered N–N=N–P ring (open phosphazide forms accepted)",
-                  "forms": [
-                    "CN1N=NP1(C)(C)C",
-                    "CN=NN=P(C)(C)C",
-                    "CN=N[N-][P+](C)(C)C"
-                  ],
-                  "hint": [
-                    1,
-                    2,
-                    4
-                  ]
-                },
-                {
-                  "label": "Iminophosphorane (aza-ylide) Me–N=PMe₃, after loss of N₂",
-                  "forms": [
-                    "CN=P(C)(C)C",
-                    "C[N-][P+](C)(C)C"
-                  ],
-                  "hint": [
-                    1
-                  ]
-                }
-              ]
-            },
-            {
-              "n": 2,
-              "reagents": [
-                {
-                  "text": "H₂O",
-                  "smiles": "O"
-                }
-              ],
-              "conditions": "",
-              "intermediates": []
-            }
-          ],
-          "product": {
-            "label": "methylamine",
-            "smiles": "CN"
-          },
-          "byproducts": "N₂, Me₃P=O",
-          "mechanismRefs": [
-            "Mechanism: Named Reactions Explorer, Staudinger Reduction (mechanism image: phosphine addition to the terminal azide N, four-membered N–N=N–P ring, loss of N₂ to the iminophosphorane, hydrolysis to the amine and R′₃PO).",
-            "H. Staudinger, J. Meyer. Über neue organische Phosphorverbindungen III. Phosphinmethylenderivate und Phosphinimine. Helv. Chim. Acta 1919, 2, 635–646 (doi:10.1002/hlca.19190020164).",
-            "Y. G. Gololobov, I. N. Zhmurova, L. F. Kasukhin. Sixty years of Staudinger reaction. Tetrahedron 1981, 37, 437–472 (doi:10.1016/S0040-4020(01)92417-2)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 1
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 3
-            }
-          ],
-          "difficulty": {
-            "steps": 2,
-            "intermediates": 2,
-            "sigmaBondEvents": 5,
-            "score": 6.5
-          }
-        }
-      ]
-    },
-    {
       "date": "2026-11-09",
       "problems": [
         {
@@ -4253,6 +4142,123 @@
             "intermediates": 5,
             "sigmaBondEvents": 8,
             "score": 11
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "problems": [
+        {
+          "id": "smn-nef-acetaldehyde",
+          "reaction": "Nef reaction",
+          "names": [
+            "Nef reaction",
+            "Nef",
+            "Nef carbonyl synthesis",
+            "Nef nitro to carbonyl conversion",
+            "Nef hydrolysis"
+          ],
+          "repositories": [
+            {
+              "site": "Named Reactions Explorer",
+              "url": "https://say-my-name.net/reaction/nef-reaction/"
+            }
+          ],
+          "source": {
+            "repository": "Named Reactions Explorer",
+            "citation": "Named Reactions Explorer, Nef Reaction (general equation, R = Me, R′ = H).",
+            "url": "https://say-my-name.net/reaction/nef-reaction/",
+            "context": "General equation of the say-my-name.net page (secondary or primary nitroalkane RCH(NO₂)R′, H⁺, H₂O → carbonyl compound RC(=O)R′; R′ = C or H) with R = Me and R′ = H: nitroethane → acetaldehyde. The intermediates follow the page's mechanism image: protonation of the nitro group with transfer of the C–H proton to the second oxygen (N,N-dihydroxyiminium ion), addition of water to the C=N carbon (1-(dihydroxyamino)ethanol), loss of water to the 1-nitrosoalkanol, and loss of HNO to the carbonyl compound. The page gives no conditions."
+          },
+          "verified": false,
+          "verificationNote": "Viewed: the Named Reactions Explorer page and its two SVG images (general equation and mechanism), downloaded and rendered to PNG. Substitution chosen here: R = Me, R′ = H (the equation allows R′ = H). The TCI index page and the Organic Chemistry Portal refused requests (HTTP 403) during this run, so their pages could not be checked or linked; the original paper and the reviews were identified via Crossref (metadata only, not read). PubChem (InChIKey connectivity layer) matched: nitroethane (CID 6587), acetaldehyde (CID 177), water (CID 962). Structures a chemist should check: the N,N-dihydroxyiminium ion (with its carbocation resonance form), 1-(dihydroxyamino)ethanol and 1-nitrosoethanol, drawn as in the page's mechanism image, which starts from the nitro compound under acid and does not show a separate nitronate. The example is the page's general equation, not a reported procedure.",
+          "substrate": {
+            "label": "nitroethane (CH₃CH₂NO₂)",
+            "smiles": "CC[N+](=O)[O-]"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "reagents": [
+                {
+                  "text": "H⁺ (aqueous acid)"
+                },
+                {
+                  "text": "H₂O",
+                  "smiles": "O"
+                }
+              ],
+              "conditions": "",
+              "intermediates": [
+                {
+                  "label": "N,N-Dihydroxyiminium ion (protonated nitronic acid, CH₃CH=N⁺(OH)₂): both oxygens protonated, C=N double bond; water then adds to the C=N carbon",
+                  "forms": [
+                    "CC=[N+](O)O",
+                    "C[CH+]N(O)O"
+                  ],
+                  "hint": [
+                    1
+                  ]
+                },
+                {
+                  "label": "1-(Dihydroxyamino)ethanol: water added to the former iminium carbon; one N–OH is then lost as water",
+                  "forms": [
+                    "CC(O)N(O)O"
+                  ],
+                  "hint": [
+                    3,
+                    5
+                  ]
+                },
+                {
+                  "label": "1-Nitrosoethanol after loss of water from nitrogen; the C–N bond breaks with loss of HNO as the C=O bond forms",
+                  "forms": [
+                    "CC(O)N=O"
+                  ],
+                  "hint": [
+                    1,
+                    3
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "acetaldehyde (CH₃CHO)",
+            "smiles": "CC=O"
+          },
+          "byproducts": "H₂O, HNO (dimerises to N₂O and H₂O)",
+          "mechanismRefs": [
+            "Mechanism: Named Reactions Explorer, Nef Reaction (mechanism image: protonation to the N,N-dihydroxyiminium ion, addition of water, loss of water to the 1-nitrosoalkanol, loss of HNO to the carbonyl compound).",
+            "J. U. Nef. Ueber die Constitution der Salze der Nitroparaffine. Justus Liebigs Ann. Chem. 1894, 280, 263–291. doi:10.1002/jlac.18942800209",
+            "R. Ballini, M. Petrini. Recent synthetic developments in the nitro to carbonyl conversion (Nef reaction). Tetrahedron 2004, 60, 1017–1047. doi:10.1016/j.tet.2003.11.016",
+            "H. W. Pinnick. The Nef Reaction. Org. React. 1990, 38, 655–792. doi:10.1002/0471264180.or038.03"
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 1
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 2
+            },
+            {
+              "transition": "step 1 int 2",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "H₂O",
+              "atom": 0
+            }
+          ],
+          "difficulty": {
+            "steps": 1,
+            "intermediates": 3,
+            "sigmaBondEvents": 3,
+            "score": 4.5
           }
         }
       ]
