@@ -6,114 +6,6 @@
   },
   "sets": [
     {
-      "date": "2026-11-09",
-      "problems": [
-        {
-          "id": "smn-baylis-hillman-methyl-3-hydroxy-2-methylenebutanoate",
-          "reaction": "Baylis–Hillman reaction",
-          "names": [
-            "Baylis–Hillman reaction",
-            "Baylis-Hillman reaction",
-            "Baylis–Hillman",
-            "Baylis Hillman reaction",
-            "Morita–Baylis–Hillman reaction",
-            "Morita-Baylis-Hillman reaction",
-            "Morita–Baylis–Hillman",
-            "MBH reaction"
-          ],
-          "repositories": [
-            {
-              "site": "Named Reactions Explorer",
-              "url": "https://say-my-name.net/reaction/baylis-hillman-reaction/"
-            }
-          ],
-          "source": {
-            "repository": "Named Reactions Explorer",
-            "citation": "Named Reactions Explorer, Baylis–Hillman Reaction (general equation, R¹ = Me, R² = H, Y = N, R′ = Me).",
-            "url": "https://say-my-name.net/reaction/baylis-hillman-reaction/",
-            "context": "General equation of the say-my-name.net page (R¹C(O)R² + methyl acrylate, R′₃Y with Y = N or P → R¹R²C(OH)–C(=CH₂)CO₂Me) with R² = H (allowed by the equation), R¹ = Me and the catalyst R′₃Y = trimethylamine (Y = N, R′ = Me): acetaldehyde + methyl acrylate → methyl 3-hydroxy-2-methylenebutanoate. The intermediates follow the page's mechanism image: conjugate addition of the amine to methyl acrylate (zwitterionic ammonium enolate); addition of the enolate carbon to the aldehyde C=O (ammonium alkoxide); proton transfer from the α-C to the alkoxide (ammonium enolate); elimination of the amine to the product. The page gives no conditions."
-          },
-          "verified": false,
-          "verificationNote": "Viewed: the Named Reactions Explorer page and its two SVG images (general equation and mechanism), downloaded and rendered to PNG (with Chromium; cairosvg was not usable in this run). Substitution R¹ = Me, R² = H, Y = N, R′ = Me chosen here. The Organic Chemistry Portal and TCI sites refused requests (HTTP 403) during this run, so their pages could not be checked or linked; no reference article was read. PubChem (connectivity layer of the InChIKey): methyl acrylate CID 7294, acetaldehyde CID 177, trimethylamine CID 1146 and methyl 3-hydroxy-2-methylidenebutanoate CID 5080248 matched. The comparison key merges the alkoxide and the enolate formed after the proton transfer (keto/enol relationship after neutralization), so both are listed as forms of the second intermediate. Structures a chemist should check: the zwitterionic ammonium enolate and the ammonium alkoxide / enolate.",
-          "substrate": {
-            "label": "methyl acrylate",
-            "smiles": "C=CC(=O)OC"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "reagents": [
-                {
-                  "text": "acetaldehyde",
-                  "smiles": "CC=O"
-                },
-                {
-                  "text": "NMe₃ (trimethylamine, catalytic)",
-                  "smiles": "CN(C)C"
-                }
-              ],
-              "conditions": "",
-              "intermediates": [
-                {
-                  "label": "Zwitterionic ammonium enolate: Michael-type addition of NMe₃ to the β-carbon of methyl acrylate",
-                  "forms": [
-                    "C[N+](C)(C)CC=C([O-])OC",
-                    "C[N+](C)(C)C[CH-]C(=O)OC"
-                  ],
-                  "hint": [
-                    5
-                  ]
-                },
-                {
-                  "label": "Aldol-type adduct: the enolate α-carbon has added to the aldehyde C=O (ammonium alkoxide); proton transfer from the α-C to the alkoxide gives the ammonium enolate (both drawings accepted)",
-                  "forms": [
-                    "C[N+](C)(C)CC(C(=O)OC)C(C)[O-]",
-                    "C[N+](C)(C)CC(=C([O-])OC)C(C)O",
-                    "C[N+](C)(C)C[C-](C(=O)OC)C(C)O"
-                  ],
-                  "hint": [
-                    1,
-                    4
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "methyl 3-hydroxy-2-methylenebutanoate",
-            "smiles": "C=C(C(=O)OC)C(C)O"
-          },
-          "byproducts": "none (NMe₃ is released)",
-          "mechanismRefs": [
-            "Mechanism: Named Reactions Explorer, Baylis–Hillman Reaction (mechanism image: addition of R′₃Y to the acrylate, addition of the enolate to the carbonyl, proton transfer, elimination of R′₃Y).",
-            "A. B. Baylis, M. E. D. Hillman. German Patent DE 2155113, 1972 (Chem. Abstr. 1972, 77, 34174q).",
-            "K. Morita, Z. Suzuki, H. Hirose. A tertiary phosphine-catalyzed reaction of acrylic compounds with aldehydes. Bull. Chem. Soc. Jpn. 1968, 41, 2815 (doi:10.1246/bcsj.41.2815).",
-            "D. Basavaiah, A. J. Rao, T. Satyanarayana. Recent advances in the Baylis–Hillman reaction and applications. Chem. Rev. 2003, 103, 811–892 (doi:10.1021/cr010043d)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 1
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "acetaldehyde",
-              "atom": 1
-            }
-          ],
-          "difficulty": {
-            "steps": 1,
-            "intermediates": 2,
-            "sigmaBondEvents": 3,
-            "score": 3.5
-          }
-        }
-      ]
-    },
-    {
       "date": "2026-11-10",
       "problems": [
         {
@@ -4259,6 +4151,121 @@
             "intermediates": 3,
             "sigmaBondEvents": 3,
             "score": 4.5
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "problems": [
+        {
+          "id": "smn-claisen-isoxazole-5-methylisoxazol-3-ol",
+          "reaction": "Claisen isoxazole synthesis",
+          "names": [
+            "Claisen isoxazole synthesis",
+            "Claisen isoxazole reaction",
+            "Claisen isoxazole",
+            "Claisen isoxazole formation",
+            "Claisen synthesis of isoxazoles"
+          ],
+          "repositories": [
+            {
+              "site": "Named Reactions Explorer",
+              "url": "https://say-my-name.net/reaction/claisen-isoxazole-synthesis/"
+            }
+          ],
+          "source": {
+            "repository": "Named Reactions Explorer",
+            "citation": "Named Reactions Explorer, Claisen Isoxazole Synthesis (general equation, R¹ = Me, R² = H, R′ = Me).",
+            "url": "https://say-my-name.net/reaction/claisen-isoxazole-synthesis/",
+            "context": "General equation of the say-my-name.net page (β-keto ester R¹C(=O)CH(R²)CO₂R′ + NH₂OH → 3-hydroxyisoxazole) with R¹ = Me (kept as Me so that the substrate is a β-keto ester rather than a formyl ester), R² = H and R′ = Me: methyl acetoacetate → 5-methylisoxazol-3-ol. The intermediates follow the page's mechanism image: attack of hydroxylamine nitrogen on the ester carbonyl with loss of methanol (β-keto hydroxamic acid), addition of the hydroxamic acid oxygen to the ketone carbonyl (5-hydroxyisoxazolidin-3-one), loss of water to the isoxazol-3(2H)-one, which tautomerizes to the 3-hydroxyisoxazole. The isoxazol-3(2H)-one is the amide/imidic acid tautomer of the product, so it is not listed as a separate intermediate. The page gives no conditions."
+          },
+          "verified": false,
+          "verificationNote": "Viewed: the Named Reactions Explorer page and its two SVG images (general equation and mechanism), downloaded and rendered to PNG. Substitution chosen here: R¹ = Me, R² = H, R′ = Me. The TCI index page and the Organic Chemistry Portal refused requests (HTTP 403) during this run, so their pages could not be checked or linked; the original paper and the review were identified via Crossref (metadata only, not read). PubChem (InChIKey connectivity layer) matched: methyl acetoacetate (CID 7757), hydroxylamine (CID 787), 5-methylisoxazol-3-ol / 5-methyl-1,2-oxazol-3-one (hymexazol, CID 24781). Structures a chemist should check: the β-keto hydroxamic acid and the 5-hydroxy-5-methylisoxazolidin-3-one, drawn as in the page's mechanism image. The example is the page's general equation with simple groups, not a reported procedure (in practice β-keto esters and hydroxylamine can also give isoxazol-5-ones; conditions control the regiochemistry).",
+          "substrate": {
+            "label": "methyl acetoacetate (CH₃COCH₂CO₂CH₃)",
+            "smiles": "CC(=O)CC(=O)OC"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "reagents": [
+                {
+                  "text": "hydroxylamine (NH₂OH)",
+                  "smiles": "NO"
+                }
+              ],
+              "conditions": "",
+              "intermediates": [
+                {
+                  "label": "β-Keto hydroxamic acid (N-hydroxy-3-oxobutanamide): hydroxylamine N added to the ester carbonyl and methanol lost (C–N formed, C–OMe broken); the N–OH oxygen then adds to the ketone carbonyl",
+                  "forms": [
+                    "CC(=O)CC(=O)NO"
+                  ],
+                  "hint": [
+                    1,
+                    7
+                  ]
+                },
+                {
+                  "label": "5-Hydroxy-5-methylisoxazolidin-3-one (cyclic hemiketal, new O–C bond closing the five-membered ring); water is then lost to form the C4=C5 double bond",
+                  "forms": [
+                    "CC1(O)CC(=O)NO1"
+                  ],
+                  "hint": [
+                    1,
+                    2
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "5-methylisoxazol-3-ol (hymexazol; in equilibrium with 5-methylisoxazol-3(2H)-one)",
+            "smiles": "Cc1cc(O)no1"
+          },
+          "byproducts": "CH₃OH, H₂O",
+          "mechanismRefs": [
+            "Mechanism: Named Reactions Explorer, Claisen Isoxazole Synthesis (mechanism image: hydroxamic acid formation, cyclization onto the ketone, dehydration, tautomerization to the 3-hydroxyisoxazole).",
+            "L. Claisen. Zur Kenntniss des Propargylaldehyds und des Phenylpropargylaldehyds. Ber. Dtsch. Chem. Ges. 1903, 36, 3664–3673. doi:10.1002/cber.190303603168",
+            "T. M. V. D. Pinho e Melo. Recent Advances on the Synthesis and Reactivity of Isoxazoles. Curr. Org. Chem. 2005, 9, 925–958. doi:10.2174/1385272054368420"
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 4
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 6
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "hydroxylamine (NH₂OH)",
+              "atom": 0
+            },
+            {
+              "transition": "step 1 int 2",
+              "mol": "substrate",
+              "atom": 1
+            },
+            {
+              "transition": "step 1 int 2",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "hydroxylamine (NH₂OH)",
+              "atom": 1
+            }
+          ],
+          "difficulty": {
+            "steps": 1,
+            "intermediates": 2,
+            "sigmaBondEvents": 4,
+            "score": 4
           }
         }
       ]
