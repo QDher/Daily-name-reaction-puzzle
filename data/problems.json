@@ -6,135 +6,6 @@
   },
   "sets": [
     {
-      "date": "2026-11-10",
-      "problems": [
-        {
-          "id": "smn-dakin-oxidation-hydroquinone",
-          "reaction": "Dakin oxidation",
-          "names": [
-            "Dakin oxidation",
-            "Dakin reaction",
-            "Dakin oxidation reaction",
-            "Dakin phenol synthesis",
-            "Dakin"
-          ],
-          "repositories": [
-            {
-              "site": "Named Reactions Explorer",
-              "url": "https://say-my-name.net/reaction/dakin-oxidation/"
-            },
-            {
-              "site": "Organic Chemistry Portal",
-              "url": "https://www.organic-chemistry.org/namedreactions/dakin-reaction.shtm"
-            }
-          ],
-          "source": {
-            "repository": "Named Reactions Explorer",
-            "citation": "Named Reactions Explorer, Dakin Oxidation (general equation, R = H).",
-            "url": "https://say-my-name.net/reaction/dakin-oxidation/",
-            "context": "General equation of the say-my-name.net page (4-hydroxyphenyl ketone or aldehyde 4-HOC₆H₄COR, R = C or H; 1) H₂O₂, NaOH, Δ; 2) H⁺ → hydroquinone) with R = H (allowed by the equation): 4-hydroxybenzaldehyde → hydroquinone. The intermediates follow the page's mechanism image: addition of HOO⁻ to the carbonyl (tetrahedral peroxide adduct), aryl migration from C to O with loss of HO⁻ (4-hydroxyphenyl formate), hydrolysis of the ester by HO⁻ to the phenoxide, protonation (H⁺) to the diol. The page gives no conditions beyond the reagents and heating."
-          },
-          "verified": false,
-          "verificationNote": "Viewed: the Named Reactions Explorer page and its two SVG images (general equation and mechanism), downloaded and rendered to PNG. Substitution R = H chosen here (the equation allows R = C or H). The Organic Chemistry Portal Dakin Reaction page was read (its mechanism section refers to the Baeyer–Villiger oxidation page); other Organic Chemistry Portal pages and all TCI pages refused requests (HTTP 403) during this run, so TCI could not be checked or linked; no reference article was read. PubChem (connectivity layer of the InChIKey): 4-hydroxybenzaldehyde CID 126, hydrogen peroxide CID 784 and hydroquinone CID 785 matched; the aryl formate intermediate (4-hydroxyphenyl formate, CID 13148437) also matched. Structures a chemist should check: the tetrahedral peroxide adduct (drawn as the alkoxide, as on the page; the neutral hydroxy hydroperoxide is accepted) and the 4-hydroxyphenyl formate. The tetrahedral intermediate of the ester hydrolysis is not drawn on the page and is not asked; the phenoxide drawn on the page is the same species as the product for the comparison key, so step 2 (acidic work-up) has no intermediate.",
-          "substrate": {
-            "label": "4-hydroxybenzaldehyde",
-            "smiles": "O=Cc1ccc(O)cc1"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "reagents": [
-                {
-                  "text": "H₂O₂",
-                  "smiles": "OO"
-                },
-                {
-                  "text": "NaOH"
-                }
-              ],
-              "conditions": "heat (Δ)",
-              "intermediates": [
-                {
-                  "label": "Tetrahedral peroxide adduct: HOO⁻ has added to the aldehyde C=O (hydroxy hydroperoxide / its alkoxide)",
-                  "forms": [
-                    "Oc1ccc(cc1)C([O-])OO",
-                    "Oc1ccc(cc1)C(O)OO"
-                  ],
-                  "hint": [
-                    4,
-                    7,
-                    9
-                  ]
-                },
-                {
-                  "label": "4-Hydroxyphenyl formate: the aryl group has migrated from C to the proximal peroxide O with loss of HO⁻ (the ester is then hydrolysed by HO⁻ to the phenoxide)",
-                  "forms": [
-                    "O=COc1ccc(O)cc1"
-                  ],
-                  "hint": [
-                    1,
-                    2
-                  ]
-                }
-              ]
-            },
-            {
-              "n": 2,
-              "reagents": [
-                {
-                  "text": "H⁺ (acidic work-up)"
-                }
-              ],
-              "conditions": "",
-              "intermediates": []
-            }
-          ],
-          "product": {
-            "label": "hydroquinone (benzene-1,4-diol)",
-            "smiles": "Oc1ccc(O)cc1"
-          },
-          "byproducts": "formate (HCO₂⁻, formic acid after acidification), H₂O",
-          "mechanismRefs": [
-            "Mechanism: Named Reactions Explorer, Dakin Oxidation (mechanism image: HOO⁻ addition to the carbonyl, aryl migration to O with loss of HO⁻ to the aryl ester, ester hydrolysis by HO⁻ to the phenoxide, protonation).",
-            "Organic Chemistry Portal, Dakin Reaction (the oxidation step is described as on its Baeyer–Villiger oxidation page).",
-            "H. D. Dakin. The oxidation of hydroxy derivatives of benzaldehyde, acetophenone and related substances. Am. Chem. J. 1909, 42, 477–498."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 1
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "H₂O₂",
-              "atom": 0
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "substrate",
-              "atom": 2
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "H₂O₂",
-              "atom": 1
-            }
-          ],
-          "difficulty": {
-            "steps": 2,
-            "intermediates": 2,
-            "sigmaBondEvents": 5,
-            "score": 6.5
-          }
-        }
-      ]
-    },
-    {
       "date": "2026-11-11",
       "problems": [
         {
@@ -4266,6 +4137,109 @@
             "intermediates": 2,
             "sigmaBondEvents": 4,
             "score": 4
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "problems": [
+        {
+          "id": "smn-curtius-rearrangement-methylamine",
+          "reaction": "Curtius rearrangement",
+          "names": [
+            "Curtius rearrangement",
+            "Curtius reaction",
+            "Curtius degradation",
+            "Curtius",
+            "Curtius rearrangement reaction"
+          ],
+          "repositories": [
+            {
+              "site": "Named Reactions Explorer",
+              "url": "https://say-my-name.net/reaction/curtius-rearrangement/"
+            }
+          ],
+          "source": {
+            "repository": "Named Reactions Explorer",
+            "citation": "Named Reactions Explorer, Curtius Rearrangement (general equation, route ① with H₂O, R = Me).",
+            "url": "https://say-my-name.net/reaction/curtius-rearrangement/",
+            "context": "General equation of the say-my-name.net page (acyl azide RC(=O)N₃, heat → isocyanate R–N=C=O, then ① H₂O → R–NH₂) with R = Me: acetyl azide → methylamine. The intermediates follow the page's mechanism image (route ①): concerted migration of R from carbon to nitrogen with loss of N₂ (isocyanate), addition of water to the isocyanate (N-methylcarbamic acid, drawn on the page as the carbamate), and loss of CO₂ to the amine. The page gives no conditions beyond heating (Δ) and water."
+          },
+          "verified": false,
+          "verificationNote": "Viewed: the Named Reactions Explorer page and its two SVG images (general equation and mechanism), downloaded and rendered to PNG. Substitution chosen here: R = Me (route ①, water). The TCI and Organic Chemistry Portal sites refused requests (HTTP 403) during this run, so their pages could not be checked or linked. The review (Ghosh et al. 2018) was identified via PubMed (metadata only, not read); the 1890 Curtius paper via Crossref (metadata only). PubChem (InChIKey connectivity layer) matched: acetyl azide (CID 12841679), water (CID 962), methylamine (CID 6329). Structures a chemist should check: methyl isocyanate and N-methylcarbamic acid, drawn as in the page's mechanism image. The example is the page's general equation with a simple group, not a reported procedure (acetyl azide is a hazardous, low-molecular-weight azide).",
+          "substrate": {
+            "label": "acetyl azide (CH₃CON₃)",
+            "smiles": "CC(=O)N=[N+]=[N-]"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "reagents": [],
+              "conditions": "heat (Δ)",
+              "intermediates": [
+                {
+                  "label": "Methyl isocyanate (CH₃–N=C=O): the methyl group migrates from carbon to nitrogen as N₂ leaves, in one concerted step (C–CH₃ broken, N–CH₃ formed, N–N broken); water then adds to the isocyanate carbon",
+                  "forms": [
+                    "CN=C=O"
+                  ],
+                  "hint": [
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "reagents": [
+                {
+                  "text": "water (H₂O)",
+                  "smiles": "O"
+                }
+              ],
+              "conditions": "",
+              "intermediates": [
+                {
+                  "label": "N-Methylcarbamic acid (carbamate on the page): water oxygen bonded to the isocyanate carbon (new C–O bond); the C–N bond then breaks with loss of CO₂",
+                  "forms": [
+                    "CNC(=O)O",
+                    "CNC(=O)[O-]"
+                  ],
+                  "hint": [
+                    1,
+                    2
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "methylamine (CH₃NH₂)",
+            "smiles": "CN"
+          },
+          "byproducts": "N₂, CO₂",
+          "mechanismRefs": [
+            "Mechanism: Named Reactions Explorer, Curtius Rearrangement (mechanism image: concerted rearrangement of the acyl azide to the isocyanate with loss of N₂; addition of water to the carbamic acid/carbamate; decarboxylation to the amine).",
+            "T. Curtius. Ueber Stickstoffwasserstoffsäure (Azoimid) N₃H. Ber. Dtsch. Chem. Ges. 1890, 23, 3023–3033. doi:10.1002/cber.189002302232",
+            "A. K. Ghosh, A. Sarkar, M. Brindisi. The Curtius rearrangement: mechanistic insight and recent applications in natural product syntheses. Org. Biomol. Chem. 2018, 16, 2006–2027. doi:10.1039/c8ob00138c"
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 1
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 3
+            }
+          ],
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 2,
+            "sigmaBondEvents": 5,
+            "score": 6.5
           }
         }
       ]

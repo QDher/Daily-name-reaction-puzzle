@@ -19,6 +19,14 @@
    },
    "examples": []
   },
+  "smn-claisen-isoxazole-5-methylisoxazol-3-ol": {
+   "rejected": 1,
+   "visitors": 1,
+   "categories": {
+    "fragment_difference": 1
+   },
+   "examples": []
+  },
   "smn-corey-gilman-ganem-methyl-benzoate": {
    "rejected": 1,
    "visitors": 1,
