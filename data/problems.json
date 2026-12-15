@@ -6,161 +6,6 @@
   },
   "sets": [
     {
-      "date": "2026-11-11",
-      "problems": [
-        {
-          "id": "smn-hell-volhard-zelinsky-bromoacetic-acid",
-          "reaction": "Hell–Volhard–Zelinsky reaction",
-          "names": [
-            "Hell–Volhard–Zelinsky reaction",
-            "Hell-Volhard-Zelinsky reaction",
-            "Hell–Volhard–Zelinsky bromination",
-            "Hell-Volhard-Zelinsky halogenation",
-            "Hell–Volhard–Zelinskii reaction",
-            "Hell-Volhard-Zelinskii reaction",
-            "HVZ reaction",
-            "HVZ bromination",
-            "HVZ",
-            "Hell–Volhard–Zelinsky",
-            "Hell-Volhard-Zelinsky"
-          ],
-          "repositories": [
-            {
-              "site": "Named Reactions Explorer",
-              "url": "https://say-my-name.net/reaction/hell-volhard-zelinsky-reaction/"
-            },
-            {
-              "site": "Organic Chemistry Portal",
-              "url": "https://www.organic-chemistry.org/namedreactions/hell-volhard-zelinsky-reaction.shtm"
-            }
-          ],
-          "source": {
-            "repository": "Named Reactions Explorer",
-            "citation": "Named Reactions Explorer, Hell−Volhard−Zelinsky Reaction (general equation, R = H).",
-            "url": "https://say-my-name.net/reaction/hell-volhard-zelinsky-reaction/",
-            "context": "General equation of the say-my-name.net page (carboxylic acid RCH₂CO₂H; 1) Br₂, PBr₃; 2) H₂O → α-bromo acid RCHBrCO₂H) with R = H (allowed by the equation): acetic acid → bromoacetic acid. The intermediates follow the page's mechanism image: O-acyl dibromophosphite (acid + PBr₃, − Br⁻), tetrahedral adduct of Br⁻ at the carbonyl, acyl bromide (expulsion of the phosphorus fragment), its enol, α-bromination of the enol by Br₂ to the α-bromo acyl bromide, and hydrolysis by H₂O (− HBr) to the α-bromo acid. The page gives no conditions beyond the reagents."
-          },
-          "verified": false,
-          "verificationNote": "Viewed: the Named Reactions Explorer page and its two SVG images (general equation and mechanism), downloaded and rendered to PNG. Substitution R = H chosen here (the equation allows any R on the CH₂). The Organic Chemistry Portal Hell-Volhard-Zelinsky Reaction page was read (mechanism text: acyl bromide from PBr₃, enol, α-bromination; catalytic cycle by bromide exchange with the acid); TCI pages refused requests (HTTP 403) during this run, so TCI could not be checked or linked; no reference article was read. PubChem (connectivity layer of the InChIKey): acetic acid CID 176, bromine CID 24408, phosphorus tribromide CID 24614, water CID 962 and bromoacetic acid CID 6227 matched; the intermediates acetyl bromide (CID 10482), bromoacetyl bromide (CID 61147) and 1-bromoethenol (CID 89734755) also matched; the acyl dibromophosphite and the tetrahedral adduct have no PubChem entry. Structures a chemist should check: the O-acetyl dibromophosphite and the tetrahedral bromide adduct (drawn as on the page, the alkoxide; the neutral form is accepted). The enol of acetyl bromide drawn on the page is the same species as acetyl bromide for the comparison key, so it is accepted as a form of that intermediate and not asked separately. The tetrahedral intermediate of the hydrolysis (step 2) is not drawn on the page and is not asked.",
-          "substrate": {
-            "label": "acetic acid",
-            "smiles": "CC(=O)O"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "reagents": [
-                {
-                  "text": "Br₂",
-                  "smiles": "BrBr"
-                },
-                {
-                  "text": "PBr₃",
-                  "smiles": "BrP(Br)Br"
-                }
-              ],
-              "conditions": "",
-              "intermediates": [
-                {
-                  "label": "O-Acetyl dibromophosphite: the carboxylic acid O has substituted one Br of PBr₃ (− Br⁻, − H⁺), activating the carbonyl",
-                  "forms": [
-                    "CC(=O)OP(Br)Br"
-                  ],
-                  "hint": [
-                    1
-                  ]
-                },
-                {
-                  "label": "Tetrahedral adduct: Br⁻ has added to the carbonyl C of the activated acyl derivative (alkoxide or its neutral form)",
-                  "forms": [
-                    "CC([O-])(Br)OP(Br)Br",
-                    "CC(O)(Br)OP(Br)Br"
-                  ],
-                  "hint": [
-                    1,
-                    4
-                  ]
-                },
-                {
-                  "label": "Acetyl bromide: the alkoxide has re-formed C=O and expelled the phosphorus fragment (OPBr₂⁻); its enol (1-bromoethenol) is the nucleophile toward Br₂",
-                  "forms": [
-                    "CC(=O)Br",
-                    "C=C(O)Br"
-                  ],
-                  "hint": [
-                    0
-                  ]
-                },
-                {
-                  "label": "Bromoacetyl bromide: the enol of the acyl bromide has attacked Br₂ at its α-carbon (− Br⁻, − H⁺)",
-                  "forms": [
-                    "BrCC(=O)Br"
-                  ],
-                  "hint": [
-                    2,
-                    4
-                  ]
-                }
-              ]
-            },
-            {
-              "n": 2,
-              "reagents": [
-                {
-                  "text": "H₂O",
-                  "smiles": "O"
-                }
-              ],
-              "conditions": "",
-              "intermediates": []
-            }
-          ],
-          "product": {
-            "label": "bromoacetic acid",
-            "smiles": "OC(=O)CBr"
-          },
-          "byproducts": "HBr, phosphorous acid / HOPBr₂-derived species",
-          "mechanismRefs": [
-            "Mechanism: Named Reactions Explorer, Hell−Volhard−Zelinsky Reaction (mechanism image: acid + PBr₃ → O-acyl dibromophosphite, Br⁻ addition to the carbonyl, acyl bromide, enol, α-bromination by Br₂, hydrolysis by H₂O − HBr).",
-            "Organic Chemistry Portal, Hell-Volhard-Zelinsky Reaction (acyl bromide formation, enolization, α-bromination; bromide exchange with the acid keeps PBr₃ catalytic).",
-            "C. Hell. Ueber eine neue Bromirungsmethode organischer Säuren. Ber. Dtsch. Chem. Ges. 1881, 14, 891–893.",
-            "J. Volhard. Ueber Darstellung α-bromirter Säuren. Liebigs Ann. Chem. 1887, 242, 141–163.",
-            "N. Zelinsky. Ueber eine bequeme Darstellungsweise von α-Brompropionsäureester. Ber. Dtsch. Chem. Ges. 1887, 20, 2026."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 3
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "substrate",
-              "atom": 1
-            },
-            {
-              "transition": "step 1 int 4",
-              "mol": "substrate",
-              "atom": 0
-            },
-            {
-              "transition": "product",
-              "mol": "reagent",
-              "step": 2,
-              "reagent": "H₂O",
-              "atom": 0
-            }
-          ],
-          "difficulty": {
-            "steps": 2,
-            "intermediates": 4,
-            "sigmaBondEvents": 7,
-            "score": 9.5
-          }
-        }
-      ]
-    },
-    {
       "date": "2026-11-12",
       "problems": [
         {
@@ -4240,6 +4085,119 @@
             "intermediates": 2,
             "sigmaBondEvents": 5,
             "score": 6.5
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "problems": [
+        {
+          "id": "smn-stephen-aldehyde-acetaldehyde",
+          "reaction": "Stephen aldehyde synthesis",
+          "names": [
+            "Stephen aldehyde synthesis",
+            "Stephen reaction",
+            "Stephen reduction",
+            "Stephen synthesis",
+            "Stephen aldehyde synthesis reaction",
+            "Stephen"
+          ],
+          "repositories": [
+            {
+              "site": "Named Reactions Explorer",
+              "url": "https://say-my-name.net/reaction/stephen-aldehyde-synthesis/"
+            }
+          ],
+          "source": {
+            "repository": "Named Reactions Explorer",
+            "citation": "Named Reactions Explorer, Stephen Aldehyde Synthesis (general equation, R = Me).",
+            "url": "https://say-my-name.net/reaction/stephen-aldehyde-synthesis/",
+            "context": "General equation of the say-my-name.net page (nitrile R–CN, 1) SnCl₂, HCl; 2) H₂O → aldehyde RCHO) with R = Me: acetonitrile → acetaldehyde (R = H would make the substrate hydrogen cyanide, so the simplest nitrile with a carbon group is used). The intermediates follow the page's mechanism image: protonation of the nitrile by HCl (nitrilium ion, same species as the nitrile for the comparison key and not listed), addition of chloride to the imidoyl chloride, reduction by Sn(II)/H⁺ to the aldimine (with loss of chloride), and hydrolysis of the aldimine by water with loss of NH₃. The page gives no conditions (no solvent, temperature or time)."
+          },
+          "verified": false,
+          "verificationNote": "Viewed: the Named Reactions Explorer page and its two SVG images (general equation and mechanism), downloaded and rendered to PNG. Substitution chosen here: R = Me. The Organic Chemistry Portal and TCI sites refused requests (HTTP 403) during this run, so their pages could not be checked or linked. Original paper (Stephen 1925) identified via Crossref (metadata only, not read). PubChem could not be used: PUG-REST answered 'ServerBusy' to every request during this run, so no structure was checked against PubChem (structures checked with RDKit only: acetonitrile C2H3N, acetaldehyde C2H4O). Structures a chemist should check: acetimidoyl chloride (CH₃C(Cl)=NH) and ethanimine (CH₃CH=NH), drawn as in the page's mechanism image (in practice the aldimine is formed as a tin chloride complex salt). The example is the page's general equation with a simple group, not a reported procedure (the reaction works best with aromatic nitriles).",
+          "substrate": {
+            "label": "acetonitrile (CH₃CN)",
+            "smiles": "CC#N"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "reagents": [
+                {
+                  "text": "tin(II) chloride (SnCl₂)"
+                },
+                {
+                  "text": "hydrogen chloride (HCl)",
+                  "smiles": "Cl"
+                }
+              ],
+              "conditions": "",
+              "intermediates": [
+                {
+                  "label": "Acetimidoyl chloride (CH₃C(Cl)=NH): the protonated nitrile (nitrilium ion) adds chloride at carbon (new C–Cl bond); Sn(II) then reduces it, replacing chlorine by hydrogen",
+                  "forms": [
+                    "CC(Cl)=N",
+                    "CC(Cl)=[NH2+]"
+                  ],
+                  "hint": [
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "label": "Ethanimine (CH₃CH=NH; aldimine, held as its iminium tin chloride salt): C–Cl broken and C–H formed by reduction with Sn(II) and acid; water then adds to the C=N carbon",
+                  "forms": [
+                    "CC=N",
+                    "CC=[NH2+]"
+                  ],
+                  "hint": [
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "reagents": [
+                {
+                  "text": "water (H₂O)",
+                  "smiles": "O"
+                }
+              ],
+              "conditions": "",
+              "intermediates": []
+            }
+          ],
+          "product": {
+            "label": "acetaldehyde (CH₃CHO)",
+            "smiles": "CC=O"
+          },
+          "byproducts": "SnCl₄, NH₃ (as NH₄Cl)",
+          "mechanismRefs": [
+            "Mechanism: Named Reactions Explorer, Stephen Aldehyde Synthesis (mechanism image: protonation of the nitrile by HCl, addition of chloride to the imidoyl chloride, reduction by Sn(II)/H⁺ to the aldimine, hydrolysis to the aldehyde with loss of NH₃).",
+            "H. Stephen. A new synthesis of aldehydes. J. Chem. Soc., Trans. 1925, 127, 1874–1877. doi:10.1039/CT9252701874"
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 1
+            },
+            {
+              "transition": "product",
+              "mol": "reagent",
+              "step": 2,
+              "reagent": "water (H₂O)",
+              "atom": 0
+            }
+          ],
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 2,
+            "sigmaBondEvents": 4,
+            "score": 6
           }
         }
       ]

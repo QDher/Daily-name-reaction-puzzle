@@ -35,6 +35,15 @@
    },
    "examples": []
   },
+  "smn-curtius-rearrangement-methylamine": {
+   "rejected": 3,
+   "visitors": 3,
+   "categories": {
+    "fragment_difference": 2,
+    "same_skeleton": 1
+   },
+   "examples": []
+  },
   "smn-demjanov-rearrangement-cyclopentanol": {
    "rejected": 8,
    "visitors": 10,
