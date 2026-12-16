@@ -6,134 +6,6 @@
   },
   "sets": [
     {
-      "date": "2026-11-12",
-      "problems": [
-        {
-          "id": "smn-favorskii-cyclohexanecarboxylic-acid",
-          "reaction": "Favorskii rearrangement",
-          "names": [
-            "Favorskii rearrangement",
-            "Favorskii reaction",
-            "Favorskii ring contraction",
-            "Favorsky rearrangement",
-            "Favorsky reaction",
-            "Favorskii",
-            "Favorsky",
-            "Faworski rearrangement"
-          ],
-          "repositories": [
-            {
-              "site": "Named Reactions Explorer",
-              "url": "https://say-my-name.net/reaction/favorskii-rearrangement/"
-            }
-          ],
-          "source": {
-            "repository": "Named Reactions Explorer",
-            "citation": "Named Reactions Explorer, Favorskii Rearrangement (general equation, X = Br, Nuc⁻ = HO⁻).",
-            "url": "https://say-my-name.net/reaction/favorskii-rearrangement/",
-            "context": "General equation of the say-my-name.net page (2-halocycloheptanone + Nuc⁻ (OH, OR, NR₂) → cyclohexanecarbonyl–Nuc, ring contraction) with X = Br (halide) and Nuc⁻ = HO⁻ (the simplest nucleophile listed): 2-bromocycloheptanone → cyclohexanecarboxylic acid. The intermediates follow the page's mechanism image: enol, intramolecular displacement of X⁻ to the bicyclic cyclopropanone, addition of Nuc⁻ to its carbonyl (tetrahedral alkoxide), ring opening to the ring-contracted carbanion and protonation (H⁺). The page gives no conditions; aqueous NaOH and an acidic work-up (to obtain the free acid from its carboxylate) are chosen here."
-          },
-          "verified": true,
-          "verifiedBy": {
-            "rule": "visitors",
-            "visitors": 3,
-            "date": "2026-12-06"
-          },
-          "verificationNote": "Viewed: the Named Reactions Explorer page and its two SVG images (general equation and mechanism), downloaded and rendered to PNG. Substitution chosen here: X = Br, Nuc⁻ = HO⁻ (aqueous NaOH), with an acidic work-up added to give the free acid; the page gives no conditions. TCI and Organic Chemistry Portal pages refused requests (HTTP 403) during this run, so they could not be checked or linked; no reference article was read. PubChem (connectivity layer of the InChIKey): 2-bromocycloheptanone CID 544279, cyclohexanecarboxylic acid CID 7413 and sodium hydroxide CID 14798 matched; the intermediate bicyclo[4.1.0]heptan-7-one is CID 73446562; the tetrahedral adduct has no PubChem entry. Structures a chemist should check: the bicyclic cyclopropanone and the tetrahedral adduct (alkoxide as drawn on the page; the neutral hydrate is accepted). The enol drawn first on the page is a tautomer of the substrate and the ring-opened carbanion is the product in another protonation state for the comparison key, so neither is asked.",
-          "substrate": {
-            "label": "2-bromocycloheptanone",
-            "smiles": "O=C1CCCCCC1Br"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "reagents": [
-                {
-                  "text": "NaOH",
-                  "smiles": "[Na+].[OH-]"
-                },
-                {
-                  "text": "H₂O"
-                }
-              ],
-              "conditions": "",
-              "intermediates": [
-                {
-                  "label": "Bicyclo[4.1.0]heptan-7-one (cyclopropanone): the enol(ate) α′-carbon has displaced Br⁻ intramolecularly at the α-carbon, closing a three-membered ring",
-                  "forms": [
-                    "O=C1C2CCCCC12"
-                  ],
-                  "hint": [
-                    1
-                  ]
-                },
-                {
-                  "label": "Tetrahedral adduct: HO⁻ has added to the strained cyclopropanone carbonyl (alkoxide or its neutral hydrate)",
-                  "forms": [
-                    "[O-]C1(O)C2CCCCC12",
-                    "OC1(O)C2CCCCC12"
-                  ],
-                  "hint": [
-                    1,
-                    8
-                  ]
-                }
-              ]
-            },
-            {
-              "n": 2,
-              "reagents": [
-                {
-                  "text": "H⁺ (acidic work-up)"
-                }
-              ],
-              "conditions": "",
-              "intermediates": []
-            }
-          ],
-          "product": {
-            "label": "cyclohexanecarboxylic acid",
-            "smiles": "OC(=O)C1CCCCC1"
-          },
-          "byproducts": "NaBr, H₂O",
-          "mechanismRefs": [
-            "Mechanism: Named Reactions Explorer, Favorskii Rearrangement (mechanism image: enol of the α-halo ketone, intramolecular displacement of X⁻ to a cyclopropanone, addition of Nuc⁻ to the carbonyl, ring opening to the more stable carbanion, protonation).",
-            "A. E. Favorskii. J. Russ. Phys. Chem. Soc. 1894, 26, 559; J. Prakt. Chem. 1913, 88, 641.",
-            "R. B. Loftfield. The Mechanism of the Favorskii Rearrangement of Alpha Halo Ketones. J. Am. Chem. Soc. 1951, 73, 4707–4714 (cyclopropanone intermediate, ¹⁴C labelling).",
-            "A. S. Kende. The Favorskii Rearrangement of Haloketones. Org. React. 1960, 11, 261–316."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 2
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 7
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 8
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "substrate",
-              "atom": 1
-            }
-          ],
-          "difficulty": {
-            "steps": 2,
-            "intermediates": 2,
-            "sigmaBondEvents": 4,
-            "score": 6
-          }
-        }
-      ]
-    },
-    {
       "date": "2026-11-13",
       "problems": [
         {
@@ -4198,6 +4070,145 @@
             "intermediates": 2,
             "sigmaBondEvents": 4,
             "score": 6
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "problems": [
+        {
+          "id": "smn-houben-hoesch-2-4-dihydroxyacetophenone",
+          "reaction": "Houben–Hoesch reaction",
+          "names": [
+            "Houben–Hoesch reaction",
+            "Houben-Hoesch reaction",
+            "Hoesch reaction",
+            "Houben–Hoesch synthesis",
+            "Houben-Hoesch synthesis",
+            "Hoesch synthesis",
+            "Houben–Hoesch acylation",
+            "Hoesch acylation",
+            "Houben-Hoesch",
+            "Hoesch"
+          ],
+          "repositories": [
+            {
+              "site": "Named Reactions Explorer",
+              "url": "https://say-my-name.net/reaction/houben-hoesch-reaction/"
+            }
+          ],
+          "source": {
+            "repository": "Named Reactions Explorer",
+            "citation": "Named Reactions Explorer, Houben–Hoesch Reaction (general equation, R = Me).",
+            "url": "https://say-my-name.net/reaction/houben-hoesch-reaction/",
+            "context": "General equation of the say-my-name.net page (resorcinol + nitrile R–CN, AlCl₃, then H₃O⁺ → 2,4-dihydroxyphenyl ketone) with R = Me: resorcinol + acetonitrile → 2′,4′-dihydroxyacetophenone (R = H would make the nitrile hydrogen cyanide, a different reaction, so the simplest nitrile with a carbon group is used). The intermediates follow the page's mechanism image: the nitrile–AlCl₃ complex (nitrilium) is attacked by the ring carbon para to one OH and ortho to the other, giving a σ-complex (drawn on the page as the cyclohexadienone with an sp³ C–H), which loses that proton to give the aryl ketimine; aqueous acid hydrolyses the ketimine to the ketone with loss of NH₄⁺. The page gives no conditions (no solvent, temperature or time)."
+          },
+          "verified": false,
+          "verificationNote": "Viewed: the Named Reactions Explorer page and its two SVG images (general equation and mechanism), downloaded and rendered to PNG. Substitution chosen here: R = Me. The Organic Chemistry Portal and TCI sites refused requests (HTTP 403) during this run, so their pages could not be checked or linked. Original papers (Hoesch 1915, Houben 1926) identified via Crossref (metadata only, not read). PubChem could not be used: PUG-REST answered 'ServerBusy' to the requests of this run, so no structure was checked against PubChem (structures checked with RDKit only: resorcinol C6H6O2, acetonitrile C2H3N, 2′,4′-dihydroxyacetophenone C8H8O3). The σ-complex is stored as its ring-carbocation resonance forms only: the page's neutral cyclohexadienone drawing and the O-protonated (oxocarbenium) forms are tautomers of the ketimine for the comparison key and would be counted as the ketimine. The hemiaminal of the hydrolysis step is not drawn on the page; it is added from the established mechanism of imine hydrolysis. Structures a chemist should check: the σ-complex forms, the ketimine (in practice obtained as its iminium chloride or AlCl₃ complex) and the hemiaminal. The example is the page's general equation with a simple group, not a reported procedure.",
+          "substrate": {
+            "label": "resorcinol (benzene-1,3-diol)",
+            "smiles": "Oc1cccc(O)c1"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "reagents": [
+                {
+                  "text": "acetonitrile (CH₃CN)",
+                  "smiles": "CC#N"
+                },
+                {
+                  "text": "aluminium chloride (AlCl₃)"
+                }
+              ],
+              "conditions": "",
+              "intermediates": [
+                {
+                  "label": "σ-Complex (arenium ion): the ring carbon para to one OH and ortho to the other attacks the carbon of the AlCl₃-activated nitrile (new C–C bond); loss of the ring C–H proton then restores the aromatic ring",
+                  "forms": [
+                    "CC(=N)C1C=C[C+](O)C=C1O",
+                    "CC(=N)C1C=CC(O)=C[C+]1O",
+                    "CC(=N)C1[CH+]C=C(O)C=C1O"
+                  ],
+                  "hint": [
+                    3,
+                    4,
+                    6
+                  ]
+                },
+                {
+                  "label": "Aryl ketimine (2,4-dihydroxyphenyl methyl ketimine, held as its iminium salt): rearomatised ring bearing C(=NH)CH₃; water then adds to the C=N carbon",
+                  "forms": [
+                    "CC(=N)c1ccc(O)cc1O",
+                    "CC(=[NH2+])c1ccc(O)cc1O"
+                  ],
+                  "hint": [
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "reagents": [
+                {
+                  "text": "aqueous acid (H₃O⁺)",
+                  "smiles": "O"
+                }
+              ],
+              "conditions": "",
+              "intermediates": [
+                {
+                  "label": "Hemiaminal (tetrahedral adduct): water has added to the iminium carbon (new C–O bond); the C–N bond then breaks with loss of NH₄⁺",
+                  "forms": [
+                    "CC(O)(N)c1ccc(O)cc1O",
+                    "CC(O)([NH3+])c1ccc(O)cc1O"
+                  ],
+                  "hint": [
+                    1,
+                    3
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "2′,4′-dihydroxyacetophenone",
+            "smiles": "CC(=O)c1ccc(O)cc1O"
+          },
+          "byproducts": "NH₄⁺ (ammonium salt), AlCl₃ residues",
+          "mechanismRefs": [
+            "Mechanism: Named Reactions Explorer, Houben–Hoesch Reaction (mechanism image: attack of resorcinol on the nitrile–AlCl₃ complex, σ-complex drawn as a cyclohexadienone, rearomatisation to the ketimine, hydrolysis by H₃O⁺ to the ketone with loss of NH₄⁺).",
+            "K. Hoesch. Eine neue Synthese aromatischer Ketone. I. Darstellung einiger Phenol-ketone. Ber. Dtsch. Chem. Ges. 1915, 48, 1122–1133. doi:10.1002/cber.191504801156",
+            "J. Houben. Über die Kern-Kondensation von Phenolen und Phenol-äthern mit Nitrilen zu Phenol- und Phenol-äther-Ketimiden und -Ketonen (I.). Ber. Dtsch. Chem. Ges. 1926, 59, 2878–2891. doi:10.1002/cber.19260591135"
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 4
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "acetonitrile (CH₃CN)",
+              "atom": 1
+            },
+            {
+              "transition": "step 2 int 1",
+              "mol": "reagent",
+              "step": 2,
+              "reagent": "aqueous acid (H₃O⁺)",
+              "atom": 0
+            }
+          ],
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 3,
+            "sigmaBondEvents": 3,
+            "score": 6.5
           }
         }
       ]
