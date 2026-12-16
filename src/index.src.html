@@ -185,6 +185,7 @@ button, input { font: inherit; }
 .slots { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 8px; }
 .slot { border-radius: 8px; min-height: 120px; display: grid; align-content: center; justify-items: center; gap: 4px; padding: 6px; text-align: center; font-size: 12px; }
 .slot.empty { border: 1.5px dashed var(--line); color: var(--muted); font-family: var(--font-mono); }
+.slot.empty .show-int { margin-top: 6px; font-size: 12px; padding: 3px 10px; }
 .slot.found { background: var(--paper); color: var(--paper-ink); border: 1.5px solid var(--warn); }
 .slot.prod.found { border-color: var(--ok); }
 .slot.given { background: var(--paper); color: var(--paper-ink); border: 1.5px dashed var(--paper-muted); }
@@ -1005,7 +1006,22 @@ function renderAbout() {
 
 // Intermediate descriptions (bonds formed or broken, species) point to the next steps: a found intermediate shows its
 // structure only, and the descriptions appear once nothing is left to find (product and all intermediates found, or answer shown).
-const allFound = () => state.solved && P.steps.every((st, si) => st.intermediates.every((_, k) => state.found.includes(si + '.' + k)));
+// Earlier intermediates (problems dated from SHOW_EARLIER_FROM): once an intermediate or the product is found, the
+// intermediates before it that are not found yet can be shown (free; listed in state.shown, never counted as found)
+const SHOW_EARLIER_FROM = '2026-12-17';
+const shownList = () => state.shown || [];
+const flatIds = () => P.steps.flatMap((st, si) => st.intermediates.map((_, k) => si + '.' + k));
+function canShowEarlier(id) {
+  if ((setDateOf(P) || '') < SHOW_EARLIER_FROM || state.found.includes(id) || shownList().includes(id)) return false;
+  if (state.solved) return true;
+  const ids = flatIds(), i = ids.indexOf(id);
+  return ids.slice(i + 1).some(x => state.found.includes(x));
+}
+function showEarlier(id) {
+  if (!canShowEarlier(id)) return;
+  state.shown = [...shownList(), id]; save(); renderSteps();
+}
+const allFound = () => state.solved && P.steps.every((st, si) => st.intermediates.every((_, k) => state.found.includes(si + '.' + k) || shownList().includes(si + '.' + k)));
 const lblOf = (it, k) => (state.revealed || allFound()) ? esc(it.label) : `intermediate ${k + 1}`;
 
 function renderSteps() {
@@ -1022,7 +1038,8 @@ function renderSteps() {
         html += `<div class="slot found">${svg(it.forms[0], 230, 135, shownIH ? ih.map((a, n) => ({ atom: a, n: n + 1 })) : [])}<span class="lbl">${lblOf(it, k)}${penBtn('int', id, 'Load this intermediate into the drawing box')}${ihBtn}</span>${shownIH ? '<span class="hint">highlighted atoms: a bond is made or broken next</span>' : ''}</div>`;
       }
       else if (state.revealed) html += `<div class="slot given">${svg(it.forms[0], 230, 135)}<span class="lbl">${esc(it.label)}</span></div>`;
-      else html += `<div class="slot empty">intermediate ${k + 1}</div>`;
+      else if (shownList().includes(id)) html += `<div class="slot given">${svg(it.forms[0], 230, 135)}<span class="lbl">${lblOf(it, k)} (shown)${penBtn('int', id, 'Load this intermediate into the drawing box')}</span></div>`;
+      else html += `<div class="slot empty">intermediate ${k + 1}${canShowEarlier(id) ? `<button class="btn show-int" type="button" data-show="${id}">Show</button>` : ''}</div>`;
     });
     html += '</div></div>';
   });
@@ -1032,7 +1049,7 @@ function renderSteps() {
              : `<div class="slot empty">product</div>`) + '</div></div>';
   $('steps').innerHTML = html;
   const n = state.found.length + (state.solved ? 1 : 0), tot = ctx.total + 1;
-  $('progressText').textContent = `${state.found.length} / ${ctx.total} intermediates · product ${state.solved ? 'found' : state.revealed ? 'shown' : 'open'}`;
+  $('progressText').textContent = `${state.found.length} / ${ctx.total} intermediates${shownList().length ? ` (${shownList().length} shown)` : ''} · product ${state.solved ? 'found' : state.revealed ? 'shown' : 'open'}`;
   $('meterBar').style.width = (100 * n / tot) + '%';
 }
 
@@ -1077,7 +1094,7 @@ async function check() {
     const st = P.steps[hit.si], it = st.intermediates[hit.k], id = hit.si + '.' + hit.k;
     const where = `step ${st.n} (${reagentTexts(st).join(', ')}), intermediate ${hit.k + 1} of ${st.intermediates.length}`;
     if (state.found.includes(id)) { say('warn', 'Intermediate', `Already found: ${where}.`); return; }
-    state.found.push(id); save(); renderSteps(); renderGoals();
+    state.found.push(id); state.shown = shownList().filter(x => x !== id); save(); renderSteps(); renderGoals();
     say('warn', 'Intermediate · step ' + st.n, `Correct intermediate: ${where}.`);
     return;
   }
@@ -1109,7 +1126,7 @@ async function main() {
   $('nameToggle').onclick = () => { state.nameOpen = !state.nameOpen; save(); renderName(); if (state.nameOpen && !nameShown()) $('nameInput').focus(); };
   $('clearBtn').onclick = () => editor.clearAll();
   $('loadSubBtn').onclick = () => editor.setSmiles(P.substrate.smiles);
-  document.addEventListener('click', e => { const b = e.target.closest('button.pen'); if (b) (b.dataset.load === 'ihint' ? showIHint(b.dataset.ref) : loadInto(b.dataset.load, b.dataset.ref)); });
+  document.addEventListener('click', e => { const sh = e.target.closest('button.show-int'); if (sh) { showEarlier(sh.dataset.show); return; } const b = e.target.closest('button.pen'); if (b) (b.dataset.load === 'ihint' ? showIHint(b.dataset.ref) : loadInto(b.dataset.load, b.dataset.ref)); });
   $('revealBtn').onclick = () => { $('confirmBox').hidden = false; };
   $('confirmNo').onclick = () => { $('confirmBox').hidden = true; };
   $('confirmYes').onclick = () => { $('confirmBox').hidden = true; state.revealed = true; if (!state.solved) finishProblem(true); save(); renderAll(); updateAttempts(); };
