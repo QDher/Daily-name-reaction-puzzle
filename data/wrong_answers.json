@@ -70,22 +70,6 @@
     }
    ]
   },
-  "smn-favorskii-cyclohexanecarboxylic-acid": {
-   "rejected": 3,
-   "visitors": 4,
-   "categories": {
-    "fragment_difference": 4
-   },
-   "examples": [
-    {
-     "smiles": "O=C1CCCCCC1O",
-     "visitors": 2,
-     "category": "fragment_difference (+H2O)",
-     "nearest": "step 1 intermediate 1",
-     "similarity": 0.52
-    }
-   ]
-  },
   "smn-gewald-methyl-2-aminothiophene-3-carboxylate": {
    "rejected": 1,
    "visitors": 1,

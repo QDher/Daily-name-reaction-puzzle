@@ -4091,6 +4091,133 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "problems": [
+        {
+          "id": "smn-friedlander-quinoline",
+          "reaction": "Friedländer quinoline synthesis",
+          "names": [
+            "Friedländer quinoline synthesis",
+            "Friedländer synthesis",
+            "Friedlander quinoline synthesis",
+            "Friedlander synthesis",
+            "Friedländer reaction",
+            "Friedlander reaction",
+            "Friedländer quinoline reaction",
+            "Friedländer annulation",
+            "Friedländer"
+          ],
+          "repositories": [
+            {
+              "site": "Named Reactions Explorer",
+              "url": "https://say-my-name.net/reaction/friedlander-quinoline-synthesis/"
+            }
+          ],
+          "source": {
+            "repository": "Named Reactions Explorer",
+            "citation": "Named Reactions Explorer, Friedländer Quinoline Synthesis (general equation, R = R′ = H).",
+            "url": "https://say-my-name.net/reaction/friedlander-quinoline-synthesis/",
+            "context": "General equation of the say-my-name.net page (2-aminobenzaldehyde + carbonyl compound RCH₂C(O)R′, H⁺ → 3-R-2-R′-quinoline; the page allows R′ = C or H) with R = R′ = H: 2-aminobenzaldehyde + acetaldehyde → quinoline. The intermediates follow the page's mechanism image: addition of the enol of the carbonyl partner to the aldehyde carbon (aldol adduct), loss of water to the α,β-unsaturated aldehyde, addition of the amine nitrogen to the carbonyl carbon (cyclic hemiaminal, 1,2-dihydroquinolin-2-ol) and loss of water to the quinoline. The page gives only H⁺ and names no particular acid, solvent or temperature."
+          },
+          "verified": false,
+          "verificationNote": "Viewed: the Named Reactions Explorer page and its two SVG images (general equation and mechanism), downloaded and rendered to PNG. Substitution chosen here: R = R′ = H (the page allows R′ = H). The TCI and Organic Chemistry Portal pages refused requests (HTTP 403) during this run, so their pages could not be checked or linked; no reference article was read (the Friedländer 1882 paper and the Muchowski–Maddox 2004 mechanistic study were identified through Crossref metadata only). PubChem (InChIKey connectivity layer) matched: 2-aminobenzaldehyde (CID 68255), acetaldehyde (CID 177), quinoline (CID 7047). Structures a chemist should check: the aldol adduct 3-(2-aminophenyl)-3-hydroxypropanal, the unsaturated aldehyde 3-(2-aminophenyl)prop-2-enal (drawn without E/Z; cyclisation needs the Z isomer) and the cyclic hemiaminal 1,2-dihydroquinolin-2-ol. The example is the page's general equation, not a reported procedure; the page also does not discuss the alternative order (imine formation first), which the 2004 study addresses.",
+          "substrate": {
+            "label": "2-aminobenzaldehyde",
+            "smiles": "Nc1ccccc1C=O"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "reagents": [
+                {
+                  "text": "acetaldehyde (CH₃CHO)",
+                  "smiles": "CC=O"
+                },
+                {
+                  "text": "acid (H⁺)"
+                }
+              ],
+              "conditions": "",
+              "intermediates": [
+                {
+                  "label": "3-(2-Aminophenyl)-3-hydroxypropanal (aldol adduct): the enol of acetaldehyde added to the aldehyde carbon of the substrate (new C–C bond); loss of water comes next",
+                  "forms": [
+                    "NC1=CC=CC=C1C(O)CC=O"
+                  ],
+                  "hint": [
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "label": "3-(2-Aminophenyl)prop-2-enal (α,β-unsaturated aldehyde, C=C formed by loss of water); as the Z isomer, its amine nitrogen then adds to the aldehyde carbon",
+                  "forms": [
+                    "NC1=CC=CC=C1C=CC=O"
+                  ],
+                  "hint": [
+                    0,
+                    9
+                  ]
+                },
+                {
+                  "label": "1,2-Dihydroquinolin-2-ol (cyclic hemiaminal, new N–C bond closing the ring); loss of water (C–O bond broken) gives the aromatic quinoline",
+                  "forms": [
+                    "OC1NC2=CC=CC=C2C=C1"
+                  ],
+                  "hint": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "quinoline",
+            "smiles": "c1ccc2ncccc2c1"
+          },
+          "byproducts": "2 H₂O",
+          "mechanismRefs": [
+            "Mechanism: Named Reactions Explorer, Friedländer Quinoline Synthesis (mechanism image: aldol addition of the enol to the aldehyde, dehydration to the unsaturated carbonyl, addition of the amine to the carbonyl, dehydration).",
+            "P. Friedländer. Ueber o-Amidobenzaldehyd. Ber. Dtsch. Chem. Ges. 1882, 15, 2572–2575. doi:10.1002/cber.188201502219",
+            "J. M. Muchowski, M. L. Maddox. Concerning the mechanism of the Friedländer quinoline synthesis. Can. J. Chem. 2004, 82, 461–478. doi:10.1139/v03-211"
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 7
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "acetaldehyde (CH₃CHO)",
+              "atom": 0
+            },
+            {
+              "transition": "step 1 int 3",
+              "mol": "substrate",
+              "atom": 0
+            },
+            {
+              "transition": "step 1 int 3",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "acetaldehyde (CH₃CHO)",
+              "atom": 1
+            }
+          ],
+          "difficulty": {
+            "steps": 1,
+            "intermediates": 3,
+            "sigmaBondEvents": 4,
+            "score": 5
+          }
+        }
+      ]
     }
   ]
 }
