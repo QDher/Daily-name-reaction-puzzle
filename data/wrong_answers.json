@@ -70,6 +70,14 @@
     }
    ]
   },
+  "smn-friedlander-quinoline": {
+   "rejected": 2,
+   "visitors": 2,
+   "categories": {
+    "fragment_difference": 2
+   },
+   "examples": []
+  },
   "smn-gewald-methyl-2-aminothiophene-3-carboxylate": {
    "rejected": 1,
    "visitors": 1,
