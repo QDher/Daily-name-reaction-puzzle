@@ -135,15 +135,6 @@
    },
    "examples": []
   },
-  "smn-pictet-spengler-6-methoxy-tetrahydroisoquinoline": {
-   "rejected": 4,
-   "visitors": 4,
-   "categories": {
-    "same_skeleton": 1,
-    "fragment_difference": 3
-   },
-   "examples": []
-  },
   "smn-stephen-aldehyde-acetaldehyde": {
    "rejected": 11,
    "visitors": 13,
