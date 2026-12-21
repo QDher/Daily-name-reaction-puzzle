@@ -2208,6 +2208,48 @@
    "heavyAtomChange": 1,
    "ringChange": 0,
    "verified": false
+  },
+  {
+   "id": "smn-gould-jacobs-ethyl-4-quinolone-3-carboxylate",
+   "date": "2026-12-21",
+   "level": null,
+   "textbookLevel": null,
+   "reaction": "Gould–Jacobs reaction",
+   "source": "Named Reactions Explorer",
+   "sourceYear": null,
+   "steps": 1,
+   "intermediates": 3,
+   "forms": 5,
+   "stepLevels": [
+    null
+   ],
+   "reagents": 1,
+   "reagentsWithSmiles": 1,
+   "uncommonReagents": 0,
+   "hints": 5,
+   "difficultyScore": 5,
+   "sigmaBondEvents": 4,
+   "substrate": {
+    "heavyAtoms": 7,
+    "rings": 1,
+    "aromaticRings": 1,
+    "heteroatoms": 1,
+    "stereocentres": 0,
+    "fsp3": 0,
+    "mw": 93.1
+   },
+   "product": {
+    "heavyAtoms": 16,
+    "rings": 2,
+    "aromaticRings": 2,
+    "heteroatoms": 4,
+    "stereocentres": 0,
+    "fsp3": 0.17,
+    "mw": 217.1
+   },
+   "heavyAtomChange": 9,
+   "ringChange": 1,
+   "verified": false
   }
  ]
 }
