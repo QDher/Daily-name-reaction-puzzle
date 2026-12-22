@@ -6,114 +6,6 @@
   },
   "sets": [
     {
-      "date": "2026-11-18",
-      "problems": [
-        {
-          "id": "smn-benzoin-condensation-benzoin",
-          "reaction": "Benzoin condensation",
-          "names": [
-            "Benzoin condensation",
-            "Benzoin reaction",
-            "Benzoin addition",
-            "Benzoin synthesis",
-            "Benzoin condensation reaction",
-            "Benzoin coupling",
-            "Lapworth benzoin condensation"
-          ],
-          "repositories": [
-            {
-              "site": "Named Reactions Explorer",
-              "url": "https://say-my-name.net/reaction/benzoin-condensation/"
-            }
-          ],
-          "source": {
-            "repository": "Named Reactions Explorer",
-            "citation": "Named Reactions Explorer, Benzoin Condensation (general equation, Ar = Ph).",
-            "url": "https://say-my-name.net/reaction/benzoin-condensation/",
-            "context": "General equation of the say-my-name.net page (2 ArCHO, KCN → ArC(O)CH(OH)Ar) with Ar = Ph (the simplest aryl group): benzaldehyde (two molecules) + KCN → benzoin (2-hydroxy-1,2-diphenylethan-1-one). The second benzaldehyde molecule is listed as a reagent so that both aryl units are drawn. The intermediates follow the page's mechanism image: addition of cyanide to the carbonyl carbon (cyanohydrin alkoxide), proton transfer to the alpha-hydroxy carbanion, addition of this carbanion to the carbonyl carbon of a second benzaldehyde (alkoxide adduct), proton transfer, and loss of cyanide to give the ketone. Species that differ only by the position of the O–H proton (alkoxide/carbanion; the two adduct alkoxides) are the same species for the page's comparison and are listed as forms of one intermediate. The page gives no conditions."
-          },
-          "verified": false,
-          "verificationNote": "Viewed: the Named Reactions Explorer page and its two SVG images (general equation and mechanism), downloaded and rendered to PNG. Substitution Ar = Ph chosen here (see source.context); the page gives no amounts, solvents, temperatures or times, so conditions are left empty. The TCI and Organic Chemistry Portal sites refused all requests (HTTP 403) during this run, so whether they have a page for this reaction could not be checked or linked. References checked by Crossref metadata only (titles, volumes, pages); not read in full. PubChem (connectivity layer of the InChIKey): benzaldehyde CID 240, potassium cyanide CID 9032 and benzoin CID 8400 matched. Structures a chemist should check: the cyanohydrin anion of benzaldehyde (alkoxide and C-carbanion forms) and the adduct 3-hydroxy-2-hydroxy-2,3-diphenylpropanenitrile alkoxide (2-cyano-1,2-diphenylethane-1,2-diolate).",
-          "substrate": {
-            "label": "benzaldehyde",
-            "smiles": "O=Cc1ccccc1"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "reagents": [
-                {
-                  "text": "KCN (potassium cyanide, catalytic)",
-                  "smiles": "[K+].[C-]#N"
-                },
-                {
-                  "text": "benzaldehyde (second molecule)",
-                  "smiles": "O=Cc1ccccc1"
-                }
-              ],
-              "conditions": "",
-              "intermediates": [
-                {
-                  "label": "Cyanohydrin anion of benzaldehyde (mandelonitrile alkoxide), formed by addition of cyanide to the carbonyl carbon; proton transfer from C to O gives the alpha-hydroxy carbanion stabilised by the nitrile",
-                  "forms": [
-                    "[O-]C(C#N)c1ccccc1",
-                    "O[C-](C#N)c1ccccc1",
-                    "OC(=C=[N-])c1ccccc1",
-                    "OC(C#N)c1ccccc1"
-                  ],
-                  "hint": [
-                    1
-                  ]
-                },
-                {
-                  "label": "Alkoxide adduct (2-cyano-1,2-diphenylethane-1,2-diolate), formed by addition of the carbanion to the carbonyl carbon of the second benzaldehyde (new C–C bond); proton transfer moves the negative charge to the cyanohydrin oxygen before cyanide is released",
-                  "forms": [
-                    "N#CC(O)(c1ccccc1)C([O-])c1ccccc1",
-                    "N#CC([O-])(c1ccccc1)C(O)c1ccccc1",
-                    "N#CC(O)(c1ccccc1)C(O)c1ccccc1"
-                  ],
-                  "hint": [
-                    1,
-                    2
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "benzoin (2-hydroxy-1,2-diphenylethan-1-one)",
-            "smiles": "O=C(c1ccccc1)C(O)c1ccccc1"
-          },
-          "byproducts": "none (CN⁻ is released and acts again)",
-          "mechanismRefs": [
-            "Mechanism: Named Reactions Explorer, Benzoin Condensation (mechanism image: addition of cyanide to the aldehyde; proton transfer to the alpha-hydroxy carbanion; addition to a second aldehyde; proton transfer; loss of cyanide to benzoin).",
-            "F. Wöhler, J. Liebig. Untersuchungen über das Radikal der Benzoesäure. Ann. Pharm. 1832, 3, 249–282 (doi:10.1002/jlac.18320030302).",
-            "A. Lapworth. XCVI.—Reactions involving the addition of hydrogen cyanide to carbon compounds. J. Chem. Soc., Trans. 1903, 83, 995–1005 (doi:10.1039/CT9038300995)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 1
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "benzaldehyde (second molecule)",
-              "atom": 1
-            }
-          ],
-          "difficulty": {
-            "steps": 1,
-            "intermediates": 2,
-            "sigmaBondEvents": 3,
-            "score": 3.5
-          }
-        }
-      ]
-    },
-    {
       "date": "2026-11-19",
       "problems": [
         {
@@ -4241,6 +4133,127 @@
             "intermediates": 3,
             "sigmaBondEvents": 4,
             "score": 5
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "problems": [
+        {
+          "id": "smn-barton-mccombie-propane",
+          "reaction": "Barton–McCombie reaction",
+          "names": [
+            "Barton–McCombie reaction",
+            "Barton-McCombie reaction",
+            "Barton–McCombie",
+            "Barton-McCombie",
+            "Barton–McCombie deoxygenation",
+            "Barton-McCombie deoxygenation",
+            "Barton–McCombie radical deoxygenation",
+            "Barton deoxygenation"
+          ],
+          "repositories": [
+            {
+              "site": "Named Reactions Explorer",
+              "url": "https://say-my-name.net/reaction/barton-mccombie-reaction/"
+            }
+          ],
+          "source": {
+            "repository": "Named Reactions Explorer",
+            "citation": "Named Reactions Explorer, Barton−McCombie Reaction (general equation, R = 2-propyl, R′ = Me).",
+            "url": "https://say-my-name.net/reaction/barton-mccombie-reaction/",
+            "context": "General equation of the say-my-name.net page (R–OH, 1) Cl–C(=S)–OR′, base; 2) Bu₃SnH, AIBN, Δ → R–H) with R = 2-propyl (the simplest secondary alkyl group: the method was introduced for secondary alcohols, H would make the substrate water and a methyl radical forms poorly) and R′ = Me (O-methyl chlorothioformate): 2-propanol → propane. The intermediates follow the page's mechanism image: acylation of the alcohol to the O,O-dialkyl thiocarbonate, addition of the tributylstannyl radical to the thiocarbonyl sulfur giving the carbon-centred radical, β-scission of the C–O bond to the alkyl radical and S-stannyl carbonate, and hydrogen transfer from Bu₃SnH to the alkyl radical (regenerating Bu₃Sn•). The page gives no solvent or temperature other than Δ in step 2."
+          },
+          "verified": false,
+          "verificationNote": "Viewed: the Named Reactions Explorer page and its two SVG images (general equation and mechanism), downloaded and rendered to PNG. Substitution chosen here: R = 2-propyl, R′ = Me. The TCI and Organic Chemistry Portal sites refused requests (HTTP 403) during this run, so whether they have a page for this reaction could not be checked. The original paper (Barton and McCombie 1975) was identified through Crossref metadata only, not read. PubChem could not be checked: every PUG-REST request returned 'ServerBusy' during this run. Structures a chemist should check: O-isopropyl O-methyl thiocarbonate, the tributylstannylthio-substituted (isopropoxy)(methoxy)methyl radical and the 2-propyl radical (drawn as on the page). The example is the page's general equation, not a reported procedure.",
+          "substrate": {
+            "label": "2-propanol (isopropyl alcohol)",
+            "smiles": "CC(C)O"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "reagents": [
+                {
+                  "text": "O-methyl chlorothioformate (MeO–C(=S)–Cl)",
+                  "smiles": "COC(=S)Cl"
+                },
+                {
+                  "text": "base"
+                }
+              ],
+              "conditions": "",
+              "intermediates": [
+                {
+                  "label": "O-Isopropyl O-methyl thiocarbonate, from substitution of chloride by the alcohol oxygen (new O–C bond, C–Cl bond broken); the tributylstannyl radical adds to the thiocarbonyl sulfur (new S–Sn bond)",
+                  "forms": [
+                    "CC(C)OC(=S)OC"
+                  ],
+                  "hint": [
+                    5
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "reagents": [
+                {
+                  "text": "tributyltin hydride (Bu₃SnH)",
+                  "smiles": "CCCC[SnH](CCCC)CCCC"
+                },
+                {
+                  "text": "2,2′-azobis(2-methylpropionitrile) (AIBN)"
+                }
+              ],
+              "conditions": "heat (Δ)",
+              "intermediates": [
+                {
+                  "label": "Carbon-centred radical after addition of Bu₃Sn• to sulfur; β-scission of a C–O bond releases the 2-propyl radical and S-tributylstannyl O-methyl thiocarbonate (C=O formed)",
+                  "forms": [
+                    "CC(C)O[C](OC)S[Sn](CCCC)(CCCC)CCCC"
+                  ],
+                  "hint": [
+                    1,
+                    3
+                  ]
+                },
+                {
+                  "label": "2-Propyl radical; it abstracts a hydrogen atom from Bu₃SnH (new C–H bond), regenerating Bu₃Sn•",
+                  "forms": [
+                    "C[CH]C"
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "propane",
+            "smiles": "CCC"
+          },
+          "byproducts": "HCl (as the salt of the base), S-tributylstannyl O-methyl thiocarbonate (MeO–C(=O)–S–SnBu₃)",
+          "mechanismRefs": [
+            "Mechanism: Named Reactions Explorer, Barton−McCombie Reaction (mechanism image: acylation of the alcohol with the chlorothioformate, addition of Bu₃Sn• to the thiocarbonyl sulfur, β-scission to the alkyl radical, hydrogen transfer from Bu₃SnH).",
+            "D. H. R. Barton, S. W. McCombie. A new method for the deoxygenation of secondary alcohols. J. Chem. Soc., Perkin Trans. 1 1975, 1574–1585. doi:10.1039/P19750001574"
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 3
+            },
+            {
+              "transition": "step 2 int 2",
+              "mol": "substrate",
+              "atom": 1
+            }
+          ],
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 3,
+            "sigmaBondEvents": 4,
+            "score": 7
           }
         }
       ]
