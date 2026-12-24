@@ -771,6 +771,26 @@
         "removed": [],
         "judged": 0
       }
+    },
+    {
+      "date": "2026-12-23",
+      "targetDate": "2026-12-24",
+      "store": "ok",
+      "results": 41,
+      "ratings": 17,
+      "remarks": 4,
+      "newObservations": [],
+      "updated": [],
+      "newProposals": [],
+      "tierA": {
+        "applied": [],
+        "skipped": 0
+      },
+      "verified": {
+        "added": [],
+        "removed": [],
+        "judged": 0
+      }
     }
   ]
 }
