@@ -6,164 +6,6 @@
   },
   "sets": [
     {
-      "date": "2026-11-21",
-      "problems": [
-        {
-          "id": "smn-woodward-cis-dihydroxylation-ethane-1-2-diol",
-          "reaction": "Woodward cis-dihydroxylation",
-          "names": [
-            "Woodward cis-dihydroxylation",
-            "Woodward cis dihydroxylation",
-            "Woodward cis-hydroxylation",
-            "Woodward cis hydroxylation",
-            "Woodward dihydroxylation",
-            "Woodward hydroxylation",
-            "Woodward cis-dihydroxylation reaction",
-            "Woodward dihydroxylation reaction",
-            "Woodward hydroxylation reaction",
-            "Woodward reaction"
-          ],
-          "repositories": [
-            {
-              "site": "Named Reactions Explorer",
-              "url": "https://say-my-name.net/reaction/woodward-cis-dihydroxylation/"
-            }
-          ],
-          "source": {
-            "repository": "Named Reactions Explorer",
-            "citation": "Named Reactions Explorer, Woodward Cis-Dihydroxylation (general equation, R = R′ = H; 1) I₂, AgOAc; 2) H₃O⁺).",
-            "url": "https://say-my-name.net/reaction/woodward-cis-dihydroxylation/",
-            "context": "General equation of the say-my-name.net page (cis-alkene RCH=CHR′; 1) I₂, AgOAc; 2) H₃O⁺ → cis-1,2-diol) with R = R′ = H, the simplest groups the equation allows: ethene → ethane-1,2-diol (the cis relationship of the two OH groups is not visible without substituents; stereochemistry is not asked). The intermediates follow the page's mechanism image: iodonium ion, trans-opening by acetate (2-iodoethyl acetate), neighbouring-group displacement of iodide (1,3-dioxolan-2-ylium ion), addition of water (2-hydroxy-2-methyl-1,3-dioxolane), ring opening to the hydroxy acetate, and acid hydrolysis of the ester. The page shows water adding after the dioxolanylium ion and gives no solvent or temperature; here water is introduced with the aqueous acid of step 2 (the original procedure uses wet acetic acid in one operation)."
-          },
-          "verified": false,
-          "verificationNote": "Viewed: the Named Reactions Explorer page and its two SVG images (general equation and mechanism), downloaded and rendered to PNG. Substitution chosen here: R = R′ = H; reagents as written on the page (I₂, AgOAc; then H₃O⁺, given here as water/dilute acid); the page gives no conditions. TCI and the Organic Chemistry Portal refused requests (HTTP 403), so whether they have a page for this reaction could not be checked. No reference article was read (titles, authors and DOIs in mechanismRefs checked on Crossref only). PubChem (by name): substrate ethene CID 6325, iodine CID 807, silver acetate CID 11246, water CID 962 and product ethane-1,2-diol CID 174 all matched (InChIKey connectivity layer). Structures a chemist should check: the iodiranium (iodonium) ion, 2-iodoethyl acetate, the 2-methyl-1,3-dioxolan-2-ylium ion, 2-hydroxy-2-methyl-1,3-dioxolane and 2-hydroxyethyl acetate; and whether placing the water addition in step 2 (aqueous acid) rather than in step 1 (wet acetic acid of the original procedure) is acceptable.",
-          "substrate": {
-            "label": "ethene (ethylene)",
-            "smiles": "C=C"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "reagents": [
-                {
-                  "text": "I₂ (iodine)",
-                  "smiles": "II"
-                },
-                {
-                  "text": "AgOAc (silver acetate)",
-                  "smiles": "CC(=O)[O-].[Ag+]"
-                }
-              ],
-              "conditions": "",
-              "intermediates": [
-                {
-                  "label": "Iodonium (iodiranium) ion: iodine has added to both carbons of the C=C bond (iodide released)",
-                  "forms": [
-                    "C1C[I+]1"
-                  ],
-                  "hint": [
-                    1,
-                    2
-                  ]
-                },
-                {
-                  "label": "2-Iodoethyl acetate: acetate has opened the iodonium ion from the face opposite to iodine (anti addition; AgI precipitates later)",
-                  "forms": [
-                    "ICCOC(C)=O"
-                  ],
-                  "hint": [
-                    0,
-                    1,
-                    6
-                  ]
-                },
-                {
-                  "label": "2-Methyl-1,3-dioxolan-2-ylium (acetoxonium) ion: the carbonyl oxygen of the neighbouring acetate has displaced iodide (inversion; AgI precipitates)",
-                  "forms": [
-                    "CC1=[O+]CCO1",
-                    "C[C+]1OCCO1"
-                  ],
-                  "hint": [
-                    1
-                  ]
-                }
-              ]
-            },
-            {
-              "n": 2,
-              "reagents": [
-                {
-                  "text": "H₂O, dilute acid (H₃O⁺)",
-                  "smiles": "O"
-                }
-              ],
-              "conditions": "",
-              "intermediates": [
-                {
-                  "label": "2-Hydroxy-2-methyl-1,3-dioxolane (hemi-orthoester): water has added to the cationic carbon of the dioxolanylium ion",
-                  "forms": [
-                    "CC1(O)OCCO1"
-                  ],
-                  "hint": [
-                    1,
-                    3
-                  ]
-                },
-                {
-                  "label": "2-Hydroxyethyl acetate: the hemi-orthoester ring has opened to the monoacetate of the cis-diol (both C–O bonds of the ring kept)",
-                  "forms": [
-                    "OCCOC(C)=O"
-                  ],
-                  "hint": [
-                    3,
-                    4
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "ethane-1,2-diol (ethylene glycol; the cis-diol for a substituted alkene)",
-            "smiles": "OCCO"
-          },
-          "byproducts": "AgI, acetic acid (from hydrolysis of the monoacetate)",
-          "mechanismRefs": [
-            "Mechanism: Named Reactions Explorer, Woodward Cis-Dihydroxylation (mechanism image: iodonium ion, anti opening by acetate, neighbouring-group participation to the 1,3-dioxolan-2-ylium ion, addition of water, ring opening to the cis hydroxy acetate, acid hydrolysis).",
-            "R. B. Woodward, F. V. Brutcher. cis-Hydroxylation of a Synthetic Steroid Intermediate with Iodine, Silver Acetate and Wet Acetic Acid. J. Am. Chem. Soc. 1958, 80, 209–211 (doi:10.1021/ja01534a053).",
-            "C. A. Bunton, M. D. Carr. The hydroxylation of cyclic olefins by iodine and silver acetate. J. Chem. Soc. 1963, 770 (doi:10.1039/jr9630000770).",
-            "Z. Wang. Woodward Cis-Hydroxylation. Comprehensive Organic Name Reactions and Reagents, Wiley, 2010, 3090–3093 (doi:10.1002/9780470638859.conrr684)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 0
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "AgOAc (silver acetate)",
-              "atom": 1
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "AgOAc (silver acetate)",
-              "atom": 3
-            }
-          ],
-          "difficulty": {
-            "steps": 2,
-            "intermediates": 5,
-            "sigmaBondEvents": 9,
-            "score": 11.5
-          }
-        }
-      ]
-    },
-    {
       "date": "2026-11-22",
       "problems": [
         {
@@ -4226,6 +4068,123 @@
               "transition": "product",
               "mol": "substrate",
               "atom": 4
+            }
+          ],
+          "difficulty": {
+            "steps": 1,
+            "intermediates": 2,
+            "sigmaBondEvents": 4,
+            "score": 4
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "problems": [
+        {
+          "id": "smn-passerini-1-methylamino-1-oxopropan-2-yl-formate",
+          "reaction": "Passerini reaction",
+          "names": [
+            "Passerini reaction",
+            "Passerini",
+            "Passerini three-component reaction",
+            "Passerini 3-component reaction",
+            "Passerini condensation",
+            "Passerini multicomponent reaction"
+          ],
+          "repositories": [
+            {
+              "site": "Named Reactions Explorer",
+              "url": "https://say-my-name.net/reaction/passerini-reaction/"
+            }
+          ],
+          "source": {
+            "repository": "Named Reactions Explorer",
+            "citation": "Named Reactions Explorer, Passerini Reaction (general equation, R¹ = H, R² = Me, R³ = H, R⁴ = Me).",
+            "url": "https://say-my-name.net/reaction/passerini-reaction/",
+            "context": "General equation of the say-my-name.net page (carboxylic acid R¹–CO₂H + carbonyl compound R²–CO–R³ + isocyanide R⁴–NC → α-acyloxy amide R¹–CO–O–CR²R³–CO–NH–R⁴; the page notes R³ = C or H) with R¹ = H, R² = Me, R³ = H, R⁴ = Me: acetaldehyde + formic acid + methyl isocyanide → 1-(methylamino)-1-oxopropan-2-yl formate (N-methyl-2-(formyloxy)propanamide). R² is taken as Me because the page allows H only for R³. The intermediates follow the page's mechanism image: hydrogen-bonded acid–carbonyl complex attacked by the isocyanide carbon (concerted addition, drawn as a transition-state complex) giving the α-hydroxy O-acyl imidate, attack of the hydroxy O on the formyl carbonyl giving a cyclic tetrahedral intermediate (2-hydroxy-1,3-dioxolane), and its ring opening with acyl transfer (Mumm rearrangement) to the α-acyloxy amide. The page gives no solvent, temperature or work-up."
+          },
+          "verified": false,
+          "verificationNote": "Viewed: the Named Reactions Explorer page and its two SVG images (general equation and mechanism), downloaded and rendered to PNG. Substitution chosen here: R¹ = H, R² = Me, R³ = H, R⁴ = Me; the page gives no conditions. TCI and the Organic Chemistry Portal refused requests (HTTP 403), so whether they have a page for this reaction could not be checked. No reference article was read. PubChem could not be checked (PUG-REST answered HTTP 503 ServerBusy); SMILES checked with RDKit only. Structures a chemist should check: the α-hydroxy O-formyl imidate (1-hydroxyethyl N-methylformimidic anhydride-type adduct) and the cyclic tetrahedral intermediate (2-hydroxy-5-methyl-4-(methylimino)-1,3-dioxolane), both drawn after the page's mechanism image. The nitrilium ion of the stepwise (ionic) mechanism is not drawn on the page and is not included. The example is the page's general equation, not a reported procedure.",
+          "substrate": {
+            "label": "acetaldehyde (ethanal)",
+            "smiles": "CC=O"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "reagents": [
+                {
+                  "text": "formic acid (HCO₂H)",
+                  "smiles": "OC=O"
+                },
+                {
+                  "text": "methyl isocyanide (CH₃NC)",
+                  "smiles": "[C-]#[N+]C"
+                }
+              ],
+              "conditions": "",
+              "intermediates": [
+                {
+                  "label": "α-Hydroxy O-formyl imidate (1-hydroxyethyl imidoyl formate), from concerted addition of the isocyanide carbon to the aldehyde carbon and of the formate O to the isocyanide carbon (new C–C and C–O bonds) within the hydrogen-bonded acid–aldehyde complex",
+                  "forms": [
+                    "CC(O)C(=NC)OC=O"
+                  ],
+                  "hint": [
+                    2,
+                    7
+                  ]
+                },
+                {
+                  "label": "Cyclic tetrahedral intermediate (2-hydroxy-5-methyl-4-(methylimino)-1,3-dioxolane), from attack of the hydroxy O on the formyl C=O (new O–C bond); the ring then opens at the C–O bond to the imidate carbon, transferring the formyl group (Mumm rearrangement) and giving the amide",
+                  "forms": [
+                    "CC1OC(O)OC1=NC"
+                  ],
+                  "hint": [
+                    3,
+                    5
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "1-(methylamino)-1-oxopropan-2-yl formate (N-methyl-2-(formyloxy)propanamide)",
+            "smiles": "CC(OC=O)C(=O)NC"
+          },
+          "byproducts": "none (all atoms of the three components are in the product)",
+          "mechanismRefs": [
+            "Mechanism: Named Reactions Explorer, Passerini Reaction (mechanism image: hydrogen-bonded acid–carbonyl complex attacked by the isocyanide, α-hydroxy O-acyl imidate, cyclic tetrahedral intermediate, acyl transfer to the α-acyloxy amide).",
+            "M. Passerini. Sopra gli isonitrili (I). Composto del p-isonitril-azobenzolo con acetone ed acido acetico. Gazz. Chim. Ital. 1921, 51, 126–129.",
+            "S. Maeda, S. Komagawa, M. Uchiyama, K. Morokuma. Finding reaction pathways for multicomponent reactions: the Passerini reaction is a four-component reaction. Angew. Chem. Int. Ed. 2011, 50, 644–649 (doi:10.1002/anie.201005336)."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 1
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "formic acid (HCO₂H)",
+              "atom": 0
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "methyl isocyanide (CH₃NC)",
+              "atom": 0
+            },
+            {
+              "transition": "step 1 int 2",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "formic acid (HCO₂H)",
+              "atom": 1
             }
           ],
           "difficulty": {
