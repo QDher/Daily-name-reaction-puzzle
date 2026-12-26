@@ -1,816 +1,836 @@
 {
-  "version": 1,
-  "observations": [],
-  "runs": [
-    {
-      "date": "2026-11-05",
-      "targetDate": "2026-11-07",
-      "supabase": "unreachable",
-      "results": null,
-      "ratings": null,
-      "remarks": null,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": []
-    },
-    {
-      "date": "2026-11-06",
-      "targetDate": "2026-11-08",
-      "supabase": "ok",
-      "results": 5,
-      "ratings": 3,
-      "remarks": 1,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": []
-    },
-    {
-      "date": "2026-11-07",
-      "targetDate": "2026-11-09",
-      "supabase": "ok",
-      "results": 5,
-      "ratings": 3,
-      "remarks": 1,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": []
-    },
-    {
-      "date": "2026-11-08",
-      "targetDate": "2026-11-10",
-      "supabase": "ok",
-      "results": 5,
-      "ratings": 3,
-      "remarks": 1,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": []
-    },
-    {
-      "date": "2026-11-10",
-      "targetDate": "2026-11-11",
-      "supabase": "ok",
-      "results": 7,
-      "ratings": 5,
-      "remarks": 2,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": []
-    },
-    {
-      "date": "2026-11-11",
-      "targetDate": "2026-11-12",
-      "store": "ok",
-      "results": 7,
-      "ratings": 5,
-      "remarks": 2,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      }
-    },
-    {
-      "date": "2026-11-12",
-      "targetDate": "2026-11-13",
-      "store": "ok",
-      "results": 10,
-      "ratings": 6,
-      "remarks": 2,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      }
-    },
-    {
-      "date": "2026-11-13",
-      "targetDate": "2026-11-14",
-      "store": "ok",
-      "results": 10,
-      "ratings": 6,
-      "remarks": 2,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      }
-    },
-    {
-      "date": "2026-11-14",
-      "targetDate": "2026-11-15",
-      "store": "ok",
-      "results": 10,
-      "ratings": 6,
-      "remarks": 2,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      }
-    },
-    {
-      "date": "2026-11-15",
-      "targetDate": "2026-11-16",
-      "store": "ok",
-      "results": 11,
-      "ratings": 7,
-      "remarks": 2,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      }
-    },
-    {
-      "date": "2026-11-16",
-      "targetDate": "2026-11-17",
-      "store": "ok",
-      "results": 13,
-      "ratings": 8,
-      "remarks": 2,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      }
-    },
-    {
-      "date": "2026-11-17",
-      "targetDate": "2026-11-18",
-      "store": "ok",
-      "results": 15,
-      "ratings": 8,
-      "remarks": 2,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      }
-    },
-    {
-      "date": "2026-11-18",
-      "targetDate": "2026-11-19",
-      "store": "ok",
-      "results": 17,
-      "ratings": 10,
-      "remarks": 3,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      }
-    },
-    {
-      "date": "2026-11-19",
-      "targetDate": "2026-11-20",
-      "store": "ok",
-      "results": 18,
-      "ratings": 10,
-      "remarks": 3,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      }
-    },
-    {
-      "date": "2026-11-20",
-      "targetDate": "2026-11-21",
-      "store": "ok",
-      "results": 20,
-      "ratings": 10,
-      "remarks": 3,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      }
-    },
-    {
-      "date": "2026-11-21",
-      "targetDate": "2026-11-22",
-      "store": "ok",
-      "results": 20,
-      "ratings": 10,
-      "remarks": 3,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      }
-    },
-    {
-      "date": "2026-11-22",
-      "targetDate": "2026-11-23",
-      "store": "ok",
-      "results": 21,
-      "ratings": 10,
-      "remarks": 3,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      }
-    },
-    {
-      "date": "2026-11-23",
-      "targetDate": "2026-11-24",
-      "store": "ok",
-      "results": 23,
-      "ratings": 10,
-      "remarks": 3,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      }
-    },
-    {
-      "date": "2026-11-24",
-      "targetDate": "2026-11-25",
-      "store": "ok",
-      "results": 25,
-      "ratings": 12,
-      "remarks": 3,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      }
-    },
-    {
-      "date": "2026-11-25",
-      "targetDate": "2026-11-26",
-      "store": "ok",
-      "results": 27,
-      "ratings": 14,
-      "remarks": 3,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      }
-    },
-    {
-      "date": "2026-11-26",
-      "targetDate": "2026-11-27",
-      "store": "ok",
-      "results": 27,
-      "ratings": 14,
-      "remarks": 3,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      }
-    },
-    {
-      "date": "2026-11-27",
-      "targetDate": "2026-11-28",
-      "store": "ok",
-      "results": 29,
-      "ratings": 15,
-      "remarks": 3,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      }
-    },
-    {
-      "date": "2026-11-28",
-      "targetDate": "2026-11-29",
-      "store": "ok",
-      "results": 29,
-      "ratings": 15,
-      "remarks": 3,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      }
-    },
-    {
-      "date": "2026-11-29",
-      "targetDate": "2026-11-30",
-      "store": "ok",
-      "results": 29,
-      "ratings": 15,
-      "remarks": 3,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "targetDate": "2026-12-01",
-      "store": "ok",
-      "results": 29,
-      "ratings": 15,
-      "remarks": 3,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      }
-    },
-    {
-      "date": "2026-12-01",
-      "targetDate": "2026-12-02",
-      "store": "ok",
-      "results": 31,
-      "ratings": 15,
-      "remarks": 3,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      }
-    },
-    {
-      "date": "2026-12-02",
-      "targetDate": "2026-12-03",
-      "store": "ok",
-      "results": 32,
-      "ratings": 15,
-      "remarks": 3,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      }
-    },
-    {
-      "date": "2026-12-03",
-      "targetDate": "2026-12-04",
-      "store": "ok",
-      "results": 33,
-      "ratings": 16,
-      "remarks": 4,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      }
-    },
-    {
-      "date": "2026-12-04",
-      "targetDate": "2026-12-05",
-      "store": "ok",
-      "results": 33,
-      "ratings": 16,
-      "remarks": 4,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      }
-    },
-    {
-      "date": "2026-12-05",
-      "targetDate": "2026-12-06",
-      "store": "ok",
-      "results": 33,
-      "ratings": 16,
-      "remarks": 4,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      }
-    },
-    {
-      "date": "2026-12-06",
-      "targetDate": "2026-12-07",
-      "store": "ok",
-      "results": 33,
-      "ratings": 16,
-      "remarks": 4,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      },
-      "verified": {
-        "added": [],
-        "removed": [],
-        "judged": 0
-      }
-    },
-    {
-      "date": "2026-12-07",
-      "targetDate": "2026-12-08",
-      "store": "ok",
-      "results": 33,
-      "ratings": 16,
-      "remarks": 4,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      },
-      "verified": {
-        "added": [],
-        "removed": [],
-        "judged": 0
-      }
-    },
-    {
-      "date": "2026-12-08",
-      "targetDate": "2026-12-09",
-      "store": "ok",
-      "results": 34,
-      "ratings": 16,
-      "remarks": 4,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      },
-      "verified": {
-        "added": [],
-        "removed": [],
-        "judged": 0
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "targetDate": "2026-12-10",
-      "store": "ok",
-      "results": 35,
-      "ratings": 16,
-      "remarks": 4,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      },
-      "verified": {
-        "added": [],
-        "removed": [],
-        "judged": 0
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "targetDate": "2026-12-11",
-      "store": "ok",
-      "results": 36,
-      "ratings": 16,
-      "remarks": 4,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      },
-      "verified": {
-        "added": [],
-        "removed": [],
-        "judged": 0
-      }
-    },
-    {
-      "date": "2026-12-11",
-      "targetDate": "2026-12-12",
-      "store": "ok",
-      "results": 36,
-      "ratings": 16,
-      "remarks": 4,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      },
-      "verified": {
-        "added": [],
-        "removed": [],
-        "judged": 0
-      }
-    },
-    {
-      "date": "2026-12-12",
-      "targetDate": "2026-12-13",
-      "store": "ok",
-      "results": 36,
-      "ratings": 16,
-      "remarks": 4,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      },
-      "verified": {
-        "added": [],
-        "removed": [],
-        "judged": 0
-      }
-    },
-    {
-      "date": "2026-12-13",
-      "targetDate": "2026-12-14",
-      "store": "ok",
-      "results": 36,
-      "ratings": 16,
-      "remarks": 4,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      },
-      "verified": {
-        "added": [],
-        "removed": [],
-        "judged": 0
-      }
-    },
-    {
-      "date": "2026-12-14",
-      "targetDate": "2026-12-15",
-      "store": "ok",
-      "results": 38,
-      "ratings": 17,
-      "remarks": 4,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      },
-      "verified": {
-        "added": [],
-        "removed": [],
-        "judged": 0
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "targetDate": "2026-12-16",
-      "store": "ok",
-      "results": 40,
-      "ratings": 17,
-      "remarks": 4,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      },
-      "verified": {
-        "added": [],
-        "removed": [],
-        "judged": 0
-      }
-    },
-    {
-      "date": "2026-12-16",
-      "targetDate": "2026-12-17",
-      "store": "ok",
-      "results": 40,
-      "ratings": 17,
-      "remarks": 4,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      },
-      "verified": {
-        "added": [],
-        "removed": [],
-        "judged": 0
-      }
-    },
-    {
-      "date": "2026-12-17",
-      "targetDate": "2026-12-18",
-      "store": "ok",
-      "results": 41,
-      "ratings": 17,
-      "remarks": 4,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      },
-      "verified": {
-        "added": [],
-        "removed": [],
-        "judged": 0
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "targetDate": "2026-12-19",
-      "store": "ok",
-      "results": 41,
-      "ratings": 17,
-      "remarks": 4,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      },
-      "verified": {
-        "added": [],
-        "removed": [],
-        "judged": 0
-      }
-    },
-    {
-      "date": "2026-12-19",
-      "targetDate": "2026-12-20",
-      "store": "ok",
-      "results": 41,
-      "ratings": 17,
-      "remarks": 4,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      },
-      "verified": {
-        "added": [],
-        "removed": [],
-        "judged": 0
-      }
-    },
-    {
-      "date": "2026-12-20",
-      "targetDate": "2026-12-21",
-      "store": "ok",
-      "results": 41,
-      "ratings": 17,
-      "remarks": 4,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      },
-      "verified": {
-        "added": [],
-        "removed": [],
-        "judged": 0
-      }
-    },
-    {
-      "date": "2026-12-21",
-      "targetDate": "2026-12-22",
-      "store": "ok",
-      "results": 41,
-      "ratings": 17,
-      "remarks": 4,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      },
-      "verified": {
-        "added": [],
-        "removed": [],
-        "judged": 0
-      }
-    },
-    {
-      "date": "2026-12-22",
-      "targetDate": "2026-12-23",
-      "store": "ok",
-      "results": 41,
-      "ratings": 17,
-      "remarks": 4,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      },
-      "verified": {
-        "added": [],
-        "removed": [],
-        "judged": 0
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "targetDate": "2026-12-24",
-      "store": "ok",
-      "results": 41,
-      "ratings": 17,
-      "remarks": 4,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      },
-      "verified": {
-        "added": [],
-        "removed": [],
-        "judged": 0
-      }
-    },
-    {
-      "date": "2026-12-24",
-      "targetDate": "2026-12-25",
-      "store": "ok",
-      "results": 41,
-      "ratings": 17,
-      "remarks": 4,
-      "newObservations": [],
-      "updated": [],
-      "newProposals": [],
-      "tierA": {
-        "applied": [],
-        "skipped": 0
-      },
-      "verified": {
-        "added": [],
-        "removed": [],
-        "judged": 0
-      }
-    }
-  ]
+ "version": 1,
+ "observations": [],
+ "runs": [
+  {
+   "date": "2026-11-05",
+   "targetDate": "2026-11-07",
+   "supabase": "unreachable",
+   "results": null,
+   "ratings": null,
+   "remarks": null,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": []
+  },
+  {
+   "date": "2026-11-06",
+   "targetDate": "2026-11-08",
+   "supabase": "ok",
+   "results": 5,
+   "ratings": 3,
+   "remarks": 1,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": []
+  },
+  {
+   "date": "2026-11-07",
+   "targetDate": "2026-11-09",
+   "supabase": "ok",
+   "results": 5,
+   "ratings": 3,
+   "remarks": 1,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": []
+  },
+  {
+   "date": "2026-11-08",
+   "targetDate": "2026-11-10",
+   "supabase": "ok",
+   "results": 5,
+   "ratings": 3,
+   "remarks": 1,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": []
+  },
+  {
+   "date": "2026-11-10",
+   "targetDate": "2026-11-11",
+   "supabase": "ok",
+   "results": 7,
+   "ratings": 5,
+   "remarks": 2,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": []
+  },
+  {
+   "date": "2026-11-11",
+   "targetDate": "2026-11-12",
+   "store": "ok",
+   "results": 7,
+   "ratings": 5,
+   "remarks": 2,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   }
+  },
+  {
+   "date": "2026-11-12",
+   "targetDate": "2026-11-13",
+   "store": "ok",
+   "results": 10,
+   "ratings": 6,
+   "remarks": 2,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   }
+  },
+  {
+   "date": "2026-11-13",
+   "targetDate": "2026-11-14",
+   "store": "ok",
+   "results": 10,
+   "ratings": 6,
+   "remarks": 2,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   }
+  },
+  {
+   "date": "2026-11-14",
+   "targetDate": "2026-11-15",
+   "store": "ok",
+   "results": 10,
+   "ratings": 6,
+   "remarks": 2,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   }
+  },
+  {
+   "date": "2026-11-15",
+   "targetDate": "2026-11-16",
+   "store": "ok",
+   "results": 11,
+   "ratings": 7,
+   "remarks": 2,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   }
+  },
+  {
+   "date": "2026-11-16",
+   "targetDate": "2026-11-17",
+   "store": "ok",
+   "results": 13,
+   "ratings": 8,
+   "remarks": 2,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   }
+  },
+  {
+   "date": "2026-11-17",
+   "targetDate": "2026-11-18",
+   "store": "ok",
+   "results": 15,
+   "ratings": 8,
+   "remarks": 2,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   }
+  },
+  {
+   "date": "2026-11-18",
+   "targetDate": "2026-11-19",
+   "store": "ok",
+   "results": 17,
+   "ratings": 10,
+   "remarks": 3,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   }
+  },
+  {
+   "date": "2026-11-19",
+   "targetDate": "2026-11-20",
+   "store": "ok",
+   "results": 18,
+   "ratings": 10,
+   "remarks": 3,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   }
+  },
+  {
+   "date": "2026-11-20",
+   "targetDate": "2026-11-21",
+   "store": "ok",
+   "results": 20,
+   "ratings": 10,
+   "remarks": 3,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   }
+  },
+  {
+   "date": "2026-11-21",
+   "targetDate": "2026-11-22",
+   "store": "ok",
+   "results": 20,
+   "ratings": 10,
+   "remarks": 3,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   }
+  },
+  {
+   "date": "2026-11-22",
+   "targetDate": "2026-11-23",
+   "store": "ok",
+   "results": 21,
+   "ratings": 10,
+   "remarks": 3,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "targetDate": "2026-11-24",
+   "store": "ok",
+   "results": 23,
+   "ratings": 10,
+   "remarks": 3,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   }
+  },
+  {
+   "date": "2026-11-24",
+   "targetDate": "2026-11-25",
+   "store": "ok",
+   "results": 25,
+   "ratings": 12,
+   "remarks": 3,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   }
+  },
+  {
+   "date": "2026-11-25",
+   "targetDate": "2026-11-26",
+   "store": "ok",
+   "results": 27,
+   "ratings": 14,
+   "remarks": 3,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   }
+  },
+  {
+   "date": "2026-11-26",
+   "targetDate": "2026-11-27",
+   "store": "ok",
+   "results": 27,
+   "ratings": 14,
+   "remarks": 3,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   }
+  },
+  {
+   "date": "2026-11-27",
+   "targetDate": "2026-11-28",
+   "store": "ok",
+   "results": 29,
+   "ratings": 15,
+   "remarks": 3,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   }
+  },
+  {
+   "date": "2026-11-28",
+   "targetDate": "2026-11-29",
+   "store": "ok",
+   "results": 29,
+   "ratings": 15,
+   "remarks": 3,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   }
+  },
+  {
+   "date": "2026-11-29",
+   "targetDate": "2026-11-30",
+   "store": "ok",
+   "results": 29,
+   "ratings": 15,
+   "remarks": 3,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "targetDate": "2026-12-01",
+   "store": "ok",
+   "results": 29,
+   "ratings": 15,
+   "remarks": 3,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "targetDate": "2026-12-02",
+   "store": "ok",
+   "results": 31,
+   "ratings": 15,
+   "remarks": 3,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "targetDate": "2026-12-03",
+   "store": "ok",
+   "results": 32,
+   "ratings": 15,
+   "remarks": 3,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "targetDate": "2026-12-04",
+   "store": "ok",
+   "results": 33,
+   "ratings": 16,
+   "remarks": 4,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "targetDate": "2026-12-05",
+   "store": "ok",
+   "results": 33,
+   "ratings": 16,
+   "remarks": 4,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "targetDate": "2026-12-06",
+   "store": "ok",
+   "results": 33,
+   "ratings": 16,
+   "remarks": 4,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "targetDate": "2026-12-07",
+   "store": "ok",
+   "results": 33,
+   "ratings": 16,
+   "remarks": 4,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   },
+   "verified": {
+    "added": [],
+    "removed": [],
+    "judged": 0
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "targetDate": "2026-12-08",
+   "store": "ok",
+   "results": 33,
+   "ratings": 16,
+   "remarks": 4,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   },
+   "verified": {
+    "added": [],
+    "removed": [],
+    "judged": 0
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "targetDate": "2026-12-09",
+   "store": "ok",
+   "results": 34,
+   "ratings": 16,
+   "remarks": 4,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   },
+   "verified": {
+    "added": [],
+    "removed": [],
+    "judged": 0
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "targetDate": "2026-12-10",
+   "store": "ok",
+   "results": 35,
+   "ratings": 16,
+   "remarks": 4,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   },
+   "verified": {
+    "added": [],
+    "removed": [],
+    "judged": 0
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "targetDate": "2026-12-11",
+   "store": "ok",
+   "results": 36,
+   "ratings": 16,
+   "remarks": 4,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   },
+   "verified": {
+    "added": [],
+    "removed": [],
+    "judged": 0
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "targetDate": "2026-12-12",
+   "store": "ok",
+   "results": 36,
+   "ratings": 16,
+   "remarks": 4,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   },
+   "verified": {
+    "added": [],
+    "removed": [],
+    "judged": 0
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "targetDate": "2026-12-13",
+   "store": "ok",
+   "results": 36,
+   "ratings": 16,
+   "remarks": 4,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   },
+   "verified": {
+    "added": [],
+    "removed": [],
+    "judged": 0
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "targetDate": "2026-12-14",
+   "store": "ok",
+   "results": 36,
+   "ratings": 16,
+   "remarks": 4,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   },
+   "verified": {
+    "added": [],
+    "removed": [],
+    "judged": 0
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "targetDate": "2026-12-15",
+   "store": "ok",
+   "results": 38,
+   "ratings": 17,
+   "remarks": 4,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   },
+   "verified": {
+    "added": [],
+    "removed": [],
+    "judged": 0
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "targetDate": "2026-12-16",
+   "store": "ok",
+   "results": 40,
+   "ratings": 17,
+   "remarks": 4,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   },
+   "verified": {
+    "added": [],
+    "removed": [],
+    "judged": 0
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "targetDate": "2026-12-17",
+   "store": "ok",
+   "results": 40,
+   "ratings": 17,
+   "remarks": 4,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   },
+   "verified": {
+    "added": [],
+    "removed": [],
+    "judged": 0
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "targetDate": "2026-12-18",
+   "store": "ok",
+   "results": 41,
+   "ratings": 17,
+   "remarks": 4,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   },
+   "verified": {
+    "added": [],
+    "removed": [],
+    "judged": 0
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "targetDate": "2026-12-19",
+   "store": "ok",
+   "results": 41,
+   "ratings": 17,
+   "remarks": 4,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   },
+   "verified": {
+    "added": [],
+    "removed": [],
+    "judged": 0
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "targetDate": "2026-12-20",
+   "store": "ok",
+   "results": 41,
+   "ratings": 17,
+   "remarks": 4,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   },
+   "verified": {
+    "added": [],
+    "removed": [],
+    "judged": 0
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "targetDate": "2026-12-21",
+   "store": "ok",
+   "results": 41,
+   "ratings": 17,
+   "remarks": 4,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   },
+   "verified": {
+    "added": [],
+    "removed": [],
+    "judged": 0
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "targetDate": "2026-12-22",
+   "store": "ok",
+   "results": 41,
+   "ratings": 17,
+   "remarks": 4,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   },
+   "verified": {
+    "added": [],
+    "removed": [],
+    "judged": 0
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "targetDate": "2026-12-23",
+   "store": "ok",
+   "results": 41,
+   "ratings": 17,
+   "remarks": 4,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   },
+   "verified": {
+    "added": [],
+    "removed": [],
+    "judged": 0
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "targetDate": "2026-12-24",
+   "store": "ok",
+   "results": 41,
+   "ratings": 17,
+   "remarks": 4,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   },
+   "verified": {
+    "added": [],
+    "removed": [],
+    "judged": 0
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "targetDate": "2026-12-25",
+   "store": "ok",
+   "results": 41,
+   "ratings": 17,
+   "remarks": 4,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   },
+   "verified": {
+    "added": [],
+    "removed": [],
+    "judged": 0
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "targetDate": "2026-12-26",
+   "store": "ok",
+   "results": 41,
+   "ratings": 17,
+   "remarks": 4,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   },
+   "verified": {
+    "added": [],
+    "removed": [],
+    "judged": 0
+   }
+  }
+ ]
 }
