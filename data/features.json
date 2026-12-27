@@ -2462,6 +2462,49 @@
    "heavyAtomChange": -3,
    "ringChange": 0,
    "verified": false
+  },
+  {
+   "id": "smn-blaise-ethyl-acetoacetate",
+   "date": "2026-12-27",
+   "level": null,
+   "textbookLevel": null,
+   "reaction": "Blaise reaction",
+   "source": "Named Reactions Explorer",
+   "sourceYear": null,
+   "steps": 2,
+   "intermediates": 2,
+   "forms": 7,
+   "stepLevels": [
+    null,
+    null
+   ],
+   "reagents": 3,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 0,
+   "hints": 3,
+   "difficultyScore": 8,
+   "sigmaBondEvents": 8,
+   "substrate": {
+    "heavyAtoms": 7,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 3,
+    "stereocentres": 0,
+    "fsp3": 0.75,
+    "mw": 166
+   },
+   "product": {
+    "heavyAtoms": 9,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 3,
+    "stereocentres": 0,
+    "fsp3": 0.67,
+    "mw": 130.1
+   },
+   "heavyAtomChange": 2,
+   "ringChange": 0,
+   "verified": false
   }
  ]
 }
