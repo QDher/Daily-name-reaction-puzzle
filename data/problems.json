@@ -6,116 +6,6 @@
   },
   "sets": [
     {
-      "date": "2026-11-24",
-      "problems": [
-        {
-          "id": "smn-pinacol-rearrangement-pinacolone",
-          "reaction": "Pinacol rearrangement",
-          "names": [
-            "Pinacol rearrangement",
-            "Pinacol–pinacolone rearrangement",
-            "Pinacol-pinacolone rearrangement",
-            "Pinacol pinacolone rearrangement",
-            "Pinacol reaction",
-            "Pinacol–pinacolone reaction",
-            "Pinacol-pinacolone reaction",
-            "Pinacolone rearrangement",
-            "Pinacol"
-          ],
-          "repositories": [
-            {
-              "site": "Named Reactions Explorer",
-              "url": "https://say-my-name.net/reaction/pinacol-rearrangement/"
-            }
-          ],
-          "source": {
-            "repository": "Named Reactions Explorer",
-            "citation": "Named Reactions Explorer, Pinacol Rearrangement (general equation, R¹ = R² = R³ = R⁴ = Me; H⁺ = sulfuric acid).",
-            "url": "https://say-my-name.net/reaction/pinacol-rearrangement/",
-            "context": "General equation of the say-my-name.net page (R¹R²C(OH)–C(OH)R³R⁴, H⁺ → R¹C(O)–CR²R³R⁴) with R¹ = R² = R³ = R⁴ = Me: pinacol (2,3-dimethylbutane-2,3-diol) → pinacolone (3,3-dimethylbutan-2-one), the original example. With H in place of the R groups the diol would be unsymmetrical and the cation and migrating group would change, so Me was used for all four. The acid is given as sulfuric acid (the page shows only H⁺). The intermediates follow the page's mechanism image: protonation of one OH, loss of water to the tertiary carbocation, 1,2-shift of a methyl group to the oxocarbenium ion, loss of H⁺. The protonated diol is the substrate up to a proton and is described in the label of the carbocation. The page gives no conditions."
-          },
-          "verified": false,
-          "verificationNote": "Viewed: the Named Reactions Explorer page and its two SVG images (general equation and mechanism), downloaded and rendered to PNG. Substitution chosen here: R¹ = R² = R³ = R⁴ = Me; acid given as sulfuric acid (page: H⁺ only, no conditions). TCI and the Organic Chemistry Portal refused requests (HTTP 403), so whether they have a page for this reaction could not be checked. No reference article was read (titles, journals and pages in mechanismRefs checked on Crossref). PubChem (by name, InChIKey connectivity layer): pinacol CID 6425 and pinacolone CID 6416 matched (sulfuric acid CID 1118, given as text only). The oxocarbenium ion is stored in its C⁺–OH drawing; the O-protonated ketone drawing is counted as the product by the comparison key. Structures a chemist should check: the 2,3-dimethyl-3-hydroxybutan-2-yl cation and the 3,3-dimethyl-2-hydroxybutan-2-yl cation (oxocarbenium ion).",
-          "substrate": {
-            "label": "2,3-dimethylbutane-2,3-diol",
-            "smiles": "CC(C)(O)C(C)(C)O"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "reagents": [
-                {
-                  "text": "H₂SO₄ (sulfuric acid)"
-                }
-              ],
-              "conditions": "",
-              "intermediates": [
-                {
-                  "label": "Tertiary carbocation (3-hydroxy-2,3-dimethylbutan-2-yl cation), from protonation of one OH and loss of water",
-                  "forms": [
-                    "CC(C)(O)[C+](C)C"
-                  ],
-                  "hint": [
-                    1,
-                    2,
-                    4
-                  ]
-                },
-                {
-                  "label": "Oxocarbenium ion (protonated pinacolone), after a 1,2-shift of a methyl group to the cationic carbon; loss of H⁺ from O gives the ketone",
-                  "forms": [
-                    "C[C+](O)C(C)(C)C"
-                  ],
-                  "hint": [
-                    1,
-                    2
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "pinacolone (3,3-dimethylbutan-2-one)",
-            "smiles": "CC(=O)C(C)(C)C"
-          },
-          "byproducts": "H₂O",
-          "mechanismRefs": [
-            "Mechanism: Named Reactions Explorer, Pinacol Rearrangement (mechanism image: protonation of an OH, loss of water to the carbocation, 1,2-alkyl shift to the oxocarbenium ion, loss of H⁺).",
-            "R. Fittig. Ueber einige Derivate des Acetons. Justus Liebigs Ann. Chem. 1860, 114, 54–63 (doi:10.1002/jlac.18601140107).",
-            "C. J. Collins. The pinacol rearrangement. Q. Rev. Chem. Soc. 1960, 14, 357–377 (doi:10.1039/QR9601400357)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 4
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 7
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "substrate",
-              "atom": 1
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "substrate",
-              "atom": 2
-            }
-          ],
-          "difficulty": {
-            "steps": 1,
-            "intermediates": 2,
-            "sigmaBondEvents": 3,
-            "score": 3.5
-          }
-        }
-      ]
-    },
-    {
       "date": "2026-11-25",
       "problems": [
         {
@@ -4253,6 +4143,142 @@
             "intermediates": 2,
             "sigmaBondEvents": 8,
             "score": 8
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "problems": [
+        {
+          "id": "smn-pechmann-coumarin-4-methylcoumarin",
+          "reaction": "Pechmann coumarin synthesis",
+          "names": [
+            "Pechmann coumarin synthesis",
+            "Pechmann condensation",
+            "Pechmann reaction",
+            "von Pechmann condensation",
+            "von Pechmann reaction",
+            "Pechmann coumarin reaction"
+          ],
+          "repositories": [
+            {
+              "site": "Named Reactions Explorer",
+              "url": "https://say-my-name.net/reaction/pechmann-coumarin-synthesis/"
+            }
+          ],
+          "source": {
+            "repository": "Named Reactions Explorer",
+            "citation": "Named Reactions Explorer, Pechmann Coumarin Synthesis (general equation, R = Me).",
+            "url": "https://say-my-name.net/reaction/pechmann-coumarin-synthesis/",
+            "context": "General equation of the say-my-name.net page (phenol + ethyl 3-oxo ester EtO₂C–CH₂–C(O)–R, AlCl₃ → 4-R-coumarin) with R = Me (ethyl acetoacetate; R = H would turn the ketone into an aldehyde, so the simplest alkyl is used), giving 4-methylcoumarin. The intermediates follow the page's mechanism image: transesterification to the phenyl ester, intramolecular attack of the ortho ring carbon on the ketone carbonyl giving a ring-closed arenium ion (drawn as the oxonium form), loss of protons to the enol of 4-hydroxy-4-methylchroman-2-one, and loss of water to the coumarin. The page gives no solvent, temperature or work-up."
+          },
+          "verified": false,
+          "verificationNote": "Viewed: the Named Reactions Explorer page and its two SVG images (general equation and mechanism), downloaded and rendered to PNG. Substitution chosen here: R = Me; the page gives no conditions. TCI and the Organic Chemistry Portal refused requests (HTTP 403), so whether they have a page for this reaction could not be checked. No reference article was read. PubChem could not be checked (PUG-REST answered HTTP 503 ServerBusy); SMILES checked with RDKit only. Structures a chemist should check: phenyl 3-oxobutanoate (transesterification product), the cyclised arenium ion (accepted as the oxonium form drawn on the page and as the three carbocation resonance forms), and 4-hydroxy-4-methylchroman-2-one (drawn on the page as its lactone enol; both forms accepted). The page orders transesterification before ring closure; the order of these events in the Pechmann condensation is debated. The example is the page's general equation, not a reported procedure.",
+          "substrate": {
+            "label": "phenol",
+            "smiles": "Oc1ccccc1"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "reagents": [
+                {
+                  "text": "ethyl acetoacetate",
+                  "smiles": "O=C(OCC)CC(C)=O"
+                },
+                {
+                  "text": "AlCl₃"
+                }
+              ],
+              "conditions": "",
+              "intermediates": [
+                {
+                  "label": "Phenyl 3-oxobutanoate (aryl β-keto ester), from transesterification: the phenol O adds to the ester carbonyl and ethanol is lost (O–C formed, C–OEt broken); the ortho ring carbon then attacks the ketone carbonyl",
+                  "forms": [
+                    "CC(=O)CC(=O)Oc1ccccc1"
+                  ],
+                  "hint": [
+                    1,
+                    12
+                  ]
+                },
+                {
+                  "label": "Ring-closed arenium ion (oxonium form with C8a=O⁺), from attack of the ortho ring carbon on the ketone carbon (new C–C bond, C=O becomes C–OH); loss of the ring C–H proton then restores the aromatic ring",
+                  "forms": [
+                    "CC1(O)CC(=O)[O+]=C2C=CC=CC21",
+                    "CC1(O)CC(=O)O[C+]2C=CC=CC21",
+                    "CC1(O)CC(=O)OC2=C[CH+]C=CC21",
+                    "CC1(O)CC(=O)OC2=CC=C[CH+]C21"
+                  ],
+                  "hint": [
+                    4,
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "label": "4-Hydroxy-4-methylchroman-2-one, drawn as its lactone enol (2-hydroxy-4-methyl-4H-chromen-4-ol), from rearomatisation; loss of water (C4–OH broken, C3=C4 formed) gives the coumarin",
+                  "forms": [
+                    "CC1(O)C=C(O)Oc2ccccc21",
+                    "CC1(O)CC(=O)Oc2ccccc21"
+                  ],
+                  "hint": [
+                    1,
+                    2
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "4-methylcoumarin (4-methyl-2H-chromen-2-one)",
+            "smiles": "Cc1cc(=O)oc2ccccc12"
+          },
+          "byproducts": "ethanol; water",
+          "mechanismRefs": [
+            "Mechanism: Named Reactions Explorer, Pechmann Coumarin Synthesis (mechanism image: transesterification to the aryl ester, intramolecular attack of the ring on the ketone, rearomatisation, dehydration to the coumarin).",
+            "H. v. Pechmann, C. Duisberg. Neue Bildungsweise der Cumarine. Synthese des Daphnetins I. Ber. Dtsch. Chem. Ges. 1883, 16, 2119–2128 (doi:10.1002/cber.188301602117).",
+            "S. Sethna, R. Phadke. The Pechmann Reaction. Org. React. 1953, 7, 1–58 (doi:10.1002/0471264180.or007.01)."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 0
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "ethyl acetoacetate",
+              "atom": 1
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "ethyl acetoacetate",
+              "atom": 2
+            },
+            {
+              "transition": "step 1 int 2",
+              "mol": "substrate",
+              "atom": 6
+            },
+            {
+              "transition": "step 1 int 2",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "ethyl acetoacetate",
+              "atom": 6
+            }
+          ],
+          "difficulty": {
+            "steps": 1,
+            "intermediates": 3,
+            "sigmaBondEvents": 4,
+            "score": 5
           }
         }
       ]

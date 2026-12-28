@@ -2505,6 +2505,48 @@
    "heavyAtomChange": 2,
    "ringChange": 0,
    "verified": false
+  },
+  {
+   "id": "smn-pechmann-coumarin-4-methylcoumarin",
+   "date": "2026-12-28",
+   "level": null,
+   "textbookLevel": null,
+   "reaction": "Pechmann coumarin synthesis",
+   "source": "Named Reactions Explorer",
+   "sourceYear": null,
+   "steps": 1,
+   "intermediates": 3,
+   "forms": 7,
+   "stepLevels": [
+    null
+   ],
+   "reagents": 2,
+   "reagentsWithSmiles": 1,
+   "uncommonReagents": 0,
+   "hints": 5,
+   "difficultyScore": 5,
+   "sigmaBondEvents": 4,
+   "substrate": {
+    "heavyAtoms": 7,
+    "rings": 1,
+    "aromaticRings": 1,
+    "heteroatoms": 1,
+    "stereocentres": 0,
+    "fsp3": 0,
+    "mw": 94
+   },
+   "product": {
+    "heavyAtoms": 12,
+    "rings": 2,
+    "aromaticRings": 2,
+    "heteroatoms": 2,
+    "stereocentres": 0,
+    "fsp3": 0.1,
+    "mw": 160.1
+   },
+   "heavyAtomChange": 5,
+   "ringChange": 1,
+   "verified": false
   }
  ]
 }
