@@ -6,123 +6,6 @@
   },
   "sets": [
     {
-      "date": "2026-11-25",
-      "problems": [
-        {
-          "id": "smn-hofmann-elimination-ethene",
-          "reaction": "Hofmann elimination",
-          "names": [
-            "Hofmann elimination",
-            "Hofmann elimination reaction",
-            "Hofmann exhaustive methylation",
-            "Hofmann exhaustive methylation and elimination",
-            "Exhaustive methylation"
-          ],
-          "repositories": [
-            {
-              "site": "Named Reactions Explorer",
-              "url": "https://say-my-name.net/reaction/hofmann-elimination/"
-            }
-          ],
-          "source": {
-            "repository": "Named Reactions Explorer",
-            "citation": "Named Reactions Explorer, Hofmann Elimination (general equation, R = H).",
-            "url": "https://say-my-name.net/reaction/hofmann-elimination/",
-            "context": "General equation of the say-my-name.net page (RCH(NH₂)CH₃; 1) MeI; 2) Ag₂O, H₂O → RCH=CH₂) with R = H, the simplest group the equation allows: ethylamine → ethene. MeI is given in excess because three methyl groups are added. The intermediates follow the page's mechanism image (N-methylation by MeI with loss of I⁻ to the trimethylammonium ion; Ag₂O/H₂O exchanges iodide for hydroxide with precipitation of AgI; E2 elimination by hydroxide of a β-H with loss of trimethylamine). The page draws the three N-methylations as one arrow; the N-methyl and N,N-dimethyl amines formed by the successive SN2 methylations (each followed by loss of H⁺) are listed here as separate intermediates. The trimethylammonium hydroxide differs from the iodide only by its counterion and is described in the label. The page gives no conditions."
-          },
-          "verified": false,
-          "verificationNote": "Viewed: the Named Reactions Explorer page and its two SVG images (general equation and mechanism), downloaded and rendered to PNG. Substitution chosen here: R = H; MeI stated as excess. The page draws the exhaustive methylation as a single arrow; the N-methyl- and N,N-dimethylethylamine intermediates were added from the established stepwise mechanism (Cope and Trumbull review, title and pages checked on Crossref, text not read). TCI and the Organic Chemistry Portal refused requests (HTTP 403), so whether they have a page for this reaction could not be checked. PubChem (by name, InChIKey connectivity layer): ethylamine CID 6341, iodomethane CID 6328 and ethylene CID 6325 matched (Ag₂O and H₂O given as text only). Structures a chemist should check: N-methylethylamine, N,N-dimethylethylamine and the ethyltrimethylammonium ion, and whether listing the two partially methylated amines as intermediates is acceptable.",
-          "substrate": {
-            "label": "ethylamine (ethanamine)",
-            "smiles": "CCN"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "reagents": [
-                {
-                  "text": "CH₃I (iodomethane), excess",
-                  "smiles": "CI"
-                }
-              ],
-              "conditions": "",
-              "intermediates": [
-                {
-                  "label": "N-Methylethylamine, from SN2 attack of the amine N on CH₃I (loss of I⁻) and loss of H⁺ from the ammonium ion",
-                  "forms": [
-                    "CCNC"
-                  ],
-                  "hint": [
-                    2
-                  ]
-                },
-                {
-                  "label": "N,N-Dimethylethylamine, from a second N-methylation by CH₃I and loss of H⁺",
-                  "forms": [
-                    "CCN(C)C"
-                  ],
-                  "hint": [
-                    2
-                  ]
-                },
-                {
-                  "label": "Ethyltrimethylammonium ion (as its iodide), from a third N-methylation; the quaternary ammonium salt has no N–H left",
-                  "forms": [
-                    "CC[N+](C)(C)C"
-                  ],
-                  "hint": [
-                    1,
-                    2
-                  ]
-                }
-              ]
-            },
-            {
-              "n": 2,
-              "reagents": [
-                {
-                  "text": "Ag₂O (silver(I) oxide)"
-                },
-                {
-                  "text": "H₂O"
-                }
-              ],
-              "conditions": "",
-              "intermediates": []
-            }
-          ],
-          "product": {
-            "label": "ethene (ethylene)",
-            "smiles": "C=C"
-          },
-          "byproducts": "HI (taken up as ammonium iodide salts), AgI, N(CH₃)₃ (trimethylamine), H₂O",
-          "mechanismRefs": [
-            "Mechanism: Named Reactions Explorer, Hofmann Elimination (mechanism image: N-methylation by MeI with loss of I⁻ to the quaternary ammonium ion; Ag₂O, H₂O with loss of AgI; E2 elimination of a β-H with loss of trimethylamine).",
-            "A. W. von Hofmann. Beiträge zur Kenntniss der flüchtigen organischen Basen. Justus Liebigs Ann. Chem. 1851, 78, 253–286 (doi:10.1002/jlac.18510780302).",
-            "A. C. Cope, E. R. Trumbull. Olefins from Amines: The Hofmann Elimination Reaction and Amine Oxide Pyrolysis. Org. React. 1960, 11, 317–493 (doi:10.1002/0471264180.or011.05)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 2
-            },
-            {
-              "transition": "product",
-              "mol": "substrate",
-              "atom": 1
-            }
-          ],
-          "difficulty": {
-            "steps": 2,
-            "intermediates": 3,
-            "sigmaBondEvents": 4,
-            "score": 7
-          }
-        }
-      ]
-    },
-    {
       "date": "2026-11-26",
       "problems": [
         {
@@ -4279,6 +4162,114 @@
             "intermediates": 3,
             "sigmaBondEvents": 4,
             "score": 5
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "problems": [
+        {
+          "id": "smn-stetter-1-phenylpentane-1-4-dione",
+          "reaction": "Stetter reaction",
+          "names": [
+            "Stetter reaction",
+            "Stetter 1,4-addition",
+            "Stetter addition",
+            "Stetter synthesis",
+            "Stetter conjugate addition",
+            "Stetter"
+          ],
+          "repositories": [
+            {
+              "site": "Named Reactions Explorer",
+              "url": "https://say-my-name.net/reaction/stetter-reaction/"
+            }
+          ],
+          "source": {
+            "repository": "Named Reactions Explorer",
+            "citation": "Named Reactions Explorer, Stetter Reaction (general equation, R = Ph, Y = Me).",
+            "url": "https://say-my-name.net/reaction/stetter-reaction/",
+            "context": "General equation of the say-my-name.net page (aldehyde R–CHO + CH2=CH–C(O)–Y, KCN → R–C(O)–CH2CH2–C(O)–Y; Y = OR, alkyl, aryl) with R = Ph (benzaldehyde; the cyanide-catalysed reaction needs an aromatic aldehyde, and R = H would give formaldehyde) and Y = Me (simplest alkyl; methyl vinyl ketone), giving 1-phenylpentane-1,4-dione. The intermediates follow the page's mechanism image: cyanide addition to the aldehyde (cyanohydrin alkoxide), proton transfer to the cyanohydrin carbanion, conjugate addition to the enone (enolate), proton transfer to the alkoxide, loss of cyanide to the enol of the diketone, and tautomerisation. The page gives no solvent, temperature or work-up."
+          },
+          "verified": false,
+          "verificationNote": "Viewed: the Named Reactions Explorer page and its two SVG images (general equation and mechanism), downloaded and rendered to PNG. Substitution chosen here: R = Ph, Y = Me; the page gives no conditions. TCI and the Organic Chemistry Portal refused requests (HTTP 403), so whether they have a page for this reaction could not be checked. References checked on Crossref (titles only); no article text read. PubChem could not be checked (PUG-REST answered ServerBusy); SMILES checked with RDKit only (InChIKeys computed: benzaldehyde HUMNYLRZRPPJDN, methyl vinyl ketone FUSUHKVFWTUUBE, product RBLXWIPBPPVLPU). Under the comparison key the cyanohydrin alkoxide and the cyanohydrin carbanion are one species (mandelonitrile), and the Michael enolate and the proton-transferred alkoxide are one species (4-cyano-4-hydroxy-4-phenylbutan-2-one), so each pair is stored as one intermediate with several forms; the enol formed after loss of cyanide is a keto/enol tautomer of the product and is not stored. Structures a chemist should check: the two cyanohydrin intermediates. The example is the page's general equation, not a reported procedure.",
+          "substrate": {
+            "label": "benzaldehyde",
+            "smiles": "O=Cc1ccccc1"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "reagents": [
+                {
+                  "text": "methyl vinyl ketone (but-3-en-2-one)",
+                  "smiles": "C=CC(C)=O"
+                },
+                {
+                  "text": "KCN (potassium cyanide, catalytic)",
+                  "smiles": "[K+].[C-]#N"
+                }
+              ],
+              "conditions": "",
+              "intermediates": [
+                {
+                  "label": "Mandelonitrile anion: cyanide adds to the aldehyde carbon (C–CN formed, C=O becomes C–O⁻), then a proton moves from C to O to give the cyanohydrin carbanion (acyl anion equivalent), which adds to the CH₂ end of the enone",
+                  "forms": [
+                    "[O-]C(C#N)c1ccccc1",
+                    "O[C-](C#N)c1ccccc1",
+                    "OC(=C=[N-])c1ccccc1",
+                    "OC(C#N)c1ccccc1"
+                  ],
+                  "hint": [
+                    1
+                  ]
+                },
+                {
+                  "label": "Conjugate adduct (4-cyano-4-hydroxy-4-phenylbutan-2-one, as its enolate or alkoxide): new C–C bond between the cyanohydrin carbon and the enone CH₂; after proton transfer the alkoxide expels cyanide (C–CN broken, C=O formed) to give the enol of the diketone",
+                  "forms": [
+                    "CC([O-])=CCC(O)(C#N)c1ccccc1",
+                    "CC(O)=CCC([O-])(C#N)c1ccccc1",
+                    "CC(=O)CCC([O-])(C#N)c1ccccc1",
+                    "CC(=O)CCC(O)(C#N)c1ccccc1"
+                  ],
+                  "hint": [
+                    5,
+                    7
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "1-phenylpentane-1,4-dione",
+            "smiles": "CC(=O)CCC(=O)c1ccccc1"
+          },
+          "byproducts": "none (cyanide is released and acts again)",
+          "mechanismRefs": [
+            "Mechanism: Named Reactions Explorer, Stetter Reaction (mechanism image: cyanide addition to the aldehyde, proton transfer to the cyanohydrin carbanion, conjugate addition to the enone, proton transfer, loss of cyanide, enol–keto tautomerisation).",
+            "H. Stetter, M. Schreckenberg. A New Method for Addition of Aldehydes to Activated Double Bonds. Angew. Chem. Int. Ed. Engl. 1973, 12, 81 (doi:10.1002/anie.197300811).",
+            "H. Stetter. Catalyzed Addition of Aldehydes to Activated Double Bonds—A New Synthetic Approach. Angew. Chem. Int. Ed. Engl. 1976, 15, 639–647 (doi:10.1002/anie.197606391)."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 1
+            },
+            {
+              "transition": "step 1 int 2",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "methyl vinyl ketone (but-3-en-2-one)",
+              "atom": 0
+            }
+          ],
+          "difficulty": {
+            "steps": 1,
+            "intermediates": 2,
+            "sigmaBondEvents": 3,
+            "score": 3.5
           }
         }
       ]
