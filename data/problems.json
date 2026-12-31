@@ -6,135 +6,6 @@
   },
   "sets": [
     {
-      "date": "2026-11-27",
-      "problems": [
-        {
-          "id": "smn-demjanov-rearrangement-cyclopentanol",
-          "reaction": "Demjanov rearrangement",
-          "names": [
-            "Demjanov rearrangement",
-            "Demjanov reaction",
-            "Demjanov ring expansion",
-            "Demyanov rearrangement",
-            "Demyanov reaction",
-            "Demyanov ring expansion",
-            "Demjanov"
-          ],
-          "repositories": [
-            {
-              "site": "Named Reactions Explorer",
-              "url": "https://say-my-name.net/reaction/demjanov-rearrangement/"
-            }
-          ],
-          "source": {
-            "repository": "Named Reactions Explorer",
-            "citation": "Named Reactions Explorer, Demjanov Rearrangement (general equation, product 1, R = H, x = 0).",
-            "url": "https://say-my-name.net/reaction/demjanov-rearrangement/",
-            "context": "General equation of the say-my-name.net page (1-R-cycloalkylmethylamine + HNO₂ → ring-expanded 1-R-cycloalkanol (1), or the unexpanded alcohols 2 and 3) with R = H and x = 0: cyclobutylmethanamine → cyclopentanol, the ring-expansion product 1. The intermediates follow pathway 1 of the page's mechanism image: N-nitrosation of the amine by N₂O₃ (formed from HNO₂), protonation and loss of water through the diazohydroxide to the diazonium ion, migration of a ring C–C bond with loss of N₂ to the ring-expanded carbocation, and capture by water. Cyclobutylmethanol and the other side products of pathways 2 and 3 are not part of the question. The page gives no conditions."
-          },
-          "verified": false,
-          "verificationNote": "Viewed: the Named Reactions Explorer page and its two SVG images (general equation and mechanism), downloaded and rendered to PNG. Substitution chosen here: R = H, x = 0 (cyclobutane ring), ring-expansion product 1. TCI (index) and the Organic Chemistry Portal (index) refused requests (HTTP 403), so whether they have a page for this reaction could not be checked or linked. PubChem (by name, InChIKey connectivity layer): cyclobutylmethanamine CID 409746, nitrous acid CID 24529, water CID 962 and cyclopentanol CID 7298 all matched. Structures a chemist should check: the N-nitrosamine/diazohydroxide, the diazonium ion and the cyclopentyl cation (drawn by the page as formed directly from the diazonium ion by C–C migration, without a primary carbocation).",
-          "substrate": {
-            "label": "cyclobutylmethanamine (aminomethylcyclobutane)",
-            "smiles": "NCC1CCC1"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "reagents": [
-                {
-                  "text": "HNO₂ (nitrous acid)",
-                  "smiles": "ON=O"
-                },
-                {
-                  "text": "H₂O",
-                  "smiles": "O"
-                }
-              ],
-              "conditions": "",
-              "intermediates": [
-                {
-                  "label": "N-Nitrosamine (N-(cyclobutylmethyl)nitrous amide), from attack of the amine N on N₂O₃ (formed from HNO₂); its tautomer, the diazohydroxide (diazenol) formed on protonation, is the same species",
-                  "forms": [
-                    "O=NNCC1CCC1",
-                    "ON=NCC1CCC1"
-                  ],
-                  "hint": [
-                    0
-                  ]
-                },
-                {
-                  "label": "Cyclobutylmethyldiazonium ion, from loss of water from the protonated diazohydroxide",
-                  "forms": [
-                    "N#[N+]CC1CCC1"
-                  ],
-                  "hint": [
-                    1,
-                    2,
-                    6
-                  ]
-                },
-                {
-                  "label": "Cyclopentyl cation, from migration of a ring C–C bond to the CH₂ with loss of N₂ (ring expansion)",
-                  "forms": [
-                    "[CH+]1CCCC1"
-                  ],
-                  "hint": [
-                    0
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "cyclopentanol",
-            "smiles": "C1C(O)CCC1"
-          },
-          "byproducts": "N₂, H₂O",
-          "mechanismRefs": [
-            "Mechanism: Named Reactions Explorer, Demjanov Rearrangement (mechanism image, pathway 1: N-nitrosation by N₂O₃, protonation and loss of water to the diazonium ion, ring expansion with loss of N₂ to the carbocation, capture by water).",
-            "N. J. Demjanov, M. Lushnikov. J. Russ. Phys. Chem. Soc. 1903, 35, 26–42.",
-            "P. A. S. Smith, D. R. Baer. The Demjanov and Tiffeneau-Demjanov Ring Expansions. Org. React. 1960, 11, 157–188 (doi:10.1002/0471264180.or011.02)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 0
-            },
-            {
-              "transition": "step 1 int 3",
-              "mol": "substrate",
-              "atom": 1
-            },
-            {
-              "transition": "step 1 int 3",
-              "mol": "substrate",
-              "atom": 2
-            },
-            {
-              "transition": "step 1 int 3",
-              "mol": "substrate",
-              "atom": 5
-            },
-            {
-              "transition": "product",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "H₂O",
-              "atom": 0
-            }
-          ],
-          "difficulty": {
-            "steps": 1,
-            "intermediates": 3,
-            "sigmaBondEvents": 7,
-            "score": 6.5
-          }
-        }
-      ]
-    },
-    {
       "date": "2026-11-28",
       "problems": [
         {
@@ -4254,6 +4125,104 @@
             "intermediates": 3,
             "sigmaBondEvents": 5,
             "score": 5.5
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "problems": [
+        {
+          "id": "smn-bamford-stevens-propene",
+          "reaction": "Bamford–Stevens reaction",
+          "names": [
+            "Bamford–Stevens reaction",
+            "Bamford-Stevens reaction",
+            "Bamford Stevens reaction",
+            "Bamford–Stevens olefination",
+            "Bamford-Stevens olefination",
+            "Bamford–Stevens",
+            "Bamford-Stevens"
+          ],
+          "repositories": [
+            {
+              "site": "Named Reactions Explorer",
+              "url": "https://say-my-name.net/reaction/bamford-stevens-reaction/"
+            }
+          ],
+          "source": {
+            "repository": "Named Reactions Explorer",
+            "citation": "Named Reactions Explorer, Bamford−Stevens Reaction (general equation: R–CH2–C(=N–NHTs)–R′, base → R–CH=CH–R′), with R = H and R′ = Me.",
+            "url": "https://say-my-name.net/reaction/bamford-stevens-reaction/",
+            "context": "General equation of the say-my-name.net page: the tosylhydrazone R–CH2–C(=N–NHTs)–R′ with base gives the alkene R–CH=CH–R′. Here R = H (simplest group) and R′ = Me (R′ = H would give ethene through a primary carbocation; Me makes the substrate acetone tosylhydrazone and the cation secondary). The page writes only 'base' and, in the mechanism image, 'protic solvent' for route 1; sodium methoxide in methanol is chosen here. The intermediates follow route 1 (protic solvent) of the page's mechanism image: deprotonation of N–H (hydrazide anion, the same species as the substrate under the comparison key), loss of p-toluenesulfinate to the diazo compound, protonation on carbon to the diazonium ion (the same species as the diazo compound under the comparison key), loss of N2 to the carbocation, loss of a proton to the alkene. The page gives no temperature, time or work-up."
+          },
+          "verified": false,
+          "verificationNote": "Viewed: the Named Reactions Explorer page and its two SVG images (general equation and mechanism, routes 1 protic and 2 aprotic), downloaded and rendered to PNG. The example is the page's general equation with R = H and R′ = Me, not a reported procedure; the base and solvent (sodium methoxide, methanol) are chosen here to match route 1 of the image. The TCI and Organic Chemistry Portal pages refused requests (HTTP 403) during this run, so whether they have a page for this reaction could not be checked. References identified through Crossref metadata only (Bamford and Stevens 1952; Shapiro, Organic Reactions); no article text read. PubChem could not be checked in this run (PUG-REST answered ServerBusy); SMILES checked with RDKit only. The hydrazide anion and the diazonium ion are not stored as separate intermediates (same species as the substrate and the diazo compound under the comparison key); they are described in the labels, and the diazonium ion is an accepted form of the diazo intermediate. Structures a chemist should check: 2-diazopropane and the 2-propyl cation; under protic conditions the cation can also be trapped by methanol (methyl isopropyl ether), which is not shown on the page.",
+          "substrate": {
+            "label": "acetone p-toluenesulfonylhydrazone (acetone tosylhydrazone)",
+            "smiles": "CC(C)=NNS(=O)(=O)c1ccc(C)cc1"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "reagents": [
+                {
+                  "text": "sodium methoxide (NaOMe)"
+                }
+              ],
+              "conditions": "methanol",
+              "intermediates": [
+                {
+                  "label": "2-Diazopropane: deprotonation of N–H gives the hydrazide anion, which loses p-toluenesulfinate (N–S bond broken); protonation on carbon by methanol then gives the 2-propanediazonium ion",
+                  "forms": [
+                    "CC(C)=[N+]=[N-]",
+                    "C[C-](C)[N+]#N",
+                    "CC(C)[N+]#N"
+                  ],
+                  "hint": [
+                    1
+                  ]
+                },
+                {
+                  "label": "2-Propyl cation: the diazonium ion loses N2 (C–N bond broken); loss of a proton from a methyl group forms the C=C bond",
+                  "forms": [
+                    "C[CH+]C"
+                  ],
+                  "hint": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "propene",
+            "smiles": "C=CC"
+          },
+          "byproducts": "sodium p-toluenesulfinate, N₂, methanol",
+          "mechanismRefs": [
+            "Mechanism: Named Reactions Explorer, Bamford−Stevens Reaction (mechanism image: deprotonation, loss of sulfinate to the diazo compound; protic solvent: protonation to the diazonium ion, loss of N2 to the carbocation, loss of a proton; aprotic solvent: loss of N2 to the carbene, 1,2-hydride shift).",
+            "W. R. Bamford, T. S. Stevens. The decomposition of toluene-p-sulphonylhydrazones by alkali. J. Chem. Soc. 1952, 4735. doi:10.1039/JR9520004735",
+            "R. H. Shapiro. Alkenes from Tosylhydrazones. Org. React. 1976, 23, 405–507. doi:10.1002/0471264180.or023.03"
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 3
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 4
+            }
+          ],
+          "difficulty": {
+            "steps": 1,
+            "intermediates": 2,
+            "sigmaBondEvents": 2,
+            "score": 3
           }
         }
       ]
