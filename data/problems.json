@@ -6,119 +6,6 @@
   },
   "sets": [
     {
-      "date": "2026-11-28",
-      "problems": [
-        {
-          "id": "smn-knoevenagel-dimethyl-ethylidenemalonate",
-          "reaction": "Knoevenagel condensation",
-          "names": [
-            "Knoevenagel condensation",
-            "Knoevenagel reaction",
-            "Knoevenagel",
-            "Knoevenagel olefination",
-            "Knoevenagel condensation reaction"
-          ],
-          "repositories": [
-            {
-              "site": "Named Reactions Explorer",
-              "url": "https://say-my-name.net/reaction/knoevenagel-condensation/"
-            }
-          ],
-          "source": {
-            "repository": "Named Reactions Explorer",
-            "citation": "Named Reactions Explorer, Knoevenagel Condensation (general equation, R¹ = Me, R² = H, R³ = Me, R′ = Me).",
-            "url": "https://say-my-name.net/reaction/knoevenagel-condensation/",
-            "context": "General equation of the say-my-name.net page (R¹C(O)R² + CH₂(CO₂R³)₂, R′₂NH → R¹R²C=C(CO₂R³)₂) with R¹ = Me (the equation marks only R² as C or H; R¹ = R² = H would be the formaldehyde special case), R² = H, R³ = Me and R′ = Me (dimethylamine; the equation draws a secondary amine): acetaldehyde + dimethyl malonate → dimethyl 2-ethylidenemalonate. The intermediates follow the page's mechanism image: iminium ion from the carbonyl compound and the secondary amine, attack of the base-formed malonate anion on the iminium carbon to the β-ammonium adduct, elimination of the amine to the alkylidene malonate. The hemiaminal before the iminium ion is not drawn on the page and was added from the established mechanism. The page gives no conditions."
-          },
-          "verified": false,
-          "verificationNote": "Viewed: the Named Reactions Explorer page and its two SVG images (general equation and mechanism), downloaded and rendered to PNG. Substitution chosen here: R¹ = Me, R² = H, R³ = Me, R′ = Me. TCI (index) and the Organic Chemistry Portal (index and pages) refused requests (HTTP 403) during this run, so their pages could not be checked or linked. PubChem (InChIKey connectivity layer, by name and by structure): acetaldehyde CID 177, dimethylamine CID 674, dimethyl malonate CID 7943 and dimethyl 2-ethylidenepropanedioate CID 581096 all matched. The malonate anion drawn on the page is the deprotonated reagent and is not asked (described in the label of the adduct). Structures a chemist should check: the hemiaminal (1-(dimethylamino)ethanol, added from the established mechanism, not on the page), the N,N-dimethylethylideneiminium ion and the β-ammonium adduct (dimethyl 2-[1-(dimethylamino)ethyl]malonate, drawn as ammonium or free amine).",
-          "substrate": {
-            "label": "acetaldehyde (ethanal)",
-            "smiles": "CC=O"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "reagents": [
-                {
-                  "text": "dimethyl malonate",
-                  "smiles": "COC(=O)CC(=O)OC"
-                },
-                {
-                  "text": "dimethylamine (Me₂NH, catalytic)",
-                  "smiles": "CNC"
-                }
-              ],
-              "conditions": "",
-              "intermediates": [
-                {
-                  "label": "Hemiaminal (1-(dimethylamino)ethanol), from addition of the amine N to the C=O (not drawn on the page; established mechanism)",
-                  "forms": [
-                    "CC(O)N(C)C"
-                  ],
-                  "hint": [
-                    1,
-                    2
-                  ]
-                },
-                {
-                  "label": "N,N-Dimethylethylideneiminium ion, after loss of water from the hemiaminal",
-                  "forms": [
-                    "CC=[N+](C)C",
-                    "C[CH+]N(C)C"
-                  ],
-                  "hint": [
-                    1
-                  ]
-                },
-                {
-                  "label": "β-Ammonium adduct (dimethyl 2-[1-(dimethylamino)ethyl]malonate), from attack of the malonate anion (formed by the amine) on the iminium carbon; elimination of the amine then gives the C=C",
-                  "forms": [
-                    "CC([NH+](C)C)C(C(=O)OC)C(=O)OC",
-                    "CC(N(C)C)C(C(=O)OC)C(=O)OC"
-                  ],
-                  "hint": [
-                    1,
-                    2
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "dimethyl 2-ethylidenemalonate (dimethyl 2-ethylidenepropanedioate)",
-            "smiles": "CC=C(C(=O)OC)C(=O)OC"
-          },
-          "byproducts": "H₂O (the amine is regenerated)",
-          "mechanismRefs": [
-            "Mechanism: Named Reactions Explorer, Knoevenagel Condensation (mechanism image: iminium ion formation from the carbonyl compound and the secondary amine, deprotonation of the malonate by base and attack on the iminium carbon, elimination of the amine to the alkylidene malonate).",
-            "E. Knoevenagel. Condensation von Malonsäure mit aromatischen Aldehyden durch Ammoniak und Amine. Ber. Dtsch. Chem. Ges. 1898, 31, 2596–2619 (doi:10.1002/cber.18980310308).",
-            "G. Jones. The Knoevenagel Condensation. Org. React. 1967, 15, 204–599 (doi:10.1002/0471264180.or015.02)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 1
-            },
-            {
-              "transition": "step 1 int 3",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "dimethyl malonate",
-              "atom": 4
-            }
-          ],
-          "difficulty": {
-            "steps": 1,
-            "intermediates": 3,
-            "sigmaBondEvents": 4,
-            "score": 5
-          }
-        }
-      ]
-    },
-    {
       "date": "2026-11-29",
       "problems": [
         {
@@ -4223,6 +4110,125 @@
             "intermediates": 2,
             "sigmaBondEvents": 2,
             "score": 3
+          }
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "problems": [
+        {
+          "id": "smn-rupe-rearrangement-1-acetylcyclohexene",
+          "reaction": "Rupe rearrangement",
+          "names": [
+            "Rupe rearrangement",
+            "Rupe reaction",
+            "Rupe rearrangement reaction",
+            "Rupe"
+          ],
+          "repositories": [
+            {
+              "site": "Named Reactions Explorer",
+              "url": "https://say-my-name.net/reaction/rupe-rearrangement/"
+            }
+          ],
+          "source": {
+            "repository": "Named Reactions Explorer",
+            "citation": "Named Reactions Explorer, Rupe Rearrangement (general equation: 1-ethynylcyclohexan-1-ol, H2O, H⁺ → 1-acetylcyclohexene).",
+            "url": "https://say-my-name.net/reaction/rupe-rearrangement/",
+            "context": "General equation of the say-my-name.net page, which has no R groups: 1-ethynylcyclohexan-1-ol with water and acid (H⁺) gives 1-(cyclohex-1-en-1-yl)ethan-1-one. The page does not name the acid; formic acid, the acid of the original procedures, is given here. The intermediates follow the page's mechanism image: protonation of the hydroxy group and loss of water to the tertiary propargylic cation, loss of a ring proton to 1-ethynylcyclohexene, protonation of the terminal alkyne carbon to the vinyl cation, addition of water to the enol, and tautomerisation to the ketone. The page gives no solvent, temperature or work-up."
+          },
+          "verified": false,
+          "verificationNote": "Viewed: the Named Reactions Explorer page and its two SVG images (general equation and mechanism), downloaded and rendered to PNG. The page's equation has no R groups; it writes only H2O and H⁺, so formic acid was chosen here (acid of the original procedures). The TCI and Organic Chemistry Portal sites refused requests (HTTP 403) during this run, so whether they have a page for this reaction could not be checked. References identified through Crossref metadata only (Rupe and Kambli 1926; Swaminathan and Narayanan 1971 review); no article text read. PubChem could not be checked in this run (PUG-REST answered ServerBusy); SMILES checked with RDKit only (InChIKeys computed: 1-ethynylcyclohexan-1-ol QYLFHLNFIHBCPR, 1-acetylcyclohexene LTYLUDGDHUEBGX). The protonated alcohol is the same species as the substrate under the comparison key, and the enol formed by addition of water to the vinyl cation (with its protonated form) is a keto/enol tautomer of the product, so neither is stored; both are described in the labels. Structures a chemist should check: the propargylic cation (with its allenyl resonance form), 1-ethynylcyclohexene and the vinyl cation. The example is the page's general equation, not a reported procedure.",
+          "substrate": {
+            "label": "1-ethynylcyclohexan-1-ol",
+            "smiles": "C#CC1(O)CCCCC1"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "reagents": [
+                {
+                  "text": "water (H₂O)",
+                  "smiles": "O"
+                },
+                {
+                  "text": "formic acid (HCO₂H)"
+                }
+              ],
+              "conditions": "",
+              "intermediates": [
+                {
+                  "label": "1-Ethynylcyclohexyl cation (tertiary propargylic cation, with its allenyl resonance form): the protonated hydroxy group leaves as water (C–O bond broken); loss of a proton from the adjacent ring CH₂ comes next",
+                  "forms": [
+                    "C#C[C+]1CCCCC1",
+                    "[CH+]=C=C1CCCCC1"
+                  ],
+                  "hint": [
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "label": "1-Ethynylcyclohexene (ring C=C formed by loss of a proton, E1); the terminal alkyne carbon is protonated next",
+                  "forms": [
+                    "C#CC1=CCCCC1"
+                  ],
+                  "hint": [
+                    0
+                  ]
+                },
+                {
+                  "label": "Vinyl cation (1-(cyclohex-1-en-1-yl)ethenyl cation, from protonation of the terminal alkyne carbon); water adds to the cationic carbon (new C–O bond) to give, after loss of a proton, the enol, which tautomerises to the ketone",
+                  "forms": [
+                    "C=[C+]C1=CCCCC1"
+                  ],
+                  "hint": [
+                    1
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "1-(cyclohex-1-en-1-yl)ethan-1-one (1-acetylcyclohexene)",
+            "smiles": "CC(=O)C1=CCCCC1"
+          },
+          "byproducts": "none (water is lost and then added back; the acid is regenerated)",
+          "mechanismRefs": [
+            "Mechanism: Named Reactions Explorer, Rupe Rearrangement (mechanism image: protonation and loss of water to the tertiary cation, loss of a proton to the enyne, protonation of the alkyne to the vinyl cation, addition of water to the enol, enol–keto tautomerisation).",
+            "H. Rupe, E. Kambli. Ungesättigte Aldehyde aus Acetylen-alkoholen. Helv. Chim. Acta 1926, 9, 672 (doi:10.1002/hlca.19260090185).",
+            "S. Swaminathan, K. V. Narayanan. The Rupe and Meyer-Schuster rearrangements. Chem. Rev. 1971, 71, 429–438 (doi:10.1021/cr60273a001)."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 2
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 3
+            },
+            {
+              "transition": "step 1 int 3",
+              "mol": "substrate",
+              "atom": 1
+            },
+            {
+              "transition": "product",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "water (H₂O)",
+              "atom": 0
+            }
+          ],
+          "difficulty": {
+            "steps": 1,
+            "intermediates": 3,
+            "sigmaBondEvents": 2,
+            "score": 4
           }
         }
       ]
